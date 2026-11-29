@@ -1,0 +1,76 @@
+/* Dữ liệu riêng của bài 29. Khung chung ở ../assets/app.js */
+var LESSON={"n": 29, "total": 50, "series": "Minna no Nihongo Sơ cấp", "title": "第29課", "sub": "Trạng thái kết quả (〜て います), hoàn thành và tiếc nuối (〜て しまいました), それ/その/そう", "video": {"youtube": "https://www.youtube.com/watch?v=1AWzdFh93ck"}, "gram": "\n<h2>Giải thích ngữ pháp</h2>\n<p class=\"sub\">6 điểm ngữ pháp của bài 29.</p>\n\n<div class=\"card\"><h3>1. Động từ thể て います: trạng thái là kết quả của hành động</h3>\n<div class=\"fm jp\">N が + V<small>(thể て)</small> います</div>\n<p class=\"note\">Dùng để diễn tả <b>trạng thái phát sinh như kết quả</b> của động tác hoặc hành động mà động từ biểu thị. Ví dụ ① diễn tả: tại một thời điểm trong quá khứ cửa sổ bị vỡ, và hiện tại kết quả đó vẫn còn lưu lại (= cửa sổ đang ở trạng thái bị vỡ).</p>\n<p class=\"note\">Sơ đồ trong sách: <span class=\"jp\">窓が 割れました</span> (lúc xảy ra) → <span class=\"jp\">窓が 割れて います</span> (hiện tại, kết quả còn đó).</p>\n<p class=\"note\">Các động từ dùng trong mẫu câu này là những động từ thể hiện sự biến đổi trước và sau khi động tác xảy ra, như <span class=\"jp\">あきます、しまります、つきます、きえます、こわれます、われます</span>.</p>\n<p class=\"note\">Khi miêu tả <b>trạng thái đang quan sát ngay trước mắt</b> thì chủ thể đi với trợ từ <b>が</b> (ví dụ ①②). Khi muốn nhấn mạnh chủ thể đó thành <b>chủ đề</b> của câu thì dùng trợ từ <b>は</b> (ví dụ ③).</p>\n<div class=\"ex\"><div class=\"jp\">① 窓が 割れて います。</div><span>Cửa sổ bị vỡ.</span></div><div class=\"ex\"><div class=\"jp\">② 電気が ついて います。</div><span>Điện sáng.</span></div><div class=\"ex\"><div class=\"jp\">③ この いすは 壊れて います。</div><span>Cái ghế này bị hỏng.</span></div></div>\n<div class=\"card\"><h3>2. Động từ thể て しまいました / しまいます</h3>\n<div class=\"fm jp\">V<small>(thể て)</small> しまいました / しまいます</div>\n<p class=\"note\"><b>〜て しまいました</b>: hành động hoặc việc đó <b>đã kết thúc, hoàn thành</b>. <b>〜て しまいます</b>: hành động hoặc việc đó <b>sẽ kết thúc, hoàn thành</b> tại một thời điểm trong tương lai.</p>\n<div class=\"ex\"><div class=\"jp\">④ シュミットさんが 持って 来た ワインは みんなで 飲んで しまいました。</div><span>Mọi người đã uống hết phần rượu vang anh Schmidt mang đến.</span></div><div class=\"ex\"><div class=\"jp\">⑤ 漢字の 宿題は もう やって しまいました。</div><span>Bài tập chữ Hán tôi đã làm xong.</span></div><div class=\"ex\"><div class=\"jp\">⑥ 昼ごはんまでに レポートを 書いて しまいます。</div><span>Cho đến trước giờ cơm trưa, tôi sẽ viết xong bản báo cáo.</span></div><p class=\"note\">Mẫu 〜て しまいました còn biểu thị <b>sự hối hận, tâm trạng tiếc nuối</b> của người nói.</p>\n<div class=\"ex\"><div class=\"jp\">⑦ パスポートを なくして しまいました。</div><span>Tôi đánh mất hộ chiếu mất rồi.</span></div><div class=\"ex\"><div class=\"jp\">⑧ パソコンが 故障して しまいました。</div><span>Máy vi tính của tôi bị hỏng mất rồi.</span></div></div>\n<div class=\"card\"><h3>3. Danh từ (nơi chốn) に 行きます / 来ます / 帰ります</h3>\n<div class=\"fm jp\">N<small>(nơi chốn)</small> に 行きます / 来ます / 帰ります</div>\n<p class=\"note\">Ở ví dụ ⑨ (tham khảo phần 練習C3), trợ từ <b>に</b> biểu thị điểm đến được dùng thay cho trợ từ chỉ hướng <b>へ</b>. Như vậy, các động từ 行きます / 来ます / 帰ります dùng được với cả 「[địa điểm]へ」 và 「[địa điểm]に」.</p>\n<div class=\"ex\"><div class=\"jp\">⑨ どこかで 財布を 落として しまったんです。</div><span>Tôi đã đánh rơi mất ví ở đâu đó rồi.</span></div><div class=\"ex\"><div class=\"jp\">……それは 大変ですね。すぐ 交番に 行かないと。</div><span>…Thế thì gay nhỉ. Anh/Chị phải đến đồn cảnh sát báo ngay thôi.</span></div></div>\n<div class=\"card\"><h3>4. それ / その / そう</h3>\n<div class=\"fm jp\">それ / その / そう <small>(chỉ điều vừa được nói đến)</small></div>\n<p class=\"note\">Ở Bài 2 đã học cách dùng từ chỉ thị cho sự vật ngay tại hiện trường hội thoại. Bài này giới thiệu <b>それ、その、そう</b> chỉ những sự việc xuất hiện trong câu chuyện của đối phương hoặc trong văn chương.</p>\n<p class=\"note\"><b>1) Trường hợp trong đối thoại</b>: それ (ví dụ ⑩⑪), その (ví dụ ⑫), そう (ví dụ ⑬) chỉ nội dung đối phương vừa trình bày ngay trước đó.</p>\n<div class=\"ex\"><div class=\"jp\">⑩ どこかで 財布を 落として しまったんです。<br>……それは 大変ですね。すぐ 交番に 行かないと。</div><span>Tôi đã đánh rơi mất ví ở đâu đó rồi. …Thế thì gay nhỉ. Anh/Chị phải đến đồn cảnh sát báo ngay thôi.</span></div><div class=\"ex\"><div class=\"jp\">⑪ 来月から 大阪の 本社に 転勤なんです。<br>……それは おめでとう ございます。</div><span>Từ tháng sau, tôi sẽ chuyển việc về công ty mẹ ở Osaka. …Xin chúc mừng anh/chị về điều đó. (Bài 31)</span></div><div class=\"ex\"><div class=\"jp\">⑫ あのう、途中で やめたい 場合は？<br>……その 場合は、近くの 係員に 名前を 言って、帰って ください。</div><span>Xin lỗi, trường hợp tôi muốn nghỉ giữa chừng thì phải làm sao? …Trường hợp đó thì anh/chị hãy ra về sau khi nói tên mình cho người quản lý. (Bài 45)</span></div><div class=\"ex\"><div class=\"jp\">⑬ うちへ 帰って、休んだ ほうが いいですよ。<br>……ええ、そう します。</div><span>Tôi nghĩ anh/chị nên về nhà nghỉ ngơi thì tốt hơn đấy. …Vâng, tôi sẽ làm như vậy. (Bài 32)</span></div><p class=\"note\"><b>2) Trường hợp trong văn chương</b>: その ở ví dụ ⑭ chỉ nội dung đã xuất hiện ở câu văn trước.</p>\n<div class=\"ex\"><div class=\"jp\">⑭ 一人で コンサートや 展覧会に 出かけると、いいでしょう。その とき 会った 人が 将来の 恋人に なるかも しれません。</div><span>Đi đến buổi hòa nhạc hoặc triển lãm một mình cũng hay đấy chứ. Biết đâu người mà chúng ta gặp lúc đó có thể trở thành người yêu trong tương lai. (Bài 32)</span></div></div>\n<div class=\"card\"><h3>5. ありました</h3>\n<div class=\"fm jp\">[N が] ありました <small>(phát hiện ra)</small></div>\n<div class=\"ex\"><div class=\"jp\">⑮ [かばんが] ありましたよ。</div><span>Tìm thấy [chiếc cặp] rồi đấy.</span></div><p class=\"note\">Trong câu này, <b>ありました</b> biểu thị rằng người nói <b>đã phát hiện ra</b> chiếc cặp, chứ không phải nghĩa \"đã có chiếc cặp\" tại một thời điểm trong quá khứ.</p>\n</div>\n<div class=\"card\"><h3>6. どこかで / どこかに</h3>\n<div class=\"fm jp\">どこか + で / に <small>(không lược bỏ được)</small></div>\n<p class=\"note\">Trợ từ <b>へ</b> và <b>を</b> đi sau 「どこか」「なにか」 thì có thể lược bỏ, nhưng trợ từ <b>で</b> và <b>に</b> đi sau 「どこかで」「どこかに」 thì <b>không thể lược bỏ</b>.</p>\n<div class=\"ex\"><div class=\"jp\">⑯ どこかで 財布を なくして しまいました。</div><span>Tôi đã đánh mất cái ví ở đâu đó rồi.</span></div><div class=\"ex\"><div class=\"jp\">⑰ どこかに 電話が ありますか。</div><span>Có chỗ nào có điện thoại không?</span></div></div>\n", "extra": [{"id": "tt", "label": "Trạng thái & vẻ ngoài", "html": "<h2 class=\"jp\"><ruby>状態<rt>じょうたい</rt></ruby>・<ruby>様子<rt>ようす</rt></ruby> · Trạng thái &amp; vẻ ngoài</h2>\n<p class=\"sub\">Phần III. Từ và thông tin tham khảo: các từ chỉ trạng thái và vẻ ngoài của người, đồ vật (sách có hình minh họa cho từng từ).</p>\n<div class=\"tbl\"><table><tbody><tr><td class=\"k\" style=\"--h:170\"><b class=\"jp\">太っている</b><small class=\"jp\">ふとっている</small></td><td>béo</td></tr><tr><td class=\"k\" style=\"--h:170\"><b class=\"jp\">やせている</b></td><td>gầy</td></tr><tr><td class=\"k\" style=\"--h:170\"><b class=\"jp\">膨らんでいる</b><small class=\"jp\">ふくらんでいる</small></td><td>phồng</td></tr><tr><td class=\"k\" style=\"--h:170\"><b class=\"jp\">穴が開いている</b><small class=\"jp\">あなが あいている</small></td><td>thủng lỗ</td></tr><tr><td class=\"k\" style=\"--h:170\"><b class=\"jp\">曲がっている</b><small class=\"jp\">まがっている</small></td><td>cong</td></tr><tr><td class=\"k\" style=\"--h:170\"><b class=\"jp\">ゆがんでいる</b></td><td>méo</td></tr><tr><td class=\"k\" style=\"--h:170\"><b class=\"jp\">へこんでいる</b></td><td>lõm</td></tr><tr><td class=\"k\" style=\"--h:170\"><b class=\"jp\">ねじれている</b></td><td>xoắn</td></tr><tr><td class=\"k\" style=\"--h:170\"><b class=\"jp\">欠けている</b><small class=\"jp\">かけている</small></td><td>sứt</td></tr><tr><td class=\"k\" style=\"--h:170\"><b class=\"jp\">ひびが入っている</b><small class=\"jp\">ひびが はいっている</small></td><td>nứt</td></tr><tr><td class=\"k\" style=\"--h:170\"><b class=\"jp\">腐っている</b><small class=\"jp\">くさっている</small></td><td>thiu</td></tr><tr><td class=\"k\" style=\"--h:170\"><b class=\"jp\">乾いている</b><small class=\"jp\">かわいている</small></td><td>khô</td></tr><tr><td class=\"k\" style=\"--h:170\"><b class=\"jp\">ぬれている</b></td><td>ướt</td></tr><tr><td class=\"k\" style=\"--h:170\"><b class=\"jp\">凍っている</b><small class=\"jp\">こおっている</small></td><td>đóng băng</td></tr></tbody></table></div>"}]};
+var V=`dt|あきます|開きます|mở [cửa ~]: ドアが あきます (I). Hán Việt: khai (âm on: kai).
+dt|しまります|閉まります|đóng [cửa ~]: ドアが しまります (I). Hán Việt: bế (âm on: hei).
+dt|つきます[điện]||sáng [điện ~]: でんきが つきます (I)
+dt|きえます|消えます|tắt [điện ~]: でんきが きえます (II). Hán Việt: tiêu (biến) (âm on: shou).
+dt|こわれます|壊れます|hỏng [ghế ~]: いすが こわれます (II). Hán Việt: hoại (âm on: kai).
+dt|われます|割れます|vỡ [cốc ~]: コップが われます (II). Hán Việt: cát (cử) (âm on: katsu).
+dt|おれます|折れます|gãy [cây ~]: きが おれます (II). Hán Việt: chiết (âm on: setsu).
+dt|やぶれます|破れます|rách [giấy ~]: かみが やぶれます (II). Hán Việt: phá (âm on: ha).
+dt|よごれます|汚れます|bẩn [áo quần ~]: ふくが よごれます (II). Hán Việt: ô (uế) (âm on: o).
+dt|つきます[túi]|付きます|có [túi] / dính [giấy ~]: ポケットが つきます (I). Hán Việt: phụ (đính kèm) (âm on: fu).
+dt|はずれます|外れます|bung, rời [nút ~]: ボタンが はずれます (II)
+dt|とまります|止まります|dừng, đỗ [xe ~]: くるまが とまります (I). Hán Việt: (đình) chỉ (âm on: shi).
+dt|まちがえます||nhầm (II)
+dt|おとします|落とします|thả xuống, đánh rơi (I)
+dt|かかります|掛かります|đóng [khóa ~]: かぎが かかります (I)
+dt|ふきます||lau, chùi (I)
+dt|とりかえます|取り替えます|thay (II)
+dt|かたづけます|片づけます|dọn dẹp (II)
+kh|[お]さら|[お]皿|đĩa
+kh|[お]ちゃわん||bát, chén
+kh|コップ||cốc
+kh|ガラス||ly
+kh|ふくろ|袋|túi
+kh|しょるい|書類|giấy tờ
+kh|えだ|枝|cành cây
+kh|えきいん|駅員|nhân viên nhà ga
+kh|こうばん|交番|đồn cảnh sát, bốt cảnh sát
+kh|スピーチ||diễn văn (~を します: đọc ~)
+kh|へんじ|返事|trả lời (~を します: trả lời)
+kh|おさきに どうぞ|お先に どうぞ|Mời anh/em cứ về trước.
+dd|げんじものがたり|源氏物語|tiểu thuyết được viết bởi Murasaki Shikibu vào thời Heian
+hc|いまのでんしゃ|今の電車|(chuyển) tàu điện vừa chạy
+hc|わすれもの|忘れ物|đồ bỏ quên
+hc|このくらい||cỡ tầm này, khoảng chừng này
+hc|～がわ|～側|phía ～
+hc|ポケット||túi
+hc|～へん|～辺|chỗ ～
+hc|おぼえて いません|覚えて いません|Tôi không nhớ.
+hc|あみだな|網棚|giá để hành lý
+hc|たしか|確か|chắc là
+hc|[ああ、]よかった||[Ôi,] tốt quá. (dùng khi biểu thị sự an tâm)
+dd|しんじゅく|新宿|tên một địa điểm/nhà ga ở Tokyo
+dh|じしん|地震|động đất
+dh|かべ|壁|tường
+dh|はり|針|kim đồng hồ
+dh|さします|指します|chỉ (I)
+dh|えきまえ|駅前|trước ga
+dh|たおれます|倒れます|đổ (II)
+dh|にし|西|phía tây
+dh|～の ほう|～の方|bên ～
+dh|もえます|燃えます|cháy (II)
+dh|レポーター||phóng viên
+tt|ふとっている|太っている|béo
+tt|やせている||gầy
+tt|ふくらんでいる|膨らんでいる|phồng
+tt|あなが あいている|穴が開いている|thủng lỗ
+tt|まがっている|曲がっている|cong
+tt|ゆがんでいる||méo
+tt|へこんでいる||lõm
+tt|ねじれている||xoắn
+tt|かけている|欠けている|sứt
+tt|ひびが はいっている|ひびが入っている|nứt
+tt|くさっている|腐っている|thiu
+tt|かわいている|乾いている|khô
+tt|ぬれている||ướt
+tt|こおっている|凍っている|đóng băng`.split("\n").map(function(l){return l.split("|")});
+
+var G={"dt": ["Động từ", 215], "kh": ["Danh từ & từ khác", 40], "dd": ["Tên riêng & địa danh", 330], "hc": ["Hội thoại", 290], "dh": ["Đọc hiểu", 25], "tt": ["Trạng thái & vẻ ngoài", 170]};
+var Q=[["ドアが ( ) います。(Cửa đang mở.)", ["あけて", "あいて", "あける", "あきます"], 1, "あきます diễn tả cửa chuyển sang trạng thái mở. Kết quả còn lại thì dùng あいて います."], ["財布を 落として ( )。(Tôi đánh rơi mất ví rồi.)", ["います", "ありました", "きました", "しまいました"], 3, "〜て しまいました diễn tả việc đã xảy ra, kèm tâm trạng tiếc nuối."], ["昼ごはんまでに レポートを 書いて ( )。(Tôi sẽ viết xong báo cáo trước bữa trưa.)", ["しまいます", "います", "しまいました", "あります"], 0, "〜て しまいます diễn tả việc sẽ hoàn thành tại một thời điểm trong tương lai (まで に + thời hạn)."], ["来月から 大阪の 本社に 転勤なんです。……( ) おめでとう ございます。", ["これは", "あれは", "それは", "どれは"], 2, "それ chỉ nội dung đối phương vừa nói ngay trước đó."], ["どこ( ) 財布を なくして しまいました。", ["かを", "かで", "かに", "かへ"], 1, "Nơi xảy ra hành động đi với で. Sau どこか, で và に không được lược bỏ."], ["[Khi tìm thấy cặp] かばんが ( ) よ。", ["あります", "ありません", "あって います", "ありました"], 3, "ありました biểu thị người nói đã phát hiện ra, không phải nghĩa quá khứ 'đã có'."]];
+var AU={"kaiwa": "audio/kaiwa.mp3", "bunkei": "audio/bunkei.mp3", "reibun": "audio/reibun.mp3", "a1": "audio/a1.mp3", "a2": "audio/a2.mp3", "a3": "audio/a3.mp3", "a4": "audio/a4.mp3"};
+/* Mốc thời gian (giây) từng câu để luyện shadowing. Bổ sung sau khi có file mp3, dạng "kaiwa":[[bắt đầu,kết thúc],...] */
+var SG={};
+var KS={"kaiwa": {"t": "忘れ物を して しまったんです", "l": [["イー", "すみません。{今|いま}の {電車|でんしゃ}に {忘|わす}れ{物|もの}を して しまったんですが……。", "Xin lỗi. Tôi lỡ để quên đồ trên chuyến tàu vừa rồi..."], ["駅員", "{何|なに}を {忘|わす}れたんですか。", "Chị đã quên gì vậy?"], ["イー", "{青|あお}い かばんです。このくらいの……。{外側|そとがわ}に {大|おお}きい ポケットが {付|つ}いて います。", "Là một cái cặp màu xanh. Cỡ chừng này... Ở mặt ngoài có một cái túi lớn."], ["駅員", "どの {辺|へん}に {置|お}きましたか。", "Chị đã để ở khoảng chỗ nào?"], ["イー", "よく {覚|おぼ}えて いません。でも、{網棚|あみだな}の {上|うえ}に {置|お}きました。", "Tôi không nhớ rõ. Nhưng tôi đã để trên giá hành lý."], ["駅員", "{中|なか}に {何|なに}が {入|はい}って いますか。", "Bên trong có gì vậy?"], ["イー", "えーと、{確|たし}か、{本|ほん}と {傘|かさ}が {入|はい}って います。", "Ừm, nếu tôi nhớ không nhầm thì có sách và ô."], ["駅員", "じゃ、{調|しら}べますから、ちょっと {待|ま}って いて ください。", "Vậy tôi sẽ kiểm tra, chị vui lòng đợi một chút."], ["駅員", "ありましたよ。", "Tìm thấy rồi đấy."], ["イー", "ああ、よかった。", "Ôi, tốt quá."], ["駅員", "{今|いま} {新宿駅|しんじゅくえき}に ありますが、どう しますか。", "Hiện nó đang ở ga Shinjuku, chị tính sao?"], ["イー", "すぐ {取|と}りに {行|い}きます。", "Tôi sẽ đến lấy ngay."], ["駅員", "じゃ、{新宿駅|しんじゅくえき}の {事務所|じむしょ}に {行|い}って ください。", "Vậy chị hãy đến văn phòng ở ga Shinjuku."], ["イー", "はい。どうも ありがとう ございました。", "Vâng. Xin cảm ơn anh nhiều."]]}, "bunkei": {"t": "文型", "l": [["1", "{窓|まど}が {閉|し}まって います。", "Cửa sổ đang đóng."], ["2", "{電車|でんしゃ}に {傘|かさ}を {忘|わす}れて しまいました。", "Tôi đã để quên ô trên tàu điện rồi."]]}, "reibun": {"t": "例文", "l": [["1-A", "{会議室|かいぎしつ}の かぎが {掛|か}かって いますね。", "Phòng họp khóa rồi nhỉ."], ["1-B", "……じゃ、{渡辺|わたなべ}さんに {言|い}って、{開|あ}けて もらいましょう。", "...Vậy thì nói với anh Watanabe nhờ anh ấy mở cửa cho nhé."], ["2-A", "この パソコン、{使|つか}っても いいですか。", "Tôi dùng máy tính này được không?"], ["2-B", "……それは {故障|こしょう}して いますから、あちらのを {使|つか}って ください。", "...Cái đó bị hỏng nên hãy dùng cái kia."], ["3-A", "シュミットさんが {持|も}って {来|き}た ワインは どこですか。", "Chai rượu vang anh Schmidt mang đến đâu rồi?"], ["3-B", "……みんなで {飲|の}んで しまいました。", "...Mọi người đã uống hết rồi."], ["4-A", "いっしょに {帰|かえ}りませんか。", "Về cùng tôi không?"], ["4-B", "……すみません。この メールを {書|か}いて しまいますから、お{先|さき}に どうぞ。", "...Xin lỗi. Tôi viết xong mail này đã, nên anh cứ về trước đi."], ["5-A", "{約束|やくそく}の {時間|じかん}に {間|ま}に {合|あ}いましたか。", "Anh có kịp giờ hẹn không?"], ["5-B", "……いいえ、{遅|おく}れて しまいました。{道|みち}を まちがえたんです。", "...Không, tôi bị muộn mất rồi. Tại tôi nhầm đường."], ["6-A", "どう したんですか。", "Có chuyện gì vậy?"], ["6-B", "……タクシーに {荷物|にもつ}を {忘|わす}れて しまったんです。", "...Tôi để quên hành lý trên taxi mất rồi."]]}, "a1": {"t": "練習A 1", "l": [["1", "ドアが あいて います。", "Cửa đang mở."], ["2", "くるまが とまって います。", "Xe đang dừng."], ["3", "ガラスが われて います。", "Ly bị vỡ."]]}, "a2": {"t": "練習A 2", "l": [["1", "この ふくろは やぶれて います。", "Cái túi này bị rách."], ["2", "その コピーきは こしょうして います。", "Cái máy photo đó bị hỏng."], ["3", "あの きは おれて います。", "Cái cây kia bị gãy."]]}, "a3": {"t": "練習A 3", "l": [["1", "『げんじものがたり』は {全部|ぜんぶ} よんで しまいました。", "Tôi đã đọc hết Genji Monogatari rồi."], ["2", "かんじの しゅくだいは もう やって しまいました。", "Bài tập kanji tôi đã làm xong rồi."], ["3", "レポートは {今晩|こんばん} かいて しまいます。", "Tối nay tôi sẽ viết xong báo cáo."], ["4", "しりょうは {金曜日|きんようび}までに つくって しまいます。", "Tôi sẽ làm xong tài liệu trước thứ Sáu."]]}, "a4": {"t": "練習A 4", "l": [["1", "{財布|さいふ}を おとして しまいました。", "Tôi đánh rơi mất ví rồi."], ["2", "{電話番号|でんわばんごう}を まちがえて しまいました。", "Tôi nhầm số điện thoại mất rồi."], ["3", "パソコンが こわれて しまいました。", "Máy tính bị hỏng mất rồi."]]}};
+var KT=[["kaiwa", "Hội thoại"], ["bunkei", "Mẫu câu"], ["reibun", "Ví dụ"], ["a1", "Luyện A1"], ["a2", "Luyện A2"], ["a3", "Luyện A3"], ["a4", "Luyện A4"]];
