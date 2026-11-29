@@ -4,6 +4,7 @@ var LESSONS={
 27:"Động từ khả năng, 見えます／聞こえます và 〜しか",
 28:"〜ながら, 〜て います (thói quen), 〜し、〜し và それで",
 29:"Trạng thái 〜て います, 〜て しまいました và それ／その／そう",
+30:"〜て あります, 〜て おきます, まだ và とか",
 32:"Thời tiết, sức khỏe và lời khuyên",
 33:"Mệnh lệnh, cấm đoán và truyền đạt lời nhắn",
 34:"Làm theo đúng như, sau khi và làm mà không",
