@@ -1,10 +1,13 @@
 // Mỗi bài một dòng, dạng số bài: "tên bài". Thêm dòng mới sau khi tạo thư mục bai-N.
 var LESSONS={
+1:"Giới thiệu bản thân: 〜は 〜です, 〜も, 〜の và 〜さん",
+2:"これ／それ／あれ, この／その／あの và そうです",
 26:"〜んです, 〜て いただけませんか và 〜たら いいですか",
 27:"Động từ khả năng, 見えます／聞こえます và 〜しか",
 28:"〜ながら, 〜て います (thói quen), 〜し、〜し và それで",
 29:"Trạng thái 〜て います, 〜て しまいました và それ／その／そう",
 30:"〜て あります, 〜て おきます, まだ và とか",
+31:"Thể ý định, 〜つもりです và 〜予定です",
 32:"Thời tiết, sức khỏe và lời khuyên",
 33:"Mệnh lệnh, cấm đoán và truyền đạt lời nhắn",
 34:"Làm theo đúng như, sau khi và làm mà không",
