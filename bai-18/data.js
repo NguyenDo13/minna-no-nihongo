@@ -1,0 +1,60 @@
+/* Dữ liệu riêng của bài 18. Khung chung ở ../assets/app.js. Chưa có 文型, 例文, 練習A: thêm vào KS/KT/AU sau. */
+var LESSON={"n": 18, "total": 50, "series": "Minna no Nihongo Sơ cấp", "title": "第18課", "sub": "Thể nguyên dạng, 〜ことが できます, sở thích (〜ことです), 〜まえに, なかなか và ぜひ", "video": {"youtube": "https://www.youtube.com/watch?v=Ud1BsWWi9Jg"}, "gram": "\n<h2>Giải thích ngữ pháp</h2>\n<p class=\"sub\">6 điểm ngữ pháp của bài 18.</p>\n\n<div class=\"card\"><h3>1. Thể nguyên dạng của động từ</h3>\n<div class=\"fm jp\">V <small>(thể ます)</small> → V <small>(thể nguyên dạng)</small></div>\n<p class=\"note\">Thể này là thể cơ bản của động từ, và là thể được viết trong từ điển. Cách tạo thể nguyên dạng từ thể ます theo từng nhóm động từ như sau (xem phần luyện tập A1, Bài 18 của Quyển chính).</p>\n<p class=\"note\"><b>1) Động từ nhóm I:</b> âm cuối cùng của thể ます thuộc hàng い, và chúng ta chỉ cần đổi âm này sang âm thuộc hàng <b>う</b>.</p>\n<div class=\"tbl\"><table><thead><tr><th>Thể ます</th><th>Nguyên dạng</th><th>Thể ます</th><th>Nguyên dạng</th></tr></thead><tbody><tr><td class=\"jp\">かきます</td><td class=\"jp\">かく</td><td class=\"jp\">いそぎます</td><td class=\"jp\">いそぐ</td></tr><tr><td class=\"jp\">よみます</td><td class=\"jp\">よむ</td><td class=\"jp\">あそびます</td><td class=\"jp\">あそぶ</td></tr><tr><td class=\"jp\">とります</td><td class=\"jp\">とる</td><td class=\"jp\">まちます</td><td class=\"jp\">まつ</td></tr><tr><td class=\"jp\">すいます</td><td class=\"jp\">すう</td><td class=\"jp\">はなします</td><td class=\"jp\">はなす</td></tr></tbody></table></div>\n<p class=\"note\"><b>2) Động từ nhóm II:</b> thêm <b>る</b> vào sau thể ます (bỏ ます).</p>\n<div class=\"tbl\"><table><thead><tr><th>Thể ます</th><th>Nguyên dạng</th></tr></thead><tbody><tr><td class=\"jp\">たべます</td><td class=\"jp\">たべる</td></tr><tr><td class=\"jp\">みます</td><td class=\"jp\">みる</td></tr></tbody></table></div>\n<p class=\"note\"><b>3) Động từ nhóm III:</b> thể nguyên dạng của します là <b>する</b>, của きます là <b>くる</b>.</p>\n</div>\n<div class=\"card\"><h3>2. Danh từ／Động từ thể nguyên dạng こと が できます: có thể ～</h3>\n<div class=\"fm jp\">{ N ／ V <small>(nguyên dạng)</small> こと } が できます</div>\n<p class=\"note\">できます là động từ biểu thị việc gì đó có thể được làm bởi năng lực mà người đó có, hoặc một hành vi nào đó có khả năng thực hiện được do hoàn cảnh đó tạo ra. Dùng trợ từ <b>が</b> để biểu thị tân ngữ của できます, danh từ hoặc cụm “động từ thể nguyên dạng こと” để biểu thị nội dung của năng lực hoặc khả năng.</p>\n<p class=\"note\"><b>1) Trường hợp của danh từ:</b> những danh từ chỉ động tác hoặc hành vi (うんてん, かいもの, スキー, ダンス, v.v.) được sử dụng. Và, những danh từ biểu thị kỹ năng như にほんご, ピアノ cũng được sử dụng.</p>\n<div class=\"ex\"><div class=\"jp\">① ミラーさんは 日本語が できます。</div><span>Anh Miller có thể nói tiếng Nhật.</span></div><div class=\"ex\"><div class=\"jp\">② 雪が たくさん 降りましたから、ことしは スキーが できます。</div><span>Vì tuyết rơi nhiều nên năm nay có thể trượt tuyết.</span></div><p class=\"note\"><b>2) Trường hợp của động từ:</b> khi muốn nói một hành vi nào đó có khả năng thực hiện được thì chúng ta thêm <b>こと</b> vào sau động từ ở thể nguyên dạng để chuyển nó thành danh ngữ, rồi tiếp tục thêm vào sau nó が できます.</p>\n<div class=\"ex\"><div class=\"jp\">③ ミラーさんは 漢字を 読む ことが できます。</div><span>Anh Miller có thể đọc chữ Hán. (danh ngữ: 漢字を 読む こと)</span></div><div class=\"ex\"><div class=\"jp\">④ カードで 払う ことが できます。</div><span>Có thể trả tiền bằng thẻ. (danh ngữ: カードで 払う こと)</span></div></div>\n<div class=\"card\"><h3>3. わたしの 趣味は {N／V nguyên dạng こと} です</h3>\n<div class=\"fm jp\">わたしの 趣味は { N ／ V <small>(nguyên dạng)</small> こと } です</div>\n<div class=\"ex\"><div class=\"jp\">⑤ わたしの 趣味は 音楽です。</div><span>Sở thích của tôi là âm nhạc.</span></div><p class=\"note\">Khi dùng danh ngữ “động từ thể nguyên dạng こと” thì chúng ta có thể diễn đạt cụ thể hơn nội dung của sở thích.</p>\n<div class=\"ex\"><div class=\"jp\">⑥ わたしの 趣味は 音楽を 聞く ことです。</div><span>Sở thích của tôi là nghe nhạc.</span></div></div>\n<div class=\"card\"><h3>4. 〜まえに、Động từ₂: trước (khi) ～</h3>\n<div class=\"fm jp\">{ V₁ <small>(nguyên dạng)</small> ／ N の ／ Số lượng từ <small>(thời gian)</small> } まえに、V₂</div>\n<p class=\"note\"><b>1) Trường hợp của động từ:</b> mẫu câu này biểu thị rằng Động từ₂ xảy ra trước Động từ₁. Chú ý là cho dù thời của câu (thời của Động từ₂) có ở thời quá khứ hoặc phi quá khứ thì Động từ₁ luôn ở thể nguyên dạng.</p>\n<div class=\"ex\"><div class=\"jp\">⑦ 日本へ 来る まえに、日本語を 勉強しました。</div><span>Trước khi đến Nhật tôi đã học tiếng Nhật.</span></div><div class=\"ex\"><div class=\"jp\">⑧ 寝る まえに、本を 読みます。</div><span>Trước khi đi ngủ, tôi đọc sách.</span></div><p class=\"note\"><b>2) Trường hợp của danh từ:</b> thêm <b>の</b> vào sau danh từ. Những danh từ chỉ động tác hoặc hành vi được sử dụng.</p>\n<div class=\"ex\"><div class=\"jp\">⑨ 食事の まえに、手を 洗います。</div><span>Trước bữa ăn, tôi rửa tay.</span></div><p class=\"note\"><b>3) Trường hợp của số lượng từ (thời gian):</b> chú ý <b>không</b> thêm の vào sau số lượng từ (thời gian).</p>\n<div class=\"ex\"><div class=\"jp\">⑩ 田中さんは 1時間まえに、出かけました。</div><span>Anh Tanaka đã đi ra ngoài cách đây 1 tiếng.</span></div></div>\n<div class=\"card\"><h3>5. なかなか</h3>\n<div class=\"fm jp\">なかなか + V <small>(phủ định)</small></div>\n<p class=\"note\">なかなか đi kèm với thể phủ định để biểu thị ý nghĩa “không dễ gì” hoặc “không đúng như điều kỳ vọng”.</p>\n<div class=\"ex\"><div class=\"jp\">⑪ 日本では なかなか 馬を 見る ことが できません。</div><span>Ở Nhật khó mà có cơ hội thấy ngựa.</span></div><p class=\"note\"><b>[Chú ý]</b> Câu ví dụ ⑪ (xem phần hội thoại, Bài 18, của Quyển chính) là câu đưa 日本で lên đầu câu làm chủ đề. Như vậy, khi muốn đưa danh từ đi cùng trợ từ で lên làm chủ đề thì dùng thành danh từ <b>では</b>. (xem phần Column 1 về trường hợp đưa các từ đi cùng những trợ từ khác が, を lên làm chủ đề.)</p>\n</div>\n<div class=\"card\"><h3>6. ぜひ</h3>\n<div class=\"fm jp\">ぜひ + biểu hiện nguyện vọng</div>\n<p class=\"note\">Từ này được dùng kèm với biểu hiện chỉ nguyện vọng của người nói để nhấn mạnh ý nghĩa đó.</p>\n<div class=\"ex\"><div class=\"jp\">⑫ ぜひ 北海道へ 行きたいです。</div><span>Tôi rất muốn đi Hokkaido.</span></div><div class=\"ex\"><div class=\"jp\">⑬ ぜひ 遊びに 来て ください。</div><span>Nhất định anh/chị phải đến chơi nhé.</span></div></div>\n", "extra": [{"id": "tk", "label": "Động tác", "html": "<h2 class=\"jp\"><ruby>動<rt>うご</rt></ruby>き · Động tác</h2>\n<p class=\"sub\">Từ và thông tin tham khảo của bài 18 (sách có kèm tranh minh họa từng động tác). 飛ぶ và 跳ぶ đều đọc là とぶ; trong flashcard mình ghi chú thêm [bay] / [nhảy] vào khóa để phân biệt.</p>\n<div class=\"tbl\"><table><tbody><tr><td class=\"k\" style=\"--h:170\"><b class=\"jp\">飛ぶ</b><small class=\"jp\">とぶ</small></td><td>bay</td></tr><tr><td class=\"k\" style=\"--h:170\"><b class=\"jp\">跳ぶ</b><small class=\"jp\">とぶ</small></td><td>nhảy</td></tr><tr><td class=\"k\" style=\"--h:170\"><b class=\"jp\">登る</b><small class=\"jp\">のぼる</small></td><td>leo</td></tr><tr><td class=\"k\" style=\"--h:170\"><b class=\"jp\">走る</b><small class=\"jp\">はしる</small></td><td>chạy</td></tr><tr><td class=\"k\" style=\"--h:170\"><b class=\"jp\">泳ぐ</b><small class=\"jp\">およぐ</small></td><td>bơi</td></tr><tr><td class=\"k\" style=\"--h:170\"><b class=\"jp\">もぐる</b></td><td>lặn</td></tr><tr><td class=\"k\" style=\"--h:170\"><b class=\"jp\">飛び込む</b><small class=\"jp\">とびこむ</small></td><td>nhảy xuống</td></tr><tr><td class=\"k\" style=\"--h:170\"><b class=\"jp\">逆立ちする</b><small class=\"jp\">さかだちする</small></td><td>lộn ngược, trồng cây chuối</td></tr><tr><td class=\"k\" style=\"--h:170\"><b class=\"jp\">はう</b></td><td>bò</td></tr><tr><td class=\"k\" style=\"--h:170\"><b class=\"jp\">ける</b></td><td>đá</td></tr><tr><td class=\"k\" style=\"--h:170\"><b class=\"jp\">振る</b><small class=\"jp\">ふる</small></td><td>vẫy</td></tr><tr><td class=\"k\" style=\"--h:170\"><b class=\"jp\">持ち上げる</b><small class=\"jp\">もちあげる</small></td><td>nâng, nhấc</td></tr><tr><td class=\"k\" style=\"--h:170\"><b class=\"jp\">投げる</b><small class=\"jp\">なげる</small></td><td>ném</td></tr><tr><td class=\"k\" style=\"--h:170\"><b class=\"jp\">たたく</b></td><td>đấm, đập, vỗ</td></tr><tr><td class=\"k\" style=\"--h:170\"><b class=\"jp\">引く</b><small class=\"jp\">ひく</small></td><td>kéo</td></tr><tr><td class=\"k\" style=\"--h:170\"><b class=\"jp\">押す</b><small class=\"jp\">おす</small></td><td>đẩy</td></tr><tr><td class=\"k\" style=\"--h:170\"><b class=\"jp\">曲げる</b><small class=\"jp\">まげる</small></td><td>uốn, gập, bẻ cong</td></tr><tr><td class=\"k\" style=\"--h:170\"><b class=\"jp\">伸ばす</b><small class=\"jp\">のばす</small></td><td>duỗi thẳng, kéo dài ra</td></tr><tr><td class=\"k\" style=\"--h:170\"><b class=\"jp\">転ぶ</b><small class=\"jp\">ころぶ</small></td><td>ngã</td></tr><tr><td class=\"k\" style=\"--h:170\"><b class=\"jp\">振り向く</b><small class=\"jp\">ふりむく</small></td><td>ngoảnh lại</td></tr></tbody></table></div>\n"}]};
+var V=`dt|できます||có thể (II)
+dt|あらいます|洗います|rửa (I)
+dt|ひきます|弾きます|chơi (nhạc cụ, pianô, v.v.) (I)
+dt|うたいます|歌います|hát (I)
+dt|あつめます|集めます|sưu tầm, thu thập, tập hợp (II)
+dt|すてます|捨てます|vứt, bỏ, bỏ đi (II)
+dt|かえます|換えます|đổi, trao đổi (II)
+dt|うんてんします|運転します|lái (III)
+dt|よやくします|予約します|đặt chỗ, đặt trước (III)
+kh|ピアノ||đàn pianô
+kh|～メートル||～ mét
+kh|げんきん|現金|tiền mặt
+kh|しゅみ|趣味|sở thích, thú vui
+kh|にっき|日記|nhật ký
+kh|おいのり|お祈り|việc cầu nguyện (～を します: cầu nguyện)
+kh|かちょう|課長|tổ trưởng
+kh|ぶちょう|部長|trưởng phòng
+kh|しゃちょう|社長|giám đốc
+kh|どうぶつ|動物|động vật
+kh|うま|馬|ngựa
+kh|インターネット||In-tơ-nét, Internet
+kh|とくに|特に|đặc biệt là
+kh|なかなか||khó mà, mãi mà (dùng với thể phủ định)
+kh|ぜひ||nhất định
+hc|へえ||Thế á! (dùng để biểu thị sự ngạc nhiên)
+hc|それは おもしろいですね。||(Điều đấy/Cái đấy) hay thật nhỉ.
+hc|ほんとうですか。||Thật không ạ?
+dd|ふるさと|故郷|Furusato (tên một bài hát có nghĩa là “quê nhà”)
+dd|ビートルズ||Beatles (một ban nhạc nổi tiếng nước Anh)
+dd|あきはばら|秋葉原|một quận ở Tokyo
+tk|とぶ[bay]|飛ぶ|bay
+tk|とぶ[nhảy]|跳ぶ|nhảy
+tk|のぼる|登る|leo
+tk|はしる|走る|chạy
+tk|およぐ|泳ぐ|bơi
+tk|もぐる||lặn
+tk|とびこむ|飛び込む|nhảy xuống
+tk|さかだちする|逆立ちする|lộn ngược, trồng cây chuối
+tk|はう||bò
+tk|ける||đá
+tk|ふる|振る|vẫy
+tk|もちあげる|持ち上げる|nâng, nhấc
+tk|なげる|投げる|ném
+tk|たたく||đấm, đập, vỗ
+tk|ひく|引く|kéo
+tk|おす|押す|đẩy
+tk|まげる|曲げる|uốn, gập, bẻ cong
+tk|のばす|伸ばす|duỗi thẳng, kéo dài ra
+tk|ころぶ|転ぶ|ngã
+tk|ふりむく|振り向く|ngoảnh lại`.split("\n").map(function(l){return l.split("|")});
+
+var G={"dt": ["Động từ", 215], "kh": ["Danh từ & từ khác", 40], "hc": ["Mẫu câu giao tiếp", 290], "dd": ["Tên riêng & địa danh", 330], "tk": ["Động tác", 170]};
+var Q=[["「読みます」の 辞書形(thể nguyên dạng)は？", ["読み", "読ま", "読む", "読んで"], 2, "Nhóm I: đổi âm hàng い sang hàng う: み → む."], ["「待ちます」の 辞書形(thể nguyên dạng)は？", ["待ちる", "待る", "待う", "待つ"], 3, "Nhóm I: ち → つ: 待ちます → 待つ."], ["ミラーさんは 日本語( ) できます。(Anh Miller có thể nói tiếng Nhật.)", ["が", "を", "に", "で"], 0, "Tân ngữ của できます dùng trợ từ が."], ["わたしの 趣味は 映画を 見る( )です。", ["もの", "とき", "こと", "ところ"], 2, "Cụ thể hóa sở thích: V nguyên dạng + ことです."], ["寝る( )、本を 読みます。(Trước khi đi ngủ, tôi đọc sách.)", ["あとで", "まえに", "ながら", "てから"], 1, "V nguyên dạng + まえに: hành động ở vế sau xảy ra trước."], ["日本では ( ) 馬を 見る ことが できません。(Ở Nhật khó mà thấy ngựa.)", ["ぜひ", "とても", "よく", "なかなか"], 3, "なかなか + phủ định: không dễ gì, khó mà."]];
+var AU={"kaiwa": "audio/kaiwa.mp3"};
+/* Mốc thời gian (giây) từng câu để luyện shadowing. Bổ sung sau khi có file mp3, dạng "kaiwa":[[bắt đầu,kết thúc],...] */
+var SG={};
+var KS={"kaiwa": {"t": "趣味は 何ですか", "l": [["山田", "サントスさんの {趣味|しゅみ}は {何|なん}ですか。", "Sở thích của anh Santos là gì?"], ["サントス", "{写真|しゃしん}です。", "Là chụp ảnh."], ["山田", "どんな {写真|しゃしん}を {撮|と}りますか。", "Anh chụp loại ảnh nào?"], ["サントス", "{動物|どうぶつ}の {写真|しゃしん}です。{特|とく}に {馬|うま}が {好|す}きです。", "Ảnh động vật. Tôi đặc biệt thích ngựa."], ["山田", "へえ、それは おもしろいですね。{日本|にほん}へ {来|き}てから、{馬|うま}の {写真|しゃしん}を {撮|と}りましたか。", "Thế à, hay nhỉ. Từ khi đến Nhật, anh đã chụp ảnh ngựa chưa?"], ["サントス", "いいえ。{日本|にほん}では なかなか {馬|うま}を {見|み}る ことが できません。", "Chưa. Ở Nhật khó mà có cơ hội thấy ngựa."], ["山田", "{北海道|ほっかいどう}に {馬|うま}が たくさん いますよ。", "Ở Hokkaido có rất nhiều ngựa đấy."], ["サントス", "ほんとうですか。じゃ、{夏休|なつやす}みに ぜひ {行|い}きたいです。", "Thật không ạ? Vậy kỳ nghỉ hè tôi nhất định muốn đi."]]}};
+var KT=[["kaiwa", "Hội thoại"]];
