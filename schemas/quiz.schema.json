@@ -1,0 +1,33 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Quiz mẫu",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "q",
+      "choices",
+      "answer"
+    ],
+    "properties": {
+      "q": {
+        "type": "string"
+      },
+      "choices": {
+        "type": "array",
+        "minItems": 2,
+        "items": {
+          "type": "string"
+        }
+      },
+      "answer": {
+        "type": "integer",
+        "minimum": 0,
+        "description": "Vị trí đáp án đúng, bắt đầu từ 0. Hãy đặt xen kẽ các vị trí."
+      },
+      "why": {
+        "type": "string"
+      }
+    }
+  }
+}

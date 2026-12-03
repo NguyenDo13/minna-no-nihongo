@@ -1,0 +1,65 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Ghi chú của tôi",
+  "type": "object",
+  "properties": {
+    "examples": {
+      "type": "array",
+      "description": "Ví dụ tự đặt",
+      "items": {
+        "type": "object",
+        "required": [
+          "jp"
+        ],
+        "properties": {
+          "card": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "Số thứ tự thẻ ngữ pháp (1, 2, 3…) để hiện ngay dưới thẻ đó"
+          },
+          "jp": {
+            "type": "string",
+            "description": "Câu tiếng Nhật, furigana {漢字|かな}"
+          },
+          "vi": {
+            "type": "string"
+          },
+          "note": {
+            "type": "string",
+            "description": "Ghi chú thêm cho ví dụ"
+          }
+        }
+      }
+    },
+    "insights": {
+      "type": "array",
+      "description": "Ý hay cần nhớ",
+      "items": {
+        "type": "object",
+        "required": [
+          "text"
+        ],
+        "properties": {
+          "card": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "tag": {
+            "type": "string",
+            "description": "Nhãn gom nhóm, ví dụ: hay nhầm, mẹo nhớ, lời thầy"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "vocab": {
+      "type": "object",
+      "description": "kana của từ → ghi chú hiện dưới nghĩa trong bảng từ vựng",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "n": 32,
+  "total": 50,
+  "series": "Minna no Nihongo Sơ cấp",
+  "title": "第32課",
+  "sub": "Thời tiết, sức khỏe và lời khuyên: học cách khuyên nhủ, đoán và nói về khả năng xảy ra.",
+  "video": {
+    "youtube": "https://www.youtube.com/watch?v=vDZdFJp54WU&pp=ygUYbWlubmEgbm8gbmlob25nbyBiw6BpIDMy",
+    "drive": "1p1wejFwH-unodPvHt2HbQCbzHhcH5oMD"
+  },
+  "extra": [
+    { "id": "wx", "label": "Dự báo thời tiết", "file": "extra-wx.html" }
+  ]
+}

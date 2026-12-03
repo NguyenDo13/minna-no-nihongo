@@ -1,0 +1,65 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Thông tin bài",
+  "type": "object",
+  "required": [
+    "n",
+    "total",
+    "series",
+    "title",
+    "sub"
+  ],
+  "properties": {
+    "n": {
+      "type": "integer"
+    },
+    "total": {
+      "type": "integer"
+    },
+    "series": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "sub": {
+      "type": "string"
+    },
+    "video": {
+      "type": "object",
+      "properties": {
+        "youtube": {
+          "type": "string"
+        },
+        "drive": {
+          "type": "string",
+          "description": "ID file Google Drive"
+        }
+      }
+    },
+    "extra": {
+      "type": "array",
+      "description": "Tab thông tin tham khảo. id không được là md hoặc nt",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "label",
+          "file"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "label": {
+            "type": "string"
+          },
+          "file": {
+            "type": "string",
+            "description": "Tên file HTML trong data/"
+          }
+        }
+      }
+    }
+  }
+}

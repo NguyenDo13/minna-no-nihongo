@@ -1,0 +1,38 @@
+[
+  {
+    "q": "Khuyên người bị sốt: “Anh/chị không nên tắm.” → おふろに ( ) ほうが いいですよ。",
+    "choices": ["入った", "入らない", "入る", "入って"],
+    "answer": 1,
+    "why": "Khuyên “không nên” dùng V thể ない + ほうが いいです."
+  },
+  {
+    "q": "Ngày mai có lẽ là ngày nghỉ. → あしたは 休み( )。",
+    "choices": ["だでしょう", "でしょう", "のでしょう", "かもでしょう"],
+    "answer": 1,
+    "why": "Danh từ và tính từ な bỏ だ trước でしょう."
+  },
+  {
+    "q": "「雨が 降るかも しれません」 có nghĩa là gì?",
+    "choices": ["Chắc chắn trời sẽ mưa", "Có thể trời sẽ mưa", "Nhất định không mưa", "Nên mang theo ô"],
+    "answer": 1,
+    "why": "かも しれません: ít khả năng nhưng vẫn có thể xảy ra."
+  },
+  {
+    "q": "3万円( )パソコンが 買えますか。",
+    "choices": ["で", "に", "を", "が"],
+    "answer": 0,
+    "why": "Lượng từ + で biểu thị mức giới hạn: với khoảng 3 vạn yên."
+  },
+  {
+    "q": "「かぜを ひきます」 có nghĩa là gì?",
+    "choices": ["Làm lạnh", "Bị cảm", "Bị bỏng", "Tạnh mưa"],
+    "answer": 1,
+    "why": "ひきます (nhóm I) đi với かぜを: bị cảm."
+  },
+  {
+    "q": "Muốn nói “Có chỗ nào hay không?” → ( ) いい 所、ありますか。",
+    "choices": ["どこか", "どこが", "なにか", "いつか"],
+    "answer": 0,
+    "why": "Cấu trúc: どこか + tính từ + ところ."
+  }
+]

@@ -1,0 +1,84 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Từ vựng",
+  "type": "object",
+  "required": [
+    "groups",
+    "words"
+  ],
+  "properties": {
+    "groups": {
+      "type": "object",
+      "description": "Mã nhóm → tên nhóm và màu (hue 0-360)",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "name",
+          "hue"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "hue": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 360
+          }
+        }
+      }
+    },
+    "words": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "g",
+          "kana",
+          "vi"
+        ],
+        "properties": {
+          "g": {
+            "type": "string",
+            "description": "Mã nhóm, phải có trong groups"
+          },
+          "kana": {
+            "type": "string",
+            "description": "Cách đọc kana, KHÔNG được trùng nhau trong một bài"
+          },
+          "kanji": {
+            "type": "string",
+            "description": "Chữ Hán (để \"\" nếu không có)"
+          },
+          "vi": {
+            "type": "string",
+            "description": "Nghĩa tiếng Việt"
+          },
+          "note": {
+            "type": "string",
+            "description": "Ghi chú riêng của bạn cho từ này (hiện dưới nghĩa)"
+          },
+          "ex": {
+            "type": "array",
+            "description": "Ví dụ riêng của bạn cho từ này",
+            "items": {
+              "type": "object",
+              "required": [
+                "jp"
+              ],
+              "properties": {
+                "jp": {
+                  "type": "string",
+                  "description": "Câu tiếng Nhật, furigana {漢字|かな}"
+                },
+                "vi": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

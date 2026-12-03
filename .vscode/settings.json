@@ -1,0 +1,39 @@
+{
+  "json.schemas": [
+    {
+      "fileMatch": [
+        "**/data/lesson.json"
+      ],
+      "url": "./schemas/lesson.schema.json"
+    },
+    {
+      "fileMatch": [
+        "**/data/vocab.json"
+      ],
+      "url": "./schemas/vocab.schema.json"
+    },
+    {
+      "fileMatch": [
+        "**/data/quiz.json"
+      ],
+      "url": "./schemas/quiz.schema.json"
+    },
+    {
+      "fileMatch": [
+        "**/data/shadowing.json"
+      ],
+      "url": "./schemas/shadowing.schema.json"
+    },
+    {
+      "fileMatch": [
+        "**/data/mondai.json"
+      ],
+      "url": "./schemas/mondai.schema.json"
+    }
+  ],
+  "files.associations": {
+    "bai-*/data/*.html": "html"
+  },
+  "editor.tabSize": 2,
+  "files.eol": "\n"
+}

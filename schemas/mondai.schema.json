@@ -1,0 +1,110 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Mondai theo giáo trình",
+  "type": "object",
+  "required": [
+    "sections"
+  ],
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "label": {
+      "type": "string",
+      "description": "Tên tab, mặc định Mondai"
+    },
+    "sub": {
+      "type": "string"
+    },
+    "sections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "title",
+          "questions"
+        ],
+        "properties": {
+          "title": {
+            "type": "string",
+            "description": "Ví dụ: 問題1, 練習B"
+          },
+          "instruction": {
+            "type": "string"
+          },
+          "audio": {
+            "type": "string",
+            "description": "Ví dụ audio/m1.mp3"
+          },
+          "questions": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "q",
+                "answer"
+              ],
+              "properties": {
+                "q": {
+                  "type": "string"
+                },
+                "choices": {
+                  "type": "array",
+                  "minItems": 2,
+                  "items": {
+                    "type": "string"
+                  },
+                  "description": "Có choices = trắc nghiệm (answer là số); không có = gõ lại (answer là chuỗi hoặc mảng các cách viết đúng)"
+                },
+                "answer": {
+                  "oneOf": [
+                    {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    }
+                  ]
+                },
+                "why": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "script": {
+            "type": "array",
+            "description": "Lời thoại (tapescript), ẩn trong mục xổ xuống",
+            "items": {
+              "type": "object",
+              "required": [
+                "jp"
+              ],
+              "properties": {
+                "who": {
+                  "type": "string",
+                  "description": "Người nói (không có furigana)"
+                },
+                "jp": {
+                  "type": "string",
+                  "description": "Câu tiếng Nhật, furigana dạng {漢字|かな}"
+                },
+                "vi": {
+                  "type": "string",
+                  "description": "Bản dịch tiếng Việt"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

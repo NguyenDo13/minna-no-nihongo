@@ -121,3 +121,15 @@ a.chip{text-decoration:none;color:inherit}
 .pn li{padding:6px 0;border-top:1px dashed color-mix(in srgb,var(--c) 35%,var(--ln))}
 .pn li small{display:block;color:var(--mut)}
 .pn .tel{margin-top:8px;font-weight:600;color:var(--c)}
+.mn{display:block;font-size:.85rem;color:var(--blue)}
+.vx{display:block;font-size:.9rem;border-left:3px solid var(--blue);padding-left:8px;margin-top:4px}
+.vx small{color:var(--mut)}
+.hide td.v:not(.show) .mn,.hide td.v:not(.show) .vx{filter:blur(6px)}
+.my{margin-top:12px;padding:10px 14px;border:1px dashed var(--blue);border-radius:10px;background:color-mix(in srgb,var(--blue) 7%,var(--sf))}
+.my:empty{display:none}
+.my::before{content:"Của tôi";display:block;font-size:.85rem;font-weight:600;color:var(--blue);margin-bottom:2px}
+.my .ex{border-left-color:var(--blue)}
+.my .mynote{font-size:.95rem;margin:6px 0}
+.mq{padding:12px 0;border-top:1px dashed var(--ln)}
+.mscript{margin-top:12px}
+

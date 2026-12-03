@@ -1,0 +1,246 @@
+{
+  "tabs": [
+    {
+      "id": "kaiwa",
+      "label": "Hội thoại",
+      "title": "これは どういう 意味ですか (Cái này nghĩa là gì vậy?)",
+      "audio": "audio/kaiwa.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "ワット",
+          "jp": "すみません。 わたしの {車|くるま}に こんな {紙|かみ}が はって あったんですが、この {漢字|かんじ}は {何|なん}と {読|よ}むんですか。",
+          "vi": "Xin lỗi. Trên xe của tôi có dán tờ giấy thế này, chữ Hán này đọc là gì vậy?"
+        },
+        { "who": "大学職員", "jp": "「ちゅうしゃいはん」です。", "vi": "Đọc là “chuusha-ihan”." },
+        {
+          "who": "ワット",
+          "jp": "ちゅうしゃいはん……、どういう {意味|いみ}ですか。",
+          "vi": "Chuusha-ihan… nghĩa là gì vậy?"
+        },
+        {
+          "who": "大学職員",
+          "jp": "{止|と}めては いけない {場所|ばしょ}に {車|くるま}を {止|と}めたと いう {意味|いみ}です。 どこに {止|と}めたんですか。",
+          "vi": "Nghĩa là anh đã đỗ xe ở nơi không được phép đỗ. Anh đỗ ở đâu vậy?"
+        },
+        {
+          "who": "ワット",
+          "jp": "{駅|えき}の {前|まえ}です。 {雑誌|ざっし}を {買|か}いに {行|い}って、10{分|ぷん}だけ……。",
+          "vi": "Ở trước nhà ga. Tôi đi mua tạp chí, chỉ khoảng 10 phút thôi…"
+        },
+        {
+          "who": "大学職員",
+          "jp": "{駅|えき}の {前|まえ}だったら、10{分|ぷん}でも だめですよ。",
+          "vi": "Nếu là trước nhà ga thì dù chỉ 10 phút cũng không được đâu."
+        },
+        {
+          "who": "ワット",
+          "jp": "そうですか。 {罰金|ばっきん}を {払|はら}わなければ なりませんか。",
+          "vi": "Vậy à. Tôi có phải nộp phạt không?"
+        },
+        {
+          "who": "大学職員",
+          "jp": "ええ、15,000{円|えん} {払|はら}わないと いけません。",
+          "vi": "Vâng, anh phải nộp 15.000 yên."
+        },
+        {
+          "who": "ワット",
+          "jp": "えっ。 15,000{円|えん}ですか。 {雑誌|ざっし}は 300{円|えん}だったんですけど……。",
+          "vi": "Hả? 15.000 yên sao? Tờ tạp chí chỉ có 300 yên thôi mà…"
+        }
+      ]
+    },
+    {
+      "id": "bunkei",
+      "label": "Mẫu câu",
+      "title": "文型 (Mẫu câu)",
+      "audio": "audio/bunkei.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "{急|いそ}げ。", "vi": "Nhanh lên!" },
+        { "who": "2", "jp": "{触|さわ}るな。", "vi": "Đừng sờ vào!" },
+        {
+          "who": "3",
+          "jp": "{立入禁止|たちいりきんし}は {入|はい}るなと いう {意味|いみ}です。",
+          "vi": "“Tachi-iri kinshi” nghĩa là cấm vào."
+        },
+        {
+          "who": "4",
+          "jp": "ミラーさんは {来週|らいしゅう} {大阪|おおさか}へ {出張|しゅっちょう}すると {言|い}って いました。",
+          "vi": "Anh Miller nói rằng tuần sau anh ấy đi công tác ở Osaka."
+        }
+      ]
+    },
+    {
+      "id": "reibun",
+      "label": "Ví dụ",
+      "title": "例文 (Ví dụ)",
+      "audio": "audio/reibun.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "だめだ。 もう {走|はし}れない。……{頑張|がんば}れ。 あと 500メートルだ。",
+          "vi": "Không được rồi. Tôi không chạy nổi nữa. …Cố lên! Chỉ còn 500 mét nữa thôi."
+        },
+        {
+          "who": "2",
+          "jp": "もう {時間|じかん}が ない。……まだ 1{分|ぷん} ある。 あきらめるな。",
+          "vi": "Hết thời gian rồi. …Vẫn còn 1 phút. Đừng bỏ cuộc!"
+        },
+        {
+          "who": "3",
+          "jp": "この {池|いけ}で {遊|あそ}んでは いけません。 あそこに「{入|はい}るな」と {書|か}いて ありますよ。……あ、ほんとうだ。",
+          "vi": "Không được chơi ở cái ao này. Ở kia có viết “Cấm vào” đấy. …À, đúng thật."
+        },
+        {
+          "who": "4",
+          "jp": "あの {漢字|かんじ}は {何|なん}と {読|よ}むんですか。……「きんえん」です。 たばこを {吸|す}っては いけないと いう {意味|いみ}です。",
+          "vi": "Chữ Hán kia đọc là gì? …Đọc là “kin’en”. Nghĩa là không được hút thuốc."
+        },
+        {
+          "who": "5",
+          "jp": "この マークは どういう {意味|いみ}ですか。……{洗濯機|せんたくき}で {洗|あら}えると いう {意味|いみ}です。",
+          "vi": "Ký hiệu này nghĩa là gì? …Nghĩa là có thể giặt bằng máy giặt."
+        },
+        {
+          "who": "6",
+          "jp": "グプタさんは いますか。……{今|いま} {出|で}かけて います。 30{分|ぷん}ぐらいで {戻|もど}ると {言|い}って いました。",
+          "vi": "Anh Gupta có ở đây không? …Anh ấy đang ra ngoài. Anh ấy nói khoảng 30 phút nữa sẽ quay lại."
+        },
+        {
+          "who": "7",
+          "jp": "すみませんが、{渡辺|わたなべ}さんに あしたの パーティーは 6{時|じ}からだと {伝|つた}えて いただけませんか。……わかりました。 6{時|じ}からですね。",
+          "vi": "Xin lỗi, anh/chị làm ơn nhắn với chị Watanabe là bữa tiệc ngày mai bắt đầu từ 6 giờ. …Tôi hiểu rồi. Từ 6 giờ nhỉ."
+        }
+      ]
+    },
+    {
+      "id": "a1",
+      "label": "Luyện A1",
+      "title": "練習A 1 (ます形 → 命令形 → 禁止形)",
+      "audio": "audio/a1.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "I", "jp": "いいます → いえ → いうな", "vi": "nói" },
+        { "who": "I", "jp": "かきます → かけ → かくな", "vi": "viết" },
+        { "who": "I", "jp": "およぎます → およげ → およぐな", "vi": "bơi" },
+        { "who": "I", "jp": "だします → だせ → だすな", "vi": "gửi, nộp" },
+        { "who": "I", "jp": "たちます → たて → たつな", "vi": "đứng" },
+        { "who": "I", "jp": "あそびます → あそべ → あそぶな", "vi": "chơi" },
+        { "who": "I", "jp": "のみます → のめ → のむな", "vi": "uống" },
+        { "who": "I", "jp": "すわります → すわれ → すわるな", "vi": "ngồi" },
+        { "who": "II", "jp": "やめます → やめろ → やめるな", "vi": "bỏ, thôi" },
+        { "who": "II", "jp": "でます → でろ → でるな", "vi": "ra" },
+        { "who": "II", "jp": "みます → みろ → みるな", "vi": "xem" },
+        { "who": "II", "jp": "おります → おりろ → おりるな", "vi": "xuống" },
+        { "who": "III", "jp": "きます → こい → くるな", "vi": "đến" },
+        { "who": "III", "jp": "します → しろ → するな", "vi": "làm" }
+      ]
+    },
+    {
+      "id": "a2",
+      "label": "Luyện A2",
+      "title": "練習A 2 (命令形・禁止形)",
+      "audio": "audio/a2.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "にげろ。", "vi": "Trốn đi!" },
+        { "who": "2", "jp": "{交通規則|こうつうきそく}を まもれ。", "vi": "Hãy tuân thủ luật giao thông!" },
+        { "who": "3", "jp": "うごくな。", "vi": "Không được động đậy!" },
+        { "who": "4", "jp": "{電車|でんしゃ}の {中|なか}で さわぐな。", "vi": "Không được làm ồn trên tàu điện!" }
+      ]
+    },
+    {
+      "id": "a3",
+      "label": "Luyện A3",
+      "title": "練習A 3 (〜と 書いて あります / 読みます)",
+      "audio": "audio/a3.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "あそこに「くるまを とめるな」と {書|か}いて あります。",
+          "vi": "Ở kia có viết “Không được đỗ xe”."
+        },
+        {
+          "who": "2",
+          "jp": "あの {漢字|かんじ}は「いりぐち」と {読|よ}みます。",
+          "vi": "Chữ Hán kia đọc là “iriguchi”."
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "label": "Luyện A4",
+      "title": "練習A 4 (〜と いう 意味です)",
+      "audio": "audio/a4.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "この マークは とまれと いう {意味|いみ}です。",
+          "vi": "Ký hiệu này có nghĩa là hãy dừng lại."
+        },
+        {
+          "who": "2",
+          "jp": "この マークは {水|みず}で あらっては いけないと いう {意味|いみ}です。",
+          "vi": "Ký hiệu này có nghĩa là không được giặt bằng nước."
+        },
+        {
+          "who": "3",
+          "jp": "この マークは リサイクルできると いう {意味|いみ}です。",
+          "vi": "Ký hiệu này có nghĩa là có thể tái chế."
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "label": "Luyện A5",
+      "title": "練習A 5 (〜と 言って いました)",
+      "audio": "audio/a5.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "{山田|やまだ}さんは あした 5{時|じ}に くると {言|い}って いました。",
+          "vi": "Anh Yamada nói rằng ngày mai 5 giờ anh ấy sẽ đến."
+        },
+        {
+          "who": "2",
+          "jp": "{山田|やまだ}さんは {締|し}め{切|き}りに まに あわないと {言|い}って いました。",
+          "vi": "Anh Yamada nói rằng anh ấy không kịp hạn chót."
+        },
+        {
+          "who": "3",
+          "jp": "{山田|やまだ}さんは きのう {荷物|にもつ}を おくったと {言|い}って いました。",
+          "vi": "Anh Yamada nói rằng hôm qua anh ấy đã gửi hành lý."
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "label": "Luyện A6",
+      "title": "練習A 6 (〜と 伝えて いただけませんか)",
+      "audio": "audio/a6.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "{田中|たなか}さんに 10{分|ぷん}ほど おくれると {伝|つた}えて いただけませんか。",
+          "vi": "Anh/chị làm ơn nhắn với anh Tanaka là tôi sẽ trễ khoảng 10 phút được không?"
+        },
+        {
+          "who": "2",
+          "jp": "{田中|たなか}さんに {土曜日|どようび}は {都合|つごう}が わるいと {伝|つた}えて いただけませんか。",
+          "vi": "Anh/chị làm ơn nhắn với anh Tanaka là thứ Bảy tôi không tiện được không?"
+        },
+        {
+          "who": "3",
+          "jp": "{田中|たなか}さんに {締|し}め{切|き}りは あさってだと {伝|つた}えて いただけませんか。",
+          "vi": "Anh/chị làm ơn nhắn với anh Tanaka là hạn chót là ngày kia được không?"
+        }
+      ]
+    }
+  ]
+}

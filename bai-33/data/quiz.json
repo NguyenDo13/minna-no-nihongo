@@ -1,0 +1,38 @@
+[
+  {
+    "q": "Thể mệnh lệnh của 書きます (nhóm I) là gì?",
+    "choices": ["書け", "書けろ", "書くな", "書いて"],
+    "answer": 0,
+    "why": "Nhóm I: đổi âm cuối của thể ます từ dãy い sang dãy え: かきます → かけ."
+  },
+  {
+    "q": "Thể mệnh lệnh của 食べます (nhóm II) là gì?",
+    "choices": ["食べれ", "食べろ", "食べな", "食べよう"],
+    "answer": 1,
+    "why": "Nhóm II: bỏ ます rồi thêm ろ: たべます → たべろ."
+  },
+  {
+    "q": "Thể cấm chỉ của 行きます là gì?",
+    "choices": ["行くな", "行けな", "行かな", "行きな"],
+    "answer": 0,
+    "why": "Thể cấm chỉ: động từ thể từ điển + な."
+  },
+  {
+    "q": "Biển báo 「立入禁止」 có nghĩa là gì?",
+    "choices": ["Lối vào", "Cấm vào", "Đang sử dụng", "Miễn phí"],
+    "answer": 1,
+    "why": "立入禁止 (たちいりきんし) nghĩa là cấm vào."
+  },
+  {
+    "q": "田中さんは あした 休む( ) 言って いました。",
+    "choices": ["と", "を", "に", "が"],
+    "answer": 0,
+    "why": "Trích dẫn lời người thứ ba: câu thể thông thường + と 言って いました."
+  },
+  {
+    "q": "渡辺さんに 6時からだと ( ) いただけませんか。",
+    "choices": ["伝えて", "伝える", "伝えた", "伝えない"],
+    "answer": 0,
+    "why": "Nhờ nhắn lại: câu thể thông thường + と 伝えて いただけませんか."
+  }
+]
