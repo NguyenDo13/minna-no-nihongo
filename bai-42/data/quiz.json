@@ -1,0 +1,38 @@
+[
+  {
+    "q": "自分の 店を 持つ( )、貯金して います。",
+    "choices": ["ために", "のに", "ように", "ので"],
+    "answer": 0,
+    "why": "Mục tiêu có chủ ý (mở cửa hàng) + thể từ điển: 〜ために."
+  },
+  {
+    "q": "日本語が 上手に なる( )、毎日 勉強して います。",
+    "choices": ["ように", "ために", "のに", "から"],
+    "answer": 0,
+    "why": "「なります」 dùng được cả hai; ở đây chỉ trạng thái 'giỏi lên' nên dùng 〜ように (bài 36)."
+  },
+  {
+    "q": "この はさみは 花を 切る( ) 使います。",
+    "choices": ["のに", "ために", "ように", "ので"],
+    "answer": 0,
+    "why": "Công dụng của đồ vật: V thể từ điển の + に + 使います."
+  },
+  {
+    "q": "「半分も 貯金する」 の 「も」 có nghĩa gì?",
+    "choices": ["Người nói cảm thấy số lượng là nhiều", "Ít nhất một nửa", "Không đến một nửa", "Chỉ một nửa"],
+    "answer": 0,
+    "why": "Lượng từ + も: nhiều hơn dự tính. Lượng từ + は: mức tối thiểu."
+  },
+  {
+    "q": "チキンラーメンは 安藤百福( ) 発明されました。",
+    "choices": ["によって", "に", "を", "で"],
+    "answer": 0,
+    "why": "Động từ sáng tạo/phát minh ở thể bị động dùng 〜に よって."
+  },
+  {
+    "q": "この 橋を 造る( ) 何年 かかりましたか。",
+    "choices": ["のに", "ために", "ように", "ので"],
+    "answer": 0,
+    "why": "Thời gian/tiền bạc 'かかります' đi với V の + に."
+  }
+]

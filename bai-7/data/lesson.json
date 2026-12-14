@@ -1,0 +1,11 @@
+{
+  "n": 7,
+  "total": 50,
+  "series": "Minna no Nihongo Sơ cấp",
+  "title": "第7課",
+  "sub": "〜で (công cụ), あげます／もらいます, もう〜ました và tỉnh lược trợ từ",
+  "video": { "youtube": "https://www.youtube.com/watch?v=xpCIReYtPYA" },
+  "extra": [
+    { "id": "gd", "label": "Gia đình", "file": "extra-gd.html" }
+  ]
+}

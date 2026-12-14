@@ -1,0 +1,14 @@
+{
+  "n": 35,
+  "total": 50,
+  "series": "Minna no Nihongo Sơ cấp",
+  "title": "第35課",
+  "sub": "Thể điều kiện 〜ば và 〜なら, xin lời khuyên, và tục ngữ Nhật Bản.",
+  "video": {
+    "youtube": "https://www.youtube.com/watch?v=U7MPXRZrfho",
+    "drive": "1p1wejFwH-unodPvHt2HbQCbzHhcH5oMD"
+  },
+  "extra": [
+    { "id": "ky", "label": "Tục ngữ", "file": "extra-ky.html" }
+  ]
+}

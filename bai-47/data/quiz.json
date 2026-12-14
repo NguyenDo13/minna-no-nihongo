@@ -1,0 +1,43 @@
+[
+  {
+    "q": "天気予報に よると、あしたは 雨が 降る( )です。",
+    "choices": ["そう", "よう", "はず", "ところ"],
+    "answer": 0,
+    "why": "〜に よると + thể thông thường + そうです: truyền đạt thông tin nghe được."
+  },
+  {
+    "q": "Trời trông có vẻ sắp mưa (nhìn dấu hiệu bên ngoài): 雨が ( )そうです。",
+    "choices": ["降り", "降る", "降った", "降って"],
+    "answer": 0,
+    "why": "Bài 43: V thể ます bỏ ます + そうです. Còn 降るそうです = nghe nói trời mưa."
+  },
+  {
+    "q": "隣の 部屋に だれか いる( )です。 (Hình như có ai đó)",
+    "choices": ["よう", "そう", "はず", "ところ"],
+    "answer": 0,
+    "why": "〜ようです: suy đoán dựa trên tình huống (nghe thấy tiếng, thấy đèn sáng…)."
+  },
+  {
+    "q": "にぎやかな 声が ( )ね。",
+    "choices": ["します", "あります", "います", "なります"],
+    "answer": 0,
+    "why": "声／音／におい／味が します: cảm nhận bằng giác quan."
+  },
+  {
+    "q": "あれは 事故( )ようですね。",
+    "choices": ["の", "な", "だ", "に"],
+    "answer": 0,
+    "why": "Danh từ + の + ようです."
+  },
+  {
+    "q": "「ミラーさんは 忙しい ようです」 khác 「忙しそうです」 ở điểm nào?",
+    "choices": [
+      "Phán đoán dựa trên tình huống",
+      "Chỉ nhìn dáng vẻ bên ngoài",
+      "Nghe người khác nói lại",
+      "Chắc chắn 100%"
+    ],
+    "answer": 0,
+    "why": "〜ようです: phán đoán từ tình huống; 〜そうです (Bài 43): ấn tượng từ vẻ bề ngoài."
+  }
+]

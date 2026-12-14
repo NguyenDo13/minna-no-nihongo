@@ -1,0 +1,43 @@
+[
+  {
+    "q": "「説明書の ( )、組み立てました。」 Điền từ thích hợp.",
+    "choices": ["とおりに", "あとで", "ないで", "てから"],
+    "answer": 0,
+    "why": "Danh từ の + とおりに: làm theo đúng chuẩn mà danh từ biểu thị."
+  },
+  {
+    "q": "ごはんを ( ) あとで、歯を 磨きます。",
+    "choices": ["食べた", "食べる", "食べて", "食べない"],
+    "answer": 0,
+    "why": "V thể た + あとで: sau khi làm xong việc trước."
+  },
+  {
+    "q": "コーヒーは 砂糖を ( ) 飲みます。 (Uống cà phê mà không cho đường)",
+    "choices": ["入れないで", "入れなくて", "入れなかった", "入れて ない"],
+    "answer": 0,
+    "why": "V thể ない + で: làm việc sau mà không làm việc trước."
+  },
+  {
+    "q": "Sau khi xong việc, đi uống nhé: 仕事の ( )、飲みに 行きませんか。",
+    "choices": ["あとで", "とおりに", "ないで", "ために"],
+    "answer": 0,
+    "why": "Danh từ の + あとで: sau khi (danh từ) xong."
+  },
+  {
+    "q": "「やじるし」 nghĩa là gì?",
+    "choices": ["Đường kẻ", "Mũi tên", "Hình minh họa", "Sách hướng dẫn"],
+    "answer": 1,
+    "why": "矢印 (やじるし) là mũi tên, ký hiệu hướng."
+  },
+  {
+    "q": "傘を 持たないで 出かけます。 Câu này có nghĩa là gì?",
+    "choices": [
+      "Ra ngoài mà không mang ô",
+      "Ra ngoài vì không có ô",
+      "Ra ngoài sau khi mua ô",
+      "Mang ô ra ngoài"
+    ],
+    "answer": 0,
+    "why": "V ない + で nghĩa là làm việc sau mà không làm việc trước."
+  }
+]

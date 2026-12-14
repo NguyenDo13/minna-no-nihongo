@@ -1,0 +1,44 @@
+[
+  {
+    "q": "カードを なくした ( )、すぐ 連絡して ください。",
+    "choices": ["場合は", "のに", "ので", "ても"],
+    "answer": 0,
+    "why": "〜場合は: trong trường hợp ~, phần sau nêu cách xử lý."
+  },
+  {
+    "q": "領収書が 必要( ) 場合は、言って ください。",
+    "choices": ["な", "の", "だ", "で"],
+    "answer": 0,
+    "why": "Aな bỏ な → giữ な trước 場合: 必要な 場合は."
+  },
+  {
+    "q": "火事や 地震( ) 場合は、エレベーターを 使わないで ください。",
+    "choices": ["の", "な", "だ", "に"],
+    "answer": 0,
+    "why": "Danh từ + の + 場合は."
+  },
+  {
+    "q": "約束を した( )、彼女は 来ませんでした。",
+    "choices": ["のに", "ても", "ば", "と"],
+    "answer": 0,
+    "why": "〜のに: kết quả trái dự đoán, thể hiện sự bất ngờ/không bằng lòng."
+  },
+  {
+    "q": "きょうは 日曜日( )、働かなければ なりません。",
+    "choices": ["なのに", "だのに", "のに", "でのに"],
+    "answer": 0,
+    "why": "Danh từ + のに: 〜だ đổi thành 〜な → 日曜日なのに."
+  },
+  {
+    "q": "あした 雨が 降っ( )、サッカーを します。",
+    "choices": ["ても", "のに", "ので", "から"],
+    "answer": 0,
+    "why": "Điều kiện giả định, kết quả không đổi: 〜ても. Không dùng 〜のに (nói về việc đã xảy ra)."
+  },
+  {
+    "q": "「冬なのに、桜が 咲いて いますね」 thể hiện điều gì?",
+    "choices": ["Ngạc nhiên vì trái với dự đoán", "Điều kiện giả định", "Mục đích", "Lý do"],
+    "answer": 0,
+    "why": "〜のに biểu thị kết quả ngược với dự đoán, kèm cảm giác bất ngờ."
+  }
+]

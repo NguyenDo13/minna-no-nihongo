@@ -1,0 +1,233 @@
+{
+  "tabs": [
+    {
+      "id": "kaiwa",
+      "label": "Hội thoại",
+      "title": "出張も 多いし、試験も あるし…… (Vừa đi công tác nhiều, vừa có kỳ thi…)",
+      "audio": "audio/kaiwa.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "小川幸子",
+          "jp": "ミラーさん、ちょっと お{願|ねが}いが あるんですが。",
+          "vi": "Anh Miller, tôi có chút việc muốn nhờ."
+        },
+        { "who": "ミラー", "jp": "{何|なん}ですか。", "vi": "Việc gì vậy?" },
+        {
+          "who": "小川幸子",
+          "jp": "{実|じつ}は 8{月|がつ}に オーストラリアへ ホームステイに {行|い}くんです。",
+          "vi": "Thực ra tháng 8 tôi sẽ đi homestay ở Úc."
+        },
+        { "who": "ミラー", "jp": "ホームステイですか。 いいですね。", "vi": "Homestay à? Thích nhỉ." },
+        {
+          "who": "小川幸子",
+          "jp": "ええ。 それで {今|いま} {友達|ともだち}と {英語|えいご}を {勉強|べんきょう}して いるんですが……。",
+          "vi": "Vâng. Vì thế bây giờ tôi đang học tiếng Anh với bạn…"
+        },
+        { "who": "ミラー", "jp": "ええ。", "vi": "Ừm." },
+        {
+          "who": "小川幸子",
+          "jp": "なかなか {上手|じょうず}に ならないんです。 {先生|せんせい}も いないし、{英語|えいご}で {話|はな}す チャンスも ないし……。 ミラーさん、{会話|かいわ}の {先生|せんせい}に なって いただけませんか。",
+          "vi": "Mãi mà không giỏi lên được. Vừa không có giáo viên, vừa không có cơ hội nói tiếng Anh… Anh Miller, anh làm giáo viên hội thoại cho tôi được không?"
+        },
+        {
+          "who": "ミラー",
+          "jp": "え？ {先生|せんせい}に？ うーん、ちょっと {仕事|しごと}が……。",
+          "vi": "Hả? Làm giáo viên á? Ừm, công việc hơi…"
+        },
+        {
+          "who": "小川幸子",
+          "jp": "お{暇|ひま}な とき、お{茶|ちゃ}でも {飲|の}みながら……。",
+          "vi": "Lúc rảnh, vừa uống trà vừa…"
+        },
+        {
+          "who": "ミラー",
+          "jp": "うーん、{出張|しゅっちょう}も {多|おお}いし、もうすぐ {日本語|にほんご}の {試験|しけん}も あるし……。",
+          "vi": "Ừm, tôi đi công tác nhiều, lại sắp có kỳ thi tiếng Nhật nữa…"
+        },
+        { "who": "小川幸子", "jp": "そうですか。", "vi": "Vậy à." },
+        { "who": "ミラー", "jp": "すみません。", "vi": "Xin lỗi chị." }
+      ]
+    },
+    {
+      "id": "bunkei",
+      "label": "Mẫu câu",
+      "title": "文型 (Mẫu câu)",
+      "audio": "audio/bunkei.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "{音楽|おんがく}を {聞|き}きながら {食事|しょくじ}します。",
+          "vi": "Tôi vừa nghe nhạc vừa ăn cơm."
+        },
+        { "who": "2", "jp": "{毎朝|まいあさ} ジョギングを して います。", "vi": "Sáng nào tôi cũng chạy bộ." },
+        {
+          "who": "3",
+          "jp": "{地下鉄|ちかてつ}は {速|はや}いし、{安|やす}いし、{地下鉄|ちかてつ}で {行|い}きましょう。",
+          "vi": "Tàu điện ngầm vừa nhanh vừa rẻ, nên đi bằng tàu điện ngầm đi."
+        }
+      ]
+    },
+    {
+      "id": "reibun",
+      "label": "Ví dụ",
+      "title": "例文 (Ví dụ)",
+      "audio": "audio/reibun.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "{眠|ねむ}い とき、ガムを かみながら {運転|うんてん}します。……そうですか。 わたしは {車|くるま}を {止|と}めて、しばらく {寝|ね}ます。",
+          "vi": "Khi buồn ngủ, tôi vừa nhai kẹo cao su vừa lái xe. …Vậy à. Tôi thì dừng xe lại ngủ một lúc."
+        },
+        {
+          "who": "2",
+          "jp": "{音楽|おんがく}を {聞|き}きながら {勉強|べんきょう}しますか。……いいえ。 {勉強|べんきょう}する ときは、{音楽|おんがく}を {聞|き}きません。",
+          "vi": "Anh vừa nghe nhạc vừa học à? …Không. Khi học tôi không nghe nhạc."
+        },
+        {
+          "who": "3",
+          "jp": "{彼|かれ}は {働|はたら}きながら {大学|だいがく}で {勉強|べんきょう}して います。……そうですか。 {偉|えら}いですね。",
+          "vi": "Anh ấy vừa đi làm vừa học đại học. …Vậy à. Giỏi nhỉ."
+        },
+        {
+          "who": "4",
+          "jp": "{休|やす}みの {日|ひ}は いつも {何|なに}を して いますか。……そうですね。 たいてい {絵|え}を かいて います。",
+          "vi": "Ngày nghỉ anh thường làm gì? …Ừm, thường thì tôi vẽ tranh."
+        },
+        {
+          "who": "5",
+          "jp": "ワット{先生|せんせい}は {熱心|ねっしん}だし、おもしろいし、それに {経験|けいけん}も あります。……いい {先生|せんせい}ですね。",
+          "vi": "Thầy Watt nhiệt tình, vui tính, lại còn có kinh nghiệm. …Giáo viên tốt nhỉ."
+        },
+        {
+          "who": "6",
+          "jp": "よく この すし{屋|や}へ {来|く}るんですか。……ええ。 ここは {値段|ねだん}も {安|やす}いし、{魚|さかな}も {新|あたら}しいし、よく {食|た}べに {来|き}ます。",
+          "vi": "Anh hay đến tiệm sushi này à? …Vâng. Ở đây giá rẻ, cá lại tươi nên tôi hay đến ăn."
+        },
+        {
+          "who": "7",
+          "jp": "どうして {富士大学|ふじだいがく}を {選|えら}んだんですか。……{富士大学|ふじだいがく}は {有名|ゆうめい}だし、いい {先生|せんせい}も {多|おお}いし、{寮|りょう}も ありますから。",
+          "vi": "Tại sao anh chọn đại học Fuji? …Vì đại học Fuji nổi tiếng, có nhiều giáo viên giỏi, lại có ký túc xá."
+        }
+      ]
+    },
+    {
+      "id": "a1",
+      "label": "Luyện A1",
+      "title": "練習A 1 (〜ながら)",
+      "audio": "audio/a1.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "{写真|しゃしん}を みせながら {説明|せつめい}します。",
+          "vi": "Tôi vừa cho xem ảnh vừa giải thích."
+        },
+        {
+          "who": "2",
+          "jp": "ガムを かみながら {先生|せんせい}の {話|はなし}を {聞|き}いては いけません。",
+          "vi": "Không được vừa nhai kẹo cao su vừa nghe thầy giảng."
+        },
+        {
+          "who": "3",
+          "jp": "{大学|だいがく}で はたらきながら {日本語|にほんご}を {勉強|べんきょう}して います。",
+          "vi": "Tôi vừa làm ở trường đại học vừa học tiếng Nhật."
+        },
+        {
+          "who": "4",
+          "jp": "{大学|だいがく}で おしえながら {研究|けんきゅう}して います。",
+          "vi": "Tôi vừa dạy vừa nghiên cứu ở trường đại học."
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "label": "Luyện A2",
+      "title": "練習A 2 (V て います: thói quen)",
+      "audio": "audio/a2.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "{休|やす}みの {日|ひ}は {絵|え}を かいて います。", "vi": "Ngày nghỉ tôi vẽ tranh." },
+        {
+          "who": "2",
+          "jp": "{休|やす}みの {日|ひ}は {息子|むすこ}と {釣|つ}りに いって います。",
+          "vi": "Ngày nghỉ tôi đi câu cá với con trai."
+        },
+        {
+          "who": "3",
+          "jp": "{休|やす}みの {日|ひ}は {娘|むすめ}と {買|か}い{物|もの}に {行|い}ったり、{映画|えいが}を {見|み}たり して います。",
+          "vi": "Ngày nghỉ tôi đi mua sắm hoặc xem phim với con gái."
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "label": "Luyện A3",
+      "title": "練習A 3 (〜し、〜し、それに)",
+      "audio": "audio/a3.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "{鈴木|すずき}さんは ピアノも ひけるし、{歌|うた}も うたえるし、それに ダンスも できます。",
+          "vi": "Anh Suzuki chơi được piano, hát được, lại còn nhảy được nữa."
+        },
+        {
+          "who": "2",
+          "jp": "{鈴木|すずき}さんは わかいし、{体|からだ}も おおきいし、それに {力|ちから}も {強|つよ}いです。",
+          "vi": "Anh Suzuki trẻ, thân hình to lớn, lại còn khỏe nữa."
+        },
+        {
+          "who": "3",
+          "jp": "{鈴木|すずき}さんは まじめだし、{中国語|ちゅうごくご}も じょうずだし、それに {経験|けいけん}も あります。",
+          "vi": "Anh Suzuki nghiêm túc, giỏi tiếng Trung, lại còn có kinh nghiệm."
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "label": "Luyện A4",
+      "title": "練習A 4 (〜し、〜し + kết luận)",
+      "audio": "audio/a4.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "この {店|みせ}は しずかだし、ひろいし、いつも ここで {食|た}べて います。",
+          "vi": "Quán này yên tĩnh, rộng rãi nên tôi luôn ăn ở đây."
+        },
+        {
+          "who": "2",
+          "jp": "この {店|みせ}は {値段|ねだん}も やすいし、{味|あじ}も いいし、いつも ここで {食|た}べて います。",
+          "vi": "Quán này giá rẻ, vị cũng ngon nên tôi luôn ăn ở đây."
+        },
+        {
+          "who": "3",
+          "jp": "この {店|みせ}は おすしも あるし、カレーライスも あるし、いつも ここで {食|た}べて います。",
+          "vi": "Quán này có cả sushi lẫn cà ri nên tôi luôn ăn ở đây."
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "label": "Luyện A5",
+      "title": "練習A 5 (Nêu lý do bằng 〜し、〜から)",
+      "audio": "audio/a5.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "どうして {日本|にほん}の アニメが {好|す}きなんですか。……{話|はなし}も おもしろいし、{絵|え}も きれいだし、{日本語|にほんご}も べんきょうできますから。",
+          "vi": "Sao anh thích anime Nhật? …Vì cốt truyện hay, tranh đẹp, lại học được tiếng Nhật nữa."
+        },
+        {
+          "who": "2",
+          "jp": "どうして {日本|にほん}の アニメが {好|す}きなんですか。……{音楽|おんがく}も すてきだし、{夢|ゆめ}も あるし、{日本|にほん}の ことも わかりますから。",
+          "vi": "Sao anh thích anime Nhật? …Vì nhạc hay, có ước mơ, lại hiểu thêm về Nhật Bản."
+        }
+      ]
+    }
+  ]
+}

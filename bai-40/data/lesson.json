@@ -1,0 +1,11 @@
+{
+  "n": 40,
+  "total": 50,
+  "series": "Minna no Nihongo Sơ cấp",
+  "title": "第40課",
+  "sub": "Lồng câu nghi vấn vào câu, thử làm bằng 〜てみます, và danh từ hóa tính từ bằng 〜さ.",
+  "video": { "youtube": "https://www.youtube.com/watch?v=O8SxWokjES4" },
+  "extra": [
+    { "id": "dv", "label": "Đơn vị & hình", "file": "extra-dv.html" }
+  ]
+}

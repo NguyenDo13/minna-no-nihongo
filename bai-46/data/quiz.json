@@ -1,0 +1,43 @@
+[
+  {
+    "q": "会議は 今から 始まる ( )です。",
+    "choices": ["ところ", "ばかり", "はず", "ほう"],
+    "answer": 0,
+    "why": "V thể từ điển + ところです: sắp sửa bắt đầu."
+  },
+  {
+    "q": "故障の 原因は わかりましたか。……いいえ、今 調べて いる ( )です。",
+    "choices": ["ところ", "ばかり", "はず", "わけ"],
+    "answer": 0,
+    "why": "V ている + ところです: đang diễn ra."
+  },
+  {
+    "q": "この ビデオカメラ、先週 買った ( )なのに、動かないんです。",
+    "choices": ["ばかり", "ところ", "はず", "つもり"],
+    "answer": 0,
+    "why": "V た + ばかり: vừa mới (theo cảm nhận của người nói)."
+  },
+  {
+    "q": "ミラーさんは もうすぐ 来る( )です。 さっき 駅から 電話が ありましたから。",
+    "choices": ["はず", "ところ", "ばかり", "つもり"],
+    "answer": 0,
+    "why": "〜はずです: phán đoán chắc chắn dựa trên căn cứ."
+  },
+  {
+    "q": "「たった今」 thường đi với dạng nào?",
+    "choices": ["V た ところです", "V ている ところです", "V る ところです", "V ない はずです"],
+    "answer": 0,
+    "why": "たった今 + V た + ところです: vừa mới kết thúc."
+  },
+  {
+    "q": "「ミラーさんは 会議室に いる はずです」 có nghĩa là?",
+    "choices": [
+      "Chắc chắn là anh Miller đang ở phòng họp",
+      "Anh Miller vừa mới ở phòng họp",
+      "Anh Miller sắp vào phòng họp",
+      "Anh Miller muốn ở phòng họp"
+    ],
+    "answer": 0,
+    "why": "〜はずです = chắc chắn là ~ (phán đoán có căn cứ)."
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "n": 18,
+  "total": 50,
+  "series": "Minna no Nihongo Sơ cấp",
+  "title": "第18課",
+  "sub": "Thể nguyên dạng, 〜ことが できます, sở thích (〜ことです), 〜まえに, なかなか và ぜひ",
+  "video": { "youtube": "https://www.youtube.com/watch?v=Ud1BsWWi9Jg" },
+  "extra": [
+    { "id": "tk", "label": "Động tác", "file": "extra-tk.html" }
+  ]
+}

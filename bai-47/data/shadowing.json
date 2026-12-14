@@ -1,0 +1,167 @@
+{
+  "tabs": [
+    {
+      "id": "kaiwa",
+      "label": "Hội thoại",
+      "title": "婚約したそうです (Nghe nói họ đã đính hôn)",
+      "audio": "audio/kaiwa.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "渡辺", "jp": "お{先|さき}に {失礼|しつれい}します。", "vi": "Tôi xin phép về trước." },
+        {
+          "who": "高橋",
+          "jp": "あっ、{渡辺|わたなべ}さん、ちょっと {待|ま}って。 {僕|ぼく}も {帰|かえ}ります。",
+          "vi": "A, chị Watanabe, đợi chút. Tôi cũng về."
+        },
+        { "who": "渡辺", "jp": "すみません、ちょっと {急|いそ}ぎますから。", "vi": "Xin lỗi, tôi hơi vội." },
+        {
+          "who": "高橋",
+          "jp": "{渡辺|わたなべ}さん、このごろ {早|はや}く {帰|かえ}りますね。 どうも {恋人|こいびと}が できたようですね。",
+          "vi": "Dạo này chị Watanabe về sớm nhỉ. Hình như chị ấy có người yêu rồi."
+        },
+        {
+          "who": "林",
+          "jp": "あ、{知|し}らないんですか。 この{間|あいだ} {婚約|こんやく}したそうですよ。",
+          "vi": "A, anh chưa biết à? Nghe nói hôm trước họ đã đính hôn rồi đấy."
+        },
+        { "who": "高橋", "jp": "えっ、だれですか、{相手|あいて}は。", "vi": "Ơ, ai thế, đối phương là ai?" },
+        { "who": "林", "jp": "IMCの {鈴木|すずき}さんですよ。", "vi": "Là anh Suzuki của IMC đấy." },
+        { "who": "高橋", "jp": "えっ、{鈴木|すずき}さん？", "vi": "Ơ, anh Suzuki á?" },
+        {
+          "who": "林",
+          "jp": "ワットさんの {結婚式|けっこんしき}で {知|し}り{合|あ}ったそうですよ。",
+          "vi": "Nghe nói họ quen nhau ở đám cưới của anh Watt."
+        },
+        { "who": "高橋", "jp": "そうですか。", "vi": "Vậy à." },
+        { "who": "林", "jp": "ところで、{高橋|たかはし}さんは？", "vi": "À mà, còn anh Takahashi thì sao?" },
+        {
+          "who": "高橋",
+          "jp": "{僕|ぼく}ですか。 {僕|ぼく}は {仕事|しごと}が {恋人|こいびと}です。",
+          "vi": "Tôi á? Công việc là người yêu của tôi."
+        }
+      ]
+    },
+    {
+      "id": "bunkei",
+      "label": "Mẫu câu",
+      "title": "文型 (Mẫu câu)",
+      "audio": "audio/bunkei.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "{天気予報|てんきよほう}に よると、あしたは {寒|さむ}く なるそうです。",
+          "vi": "Theo dự báo thời tiết thì ngày mai trời sẽ lạnh."
+        },
+        {
+          "who": "2",
+          "jp": "{隣|となり}の {部屋|へや}に だれか いるようです。",
+          "vi": "Hình như có ai đó ở phòng bên cạnh."
+        }
+      ]
+    },
+    {
+      "id": "reibun",
+      "label": "Ví dụ",
+      "title": "例文 (Ví dụ)",
+      "audio": "audio/reibun.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "{新聞|しんぶん}で {読|よ}んだんですが、1{月|がつ}に {日本語|にほんご}の スピーチ{大会|たいかい}が あるそうですよ。 ミラーさんも {出|で}て みませんか。……そうですね。 {考|かんが}えて みます。",
+          "vi": "Tôi đọc trên báo, nghe nói tháng 1 có cuộc thi hùng biện tiếng Nhật đấy. Anh Miller cũng thử tham gia không? …Để tôi suy nghĩ thử."
+        },
+        {
+          "who": "2",
+          "jp": "クララさんは {子|こ}どもの とき、フランスに {住|す}んでいたそうです。……それで、フランス{語|ご}も わかるんですね。",
+          "vi": "Nghe nói hồi nhỏ chị Klara sống ở Pháp. …Thảo nào chị ấy cũng hiểu tiếng Pháp."
+        },
+        {
+          "who": "3",
+          "jp": "パワー{電気|でんき}の {新|あたら}しい {電子辞書|でんしじしょ}は とても {使|つか}いやすくて、いいそうですよ。……ええ。 わたしは もう {買|か}いました。",
+          "vi": "Nghe nói từ điển điện tử mới của Power Denki dễ dùng lắm, tốt lắm. …Vâng, tôi mua rồi."
+        },
+        {
+          "who": "4",
+          "jp": "ワット{先生|せんせい}は {厳|きび}しい {先生|せんせい}だそうですね。……ええ。 でも、{授業|じゅぎょう}は とても おもしろいですよ。",
+          "vi": "Nghe nói thầy Watt là giáo viên nghiêm khắc nhỉ. …Vâng. Nhưng giờ học rất thú vị."
+        },
+        {
+          "who": "5",
+          "jp": "にぎやかな {声|こえ}が しますね。……ええ。 パーティーでも して いるようですね。",
+          "vi": "Có tiếng ồn ào nhỉ. …Vâng. Hình như đang có tiệc."
+        },
+        {
+          "who": "6",
+          "jp": "{人|ひと}が {大勢|おおぜい} {集|あつ}まって いますね。……{事故|じこ}のようですね。 パトカーと {救急車|きゅうきゅうしゃ}が {来|き}て いますよ。",
+          "vi": "Đông người tập trung nhỉ. …Hình như có tai nạn. Có xe cảnh sát và xe cấp cứu đến kia."
+        }
+      ]
+    },
+    {
+      "id": "a1",
+      "label": "Luyện A1",
+      "title": "練習A 1 (〜そうです: nghe nói)",
+      "audio": "audio/a1.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "あしたは {雪|ゆき}が ふるそうです。", "vi": "Nghe nói ngày mai tuyết rơi." },
+        { "who": "2", "jp": "{台風|たいふう}は こないそうです。", "vi": "Nghe nói bão sẽ không đến." },
+        {
+          "who": "3",
+          "jp": "きのう ひどい {事故|じこ}が あったそうです。",
+          "vi": "Nghe nói hôm qua có tai nạn khủng khiếp."
+        },
+        {
+          "who": "4",
+          "jp": "けがを した {人|ひと}は いなかったそうです。",
+          "vi": "Nghe nói không có người bị thương."
+        },
+        { "who": "5", "jp": "ことしは {夏|なつ}が みじかいそうです。", "vi": "Nghe nói năm nay mùa hè ngắn." },
+        {
+          "who": "6",
+          "jp": "{札幌|さっぽろ}の {雪祭|ゆきまつ}りは きれいだそうです。",
+          "vi": "Nghe nói lễ hội tuyết Sapporo rất đẹp."
+        },
+        {
+          "who": "7",
+          "jp": "あしたの {天気|てんき}は くもりだそうです。",
+          "vi": "Nghe nói thời tiết ngày mai trời âm u."
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "label": "Luyện A2",
+      "title": "練習A 2 (〜ようです)",
+      "audio": "audio/a2.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "コンサートが はじまる ようです。", "vi": "Hình như buổi hòa nhạc sắp bắt đầu." },
+        {
+          "who": "2",
+          "jp": "{課長|かちょう}は {事務所|じむしょ}に いない ようです。",
+          "vi": "Hình như tổ trưởng không có ở văn phòng."
+        },
+        { "who": "3", "jp": "きのうの {晩|ばん} {雨|あめ}が ふった ようです。", "vi": "Hình như tối qua trời đã mưa." },
+        {
+          "who": "4",
+          "jp": "タワポンさんは {試験|しけん}に ごうかくしなかった ようです。",
+          "vi": "Hình như anh Tawapon thi không đỗ."
+        },
+        { "who": "5", "jp": "{外|そと}は さむい ようです。", "vi": "Hình như bên ngoài lạnh." },
+        {
+          "who": "6",
+          "jp": "{部長|ぶちょう}は {甘|あま}い {物|もの}が すきな ようです。",
+          "vi": "Hình như trưởng phòng thích đồ ngọt."
+        },
+        {
+          "who": "7",
+          "jp": "{小川|おがわ}さんの {話|はなし}は ほんとうの ようです。",
+          "vi": "Hình như chuyện anh Ogawa kể là thật."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "q": "朝 ジョギングを ( )、シャワーを 浴びて、会社へ 行きます。",
+    "choices": ["します", "する", "して", "した"],
+    "answer": 2,
+    "why": "Nối hành động liên tiếp bằng thể て: します → して."
+  },
+  {
+    "q": "ミラーさんは 若( )、元気です。(Anh Miller trẻ và khỏe mạnh.)",
+    "choices": ["くて", "いで", "で", "くで"],
+    "answer": 0,
+    "why": "Tính từ đuôi い nối câu: bỏ い + くて."
+  },
+  {
+    "q": "カリナさんは インドネシア人( )、留学生です。",
+    "choices": ["が", "に", "を", "で"],
+    "answer": 3,
+    "why": "Danh từ nối câu: N で."
+  },
+  {
+    "q": "お金を 入れて( )、ボタンを 押して ください。",
+    "choices": ["ので", "から", "まで", "ても"],
+    "answer": 1,
+    "why": "V₁ て から、V₂: làm V₂ sau khi xong V₁."
+  },
+  {
+    "q": "梅田で 電車( ) 降りました。(Tôi đã xuống tàu ở Umeda.)",
+    "choices": ["に", "が", "を", "で"],
+    "answer": 2,
+    "why": "Động từ 出ます／降ります đi với を, biểu thị điểm xuất phát."
+  },
+  {
+    "q": "サントスさんは ( ) 人ですか。……あの 背が 高くて、髪が 黒い 人です。",
+    "choices": ["どれ", "どう", "どこ", "どの"],
+    "answer": 3,
+    "why": "Bổ nghĩa cho danh từ dùng どの + N; どれ không đứng trực tiếp trước danh từ."
+  }
+]

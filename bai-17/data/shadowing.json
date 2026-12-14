@@ -1,0 +1,48 @@
+{
+  "tabs": [
+    {
+      "id": "kaiwa",
+      "label": "Hội thoại",
+      "title": "どう しましたか",
+      "audio": "audio/kaiwa.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "医者", "jp": "どう しましたか。", "vi": "Anh bị làm sao?" },
+        {
+          "who": "松本",
+          "jp": "きのうから のどが {痛|いた}くて、{熱|ねつ}も {少|すこ}し あります。",
+          "vi": "Từ hôm qua tôi bị đau họng, và còn hơi sốt nữa."
+        },
+        {
+          "who": "医者",
+          "jp": "そうですか。ちょっと {口|くち}を {開|あ}けて ください。",
+          "vi": "Vậy à. Anh hãy há miệng ra một chút."
+        },
+        {
+          "who": "医者",
+          "jp": "かぜですね。2、3{日|にち} ゆっくり {休|やす}んで ください。",
+          "vi": "Anh bị cảm rồi. Anh hãy nghỉ ngơi thong thả vài ngày."
+        },
+        {
+          "who": "松本",
+          "jp": "あのう、あしたから {東京|とうきょう}へ {出張|しゅっちょう}しなければ なりません。",
+          "vi": "Dạ, từ ngày mai tôi phải đi công tác Tokyo."
+        },
+        {
+          "who": "医者",
+          "jp": "じゃ、きょうは {薬|くすり}を {飲|の}んで、{早|はや}く {寝|ね}て ください。",
+          "vi": "Vậy hôm nay anh hãy uống thuốc rồi đi ngủ sớm."
+        },
+        { "who": "松本", "jp": "はい。", "vi": "Vâng." },
+        {
+          "who": "医者",
+          "jp": "それから {今晩|こんばん}は おふろに {入|はい}らないで くださいね。",
+          "vi": "Còn nữa, tối nay anh đừng tắm bồn nhé."
+        },
+        { "who": "松本", "jp": "はい、わかりました。", "vi": "Vâng, tôi hiểu rồi." },
+        { "who": "医者", "jp": "じゃ、お{大事|だいじ}に。", "vi": "Vậy anh nhớ giữ gìn sức khỏe nhé." },
+        { "who": "松本", "jp": "どうも ありがとう ございました。", "vi": "Cảm ơn bác sĩ nhiều." }
+      ]
+    }
+  ]
+}

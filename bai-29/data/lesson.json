@@ -1,0 +1,11 @@
+{
+  "n": 29,
+  "total": 50,
+  "series": "Minna no Nihongo Sơ cấp",
+  "title": "第29課",
+  "sub": "Trạng thái kết quả (〜て います), hoàn thành và tiếc nuối (〜て しまいました), それ/その/そう",
+  "video": { "youtube": "https://www.youtube.com/watch?v=1AWzdFh93ck" },
+  "extra": [
+    { "id": "tt", "label": "Trạng thái & vẻ ngoài", "file": "extra-tt.html" }
+  ]
+}

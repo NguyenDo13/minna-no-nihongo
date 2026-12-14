@@ -1,0 +1,14 @@
+{
+  "n": 38,
+  "total": 50,
+  "series": "Minna no Nihongo Sơ cấp",
+  "title": "第38課",
+  "sub": "Danh từ hóa động từ bằng の, nói về việc thích, giỏi, quên, biết, và nhấn mạnh bằng のは.",
+  "video": {
+    "youtube": "https://www.youtube.com/watch?v=IvfIdBvL0Ho",
+    "drive": "1p1wejFwH-unodPvHt2HbQCbzHhcH5oMD"
+  },
+  "extra": [
+    { "id": "vt", "label": "Vị trí", "file": "extra-vt.html" }
+  ]
+}

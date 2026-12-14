@@ -1,0 +1,49 @@
+[
+  {
+    "q": "どうして 遅れたんですか。……バスが 来なかった( )です。",
+    "choices": ["ん", "の", "こと", "もの"],
+    "answer": 0,
+    "why": "〜んです: trình bày lý do (văn nói)."
+  },
+  {
+    "q": "カラオケは 好き( ) ないんです。",
+    "choices": ["じゃ", "が", "を", "に"],
+    "answer": 0,
+    "why": "Aな phủ định: 好きじゃ ない + んです."
+  },
+  {
+    "q": "国会議事堂を 見学したいんですが、どう( )いいですか。",
+    "choices": ["したら", "すると", "しても", "して"],
+    "answer": 0,
+    "why": "Từ nghi vấn + V たら いいですか: xin lời khuyên/hướng dẫn."
+  },
+  {
+    "q": "いい 先生を 紹介して ( )。",
+    "choices": ["いただけませんか", "もらいませんか", "あげませんか", "やりませんか"],
+    "answer": 0,
+    "why": "V て いただけませんか: nhờ vả lịch sự hơn 〜て ください."
+  },
+  {
+    "q": "Câu nào KHÔNG dùng 〜んです một cách tự nhiên?",
+    "choices": ["わたしは マイク・ミラーなんです。", "どうして 遅れたんですか。", "頭が 痛いんです。", "どう したんですか。"],
+    "answer": 0,
+    "why": "Chỉ trình bày sự thực thuần túy (tự giới thiệu) thì không dùng 〜んです."
+  },
+  {
+    "q": "「〜んですが、…。」 có chức năng gì?",
+    "choices": [
+      "Mở đầu câu chuyện trước khi nhờ vả, mời, xin phép",
+      "Kết thúc câu chuyện",
+      "Phủ định mạnh",
+      "Ra lệnh"
+    ],
+    "answer": 0,
+    "why": "が ở đây mang sắc thái mở đầu nhẹ nhàng."
+  },
+  {
+    "q": "Nhờ giáo viên lịch sự: 「発音を チェックして ( )。」",
+    "choices": ["いただけますか", "くれる？", "もらえる？", "ほしい"],
+    "answer": 0,
+    "why": "Với giáo viên dùng mẫu lịch sự: 〜て いただけますか／いただけませんか."
+  }
+]

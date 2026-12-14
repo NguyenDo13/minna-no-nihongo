@@ -1,0 +1,11 @@
+{
+  "n": 8,
+  "total": 50,
+  "series": "Minna no Nihongo Sơ cấp",
+  "title": "第8課",
+  "sub": "Tính từ đuôi い／な, とても／あまり, 〜が, どう／どんな và そうですね",
+  "video": { "youtube": "https://www.youtube.com/watch?v=Vue8Wms6lzM" },
+  "extra": [
+    { "id": "ir", "label": "Màu & vị", "file": "extra-ir.html" }
+  ]
+}

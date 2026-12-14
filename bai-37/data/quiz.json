@@ -1,0 +1,38 @@
+[
+  {
+    "q": "Thể bị động của ほめます (nhóm II) là gì?",
+    "choices": ["ほめられます", "ほめれます", "ほめさせます", "ほまれます"],
+    "answer": 0,
+    "why": "Nhóm II: bỏ ます, thêm られます: ほめます → ほめられます."
+  },
+  {
+    "q": "Thể bị động của 書きます (nhóm I) là gì?",
+    "choices": ["書かれます", "書けます", "書きられます", "書かせます"],
+    "answer": 0,
+    "why": "Nhóm I: đổi âm cuối sang dãy あ rồi thêm れます: かきます → かかれます."
+  },
+  {
+    "q": "わたしは 先生( ) ほめられました。",
+    "choices": ["に", "を", "が", "で"],
+    "answer": 0,
+    "why": "Người thực hiện hành vi trong câu bị động được biểu thị bằng に."
+  },
+  {
+    "q": "ビールは 麦( ) 造られます。 (nguyên liệu)",
+    "choices": ["から", "で", "を", "に"],
+    "answer": 0,
+    "why": "Nguyên liệu dùng から, vật liệu dùng で."
+  },
+  {
+    "q": "Tôi bị em trai làm hỏng máy tính: わたしは 弟( ) パソコン( ) 壊されました。",
+    "choices": ["に・を", "が・を", "に・が", "を・に"],
+    "answer": 0,
+    "why": "N1 は N2 に N3 を + động từ bị động."
+  },
+  {
+    "q": "Muốn cảm ơn bạn đã sửa xe đạp cho, nên nói câu nào?",
+    "choices": ["友達に 自転車を 修理して もらいました。", "友達に 自転車を 修理されました。", "友達が 自転車を 修理しました。", "友達を 自転車に 修理しました。"],
+    "answer": 0,
+    "why": "Khi cảm ơn dùng 〜て もらいます, vì câu bị động thường mang sắc thái phiền toái."
+  }
+]

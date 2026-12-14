@@ -1,0 +1,209 @@
+{
+  "tabs": [
+    {
+      "id": "kaiwa",
+      "label": "Hội thoại",
+      "title": "非常袋を 準備して おかないと",
+      "audio": "audio/kaiwa.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "ミラー", "jp": "こんにちは。", "vi": "Xin chào." },
+        { "who": "鈴木", "jp": "いらっしゃい。さあ、どうぞ。", "vi": "Chào mừng anh. Nào, mời vào." },
+        {
+          "who": "ミラー",
+          "jp": "{大|おお}きい リュックが {置|お}いて ありますね。{山|やま}へ {行|い}くんですか。",
+          "vi": "Có cái ba lô to để ở đây nhỉ. Anh định đi leo núi à?"
+        },
+        { "who": "鈴木", "jp": "いいえ。{非常袋|ひじょうぶくろ}ですよ。", "vi": "Không. Đó là túi khẩn cấp đấy." },
+        { "who": "ミラー", "jp": "{非常袋|ひじょうぶくろ}？ {何|なん}ですか。", "vi": "Túi khẩn cấp? Là cái gì vậy?" },
+        {
+          "who": "鈴木",
+          "jp": "{非常時|ひじょうじ}に {使|つか}う {物|もの}を {入|い}れて おく {袋|ふくろ}です。{電気|でんき}や ガスが {止|と}まっても、3{日|みっか}ぐらい {生活|せいかつ}できる {物|もの}が {入|い}れて あるんです。",
+          "vi": "Là cái túi đựng sẵn những thứ dùng khi khẩn cấp. Trong đó có để sẵn những thứ có thể sống được khoảng 3 ngày, kể cả khi điện và ga bị ngừng."
+        },
+        { "who": "ミラー", "jp": "{水|みず}や {食|た}べ{物|もの}ですか。", "vi": "Là nước và đồ ăn à?" },
+        {
+          "who": "鈴木",
+          "jp": "ええ、ほかにも いろいろ ありますよ。{懐中電灯|かいちゅうでんとう}とか、ラジオとか……。",
+          "vi": "Vâng, ngoài ra còn nhiều thứ khác nữa. Như đèn pin, đài radio..."
+        },
+        {
+          "who": "ミラー",
+          "jp": "わたしも {準備|じゅんび}して おかないと。",
+          "vi": "Tôi cũng phải chuẩn bị sẵn mới được."
+        },
+        {
+          "who": "鈴木",
+          "jp": "{非常袋|ひじょうぶくろ}は スーパーでも {売|う}って いますよ。",
+          "vi": "Túi khẩn cấp siêu thị cũng có bán đấy."
+        },
+        { "who": "ミラー", "jp": "そうですか。じゃ、{買|か}って おきます。", "vi": "Vậy à. Thế thì tôi sẽ mua sẵn." }
+      ]
+    },
+    {
+      "id": "bunkei",
+      "label": "Mẫu câu",
+      "title": "文型",
+      "audio": "audio/bunkei.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "{交番|こうばん}に {町|まち}の {地図|ちず}が はって あります。",
+          "vi": "Ở đồn cảnh sát có dán bản đồ của thành phố."
+        },
+        {
+          "who": "2",
+          "jp": "{旅行|りょこう}の まえに、インターネットで いろいろ {調|しら}べて おきます。",
+          "vi": "Trước khi đi du lịch, tôi tra cứu sẵn nhiều thứ trên mạng."
+        }
+      ]
+    },
+    {
+      "id": "reibun",
+      "label": "Ví dụ",
+      "title": "例文",
+      "audio": "audio/reibun.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1-A",
+          "jp": "{駅|えき}の {新|あたら}しい トイレ、おもしろいですね。",
+          "vi": "Nhà vệ sinh mới ở nhà ga thú vị nhỉ."
+        },
+        { "who": "1-B", "jp": "……え？ そうですか。", "vi": "...Ế? Vậy à?" },
+        {
+          "who": "1-A",
+          "jp": "{壁|かべ}に {花|はな}や {動物|どうぶつ}の {絵|え}が かいて あるんです。",
+          "vi": "Trên tường có vẽ tranh hoa và động vật đấy."
+        },
+        { "who": "2-A", "jp": "セロテープは どこですか。", "vi": "Băng dính ở đâu vậy?" },
+        {
+          "who": "2-B",
+          "jp": "……あの {引|ひ}き{出|だ}しに しまって ありますよ。",
+          "vi": "...Được cất sẵn trong ngăn kéo kia đấy."
+        },
+        {
+          "who": "3-A",
+          "jp": "{来月|らいげつ}の {出張|しゅっちょう}ですが、ホテルを {予約|よやく}して おきましょうか。",
+          "vi": "Về chuyến công tác tháng sau, tôi đặt sẵn khách sạn nhé?"
+        },
+        { "who": "3-B", "jp": "……ええ、お{願|ねが}いします。", "vi": "...Vâng, nhờ anh/chị." },
+        {
+          "who": "4-A",
+          "jp": "はさみを {使|つか}ったら、{元|もと}の {所|ところ}に {戻|もど}して おいて ください。",
+          "vi": "Dùng kéo xong thì hãy để lại chỗ cũ nhé."
+        },
+        { "who": "4-B", "jp": "……はい、わかりました。", "vi": "...Vâng, tôi hiểu rồi." },
+        {
+          "who": "5-A",
+          "jp": "{資料|しりょう}を {片|かた}づけても いいですか。",
+          "vi": "Tôi dọn tài liệu đi được không?"
+        },
+        {
+          "who": "5-B",
+          "jp": "……いいえ、そのままに して おいて ください。まだ {使|つか}って いますから。",
+          "vi": "...Không, cứ để nguyên như thế. Vì tôi vẫn còn đang dùng."
+        }
+      ]
+    },
+    {
+      "id": "a1",
+      "label": "Luyện A1",
+      "title": "練習A 1",
+      "audio": "audio/a1.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "カレンダーに こんげつの よていが かいて あります。",
+          "vi": "Trên lịch có ghi lịch làm việc của tháng này."
+        },
+        { "who": "2", "jp": "かべに えが かけて あります。", "vi": "Trên tường có treo tranh." },
+        { "who": "3", "jp": "テーブルに おさらが ならべて あります。", "vi": "Trên bàn có xếp đĩa." }
+      ]
+    },
+    {
+      "id": "a2",
+      "label": "Luyện A2",
+      "title": "練習A 2",
+      "audio": "audio/a2.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "しゃしんは ひきだしに しまって あります。", "vi": "Ảnh được cất sẵn trong ngăn kéo." },
+        {
+          "who": "2",
+          "jp": "ごみばこは {部屋|へや}の すみに おいて あります。",
+          "vi": "Thùng rác được đặt ở góc phòng."
+        },
+        {
+          "who": "3",
+          "jp": "よていひょうは ドアの みぎに はって あります。",
+          "vi": "Lịch làm việc được dán ở bên phải cửa."
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "label": "Luyện A3",
+      "title": "練習A 3",
+      "audio": "audio/a3.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "{子|こ}どもが {生|う}まれる まえに、{服|ふく}や ベッドを かって おきます。",
+          "vi": "Trước khi đứa trẻ ra đời, tôi sẽ mua sẵn quần áo và giường."
+        },
+        {
+          "who": "2",
+          "jp": "{子|こ}どもが {生|う}まれる まえに、{名前|なまえ}を きめて おきます。",
+          "vi": "Trước khi đứa trẻ ra đời, tôi sẽ đặt sẵn tên."
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "label": "Luyện A4",
+      "title": "練習A 4",
+      "audio": "audio/a4.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "{食事|しょくじ}が {終|お}わったら、ちゃわんや お{皿|さら}を あらって おきます。",
+          "vi": "Ăn xong thì tôi rửa sẵn bát và đĩa."
+        },
+        {
+          "who": "2",
+          "jp": "{食事|しょくじ}が {終|お}わったら、テーブルの {上|うえ}を かたづけて おきます。",
+          "vi": "Ăn xong thì tôi dọn sẵn trên bàn."
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "label": "Luyện A5",
+      "title": "練習A 5",
+      "audio": "audio/a5.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "あした {会議|かいぎ}が ありますから、いすは この {部屋|へや}に おいて おきます。",
+          "vi": "Ngày mai có cuộc họp nên tôi để sẵn ghế ở phòng này."
+        },
+        {
+          "who": "2",
+          "jp": "あした {会議|かいぎ}が ありますから、いすは そこに ならべて おきます。",
+          "vi": "Ngày mai có cuộc họp nên tôi xếp sẵn ghế ở đó."
+        },
+        {
+          "who": "3",
+          "jp": "あした {会議|かいぎ}が ありますから、いすは そのままに して おきます。",
+          "vi": "Ngày mai có cuộc họp nên tôi để nguyên ghế như thế."
+        }
+      ]
+    }
+  ]
+}

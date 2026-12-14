@@ -1,0 +1,39 @@
+{
+  "tabs": [
+    {
+      "id": "kaiwa",
+      "label": "Hội thoại",
+      "title": "いっしょに 行かない？",
+      "audio": "audio/kaiwa.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "小林",
+          "jp": "{夏休|なつやす}みは {国|くに}へ {帰|かえ}る？",
+          "vi": "Kỳ nghỉ hè cậu có về nước không?"
+        },
+        { "who": "タワポン", "jp": "ううん。{帰|かえ}りたいけど、……。", "vi": "Không. Tớ muốn về nhưng mà...." },
+        {
+          "who": "小林",
+          "jp": "そう。タワポン{君|くん}、{富士山|ふじさん}に {登|のぼ}った こと ある？",
+          "vi": "Vậy à. Tawapon này, cậu đã từng leo núi Phú Sĩ chưa?"
+        },
+        { "who": "タワポン", "jp": "ううん、ない。", "vi": "Chưa, chưa từng." },
+        {
+          "who": "小林",
+          "jp": "じゃ、よかったら、いっしょに {行|い}かない？",
+          "vi": "Vậy nếu cậu thích thì cùng đi nhé?"
+        },
+        { "who": "タワポン", "jp": "うん。いつごろ？", "vi": "Ừ. Khoảng khi nào?" },
+        { "who": "小林", "jp": "8{月|がつ}の {初|はじ}めごろは どう？", "vi": "Đầu tháng 8 thì sao?" },
+        { "who": "タワポン", "jp": "いいよ。", "vi": "Được đấy." },
+        {
+          "who": "小林",
+          "jp": "じゃ、いろいろ {調|しら}べて、また {電話|でんわ}するよ。",
+          "vi": "Vậy tớ tìm hiểu nhiều thứ rồi sẽ gọi điện lại cho cậu."
+        },
+        { "who": "タワポン", "jp": "ありがとう。{待|ま}ってるよ。", "vi": "Cảm ơn cậu. Tớ chờ nhé." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "q": "今にも 雨が ( )そうです。",
+    "choices": ["降り", "降る", "降って", "降った"],
+    "answer": 0,
+    "why": "V thể ます bỏ ます + そうです: dấu hiệu sắp xảy ra."
+  },
+  {
+    "q": "彼女は 頭が ( )そうです。 (có vẻ thông minh)",
+    "choices": ["よさ", "いい", "よく", "よかっ"],
+    "answer": 0,
+    "why": "「いい」 đổi thành 「よさそうです」."
+  },
+  {
+    "q": "ちょっと たばこを 買って ( )。",
+    "choices": ["来ます", "行きます", "帰ります", "あります"],
+    "answer": 0,
+    "why": "V て + きます: đi làm việc gì đó rồi quay về."
+  },
+  {
+    "q": "「ドイツの りんごの ケーキです。 どうぞ。」……「わあ、( )ですね。」",
+    "choices": ["おいしそう", "おいしいそう", "おいしくそう", "おいしそうい"],
+    "answer": 0,
+    "why": "Tính từ đuôi い bỏ い + そうです: おいしい → おいしそう."
+  },
+  {
+    "q": "Nhờ bạn đồng nghiệp ngang hàng một cách nhẹ nhàng: 「お弁当を 買って 来て ( )。」",
+    "choices": ["くれませんか", "くださいませんか", "いただけませんか", "くれますか ください"],
+    "answer": 0,
+    "why": "〜て くれませんか hợp với người ngang hàng hoặc dưới; くださいませんか / いただけませんか dùng với người trên."
+  },
+  {
+    "q": "「気が 短い」 có nghĩa là?",
+    "choices": ["Thiếu kiên nhẫn, nóng tính", "Kiên nhẫn", "Hiền lành", "Hiếu thắng"],
+    "answer": 0,
+    "why": "気が長い = kiên nhẫn; 気が短い = thiếu kiên nhẫn, nóng tính."
+  }
+]

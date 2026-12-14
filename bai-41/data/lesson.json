@@ -1,0 +1,11 @@
+{
+  "n": 41,
+  "total": 50,
+  "series": "Minna no Nihongo Sơ cấp",
+  "title": "第41課",
+  "sub": "Cho và nhận lịch sự bằng いただきます, くださいます, やります, và cho nhận về hành vi bằng 〜て.",
+  "video": { "youtube": "https://www.youtube.com/watch?v=wHDZmyOKG6c" },
+  "extra": [
+    { "id": "bi", "label": "Thông tin bổ ích", "file": "extra-bi.html" }
+  ]
+}

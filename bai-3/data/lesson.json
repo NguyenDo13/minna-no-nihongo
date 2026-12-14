@@ -1,0 +1,11 @@
+{
+  "n": 3,
+  "total": 50,
+  "series": "Minna no Nihongo Sơ cấp",
+  "title": "第3課",
+  "sub": "ここ／そこ／あそこ, どこ／どちら, N は địa điểm です và bảng đại từ chỉ thị",
+  "video": { "youtube": "https://www.youtube.com/watch?v=6tn9uUphZx4" },
+  "extra": [
+    { "id": "bh", "label": "Cửa hàng bách hóa", "file": "extra-bh.html" }
+  ]
+}

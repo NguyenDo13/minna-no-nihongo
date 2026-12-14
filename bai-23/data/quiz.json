@@ -1,0 +1,38 @@
+[
+  {
+    "q": "図書館で 本を 借りる( )、カードが 要ります。(Khi mượn sách ở thư viện thì cần thẻ.)",
+    "choices": ["ところ", "まえ", "とき", "あと"],
+    "answer": 2,
+    "why": "〜とき: khi ～; thể đứng trước giống thể bổ nghĩa cho danh từ."
+  },
+  {
+    "q": "妻が 病気( ) とき、会社を 休みます。(Khi vợ bị ốm thì tôi nghỉ làm.)",
+    "choices": ["な", "の", "で", "に"],
+    "answer": 1,
+    "why": "Danh từ + の + とき."
+  },
+  {
+    "q": "暇( ) とき、うちへ 遊びに 来ませんか。(Khi rảnh rỗi thì đến nhà tôi chơi nhé.)",
+    "choices": ["の", "で", "に", "な"],
+    "answer": 3,
+    "why": "Tính từ đuôi な + な + とき."
+  },
+  {
+    "q": "パリへ ( ) とき、かばんを 買いました。(Tôi đã mua túi xách ở Pari.)",
+    "choices": ["行った", "行く", "行って", "行き"],
+    "answer": 0,
+    "why": "V thể た + とき: mệnh đề chính xảy ra sau (mua ở Pari). V nguyên dạng + とき: xảy ra trước (mua trên đường đi)."
+  },
+  {
+    "q": "この ボタンを ( )、お釣りが 出ます。(Khi ấn nút này thì tiền thừa sẽ ra.)",
+    "choices": ["押して", "押すと", "押した", "押します"],
+    "answer": 1,
+    "why": "V nguyên dạng + と: nếu làm A thì B tất yếu xảy ra."
+  },
+  {
+    "q": "道( ) 渡ります。(Tôi qua đường.)",
+    "choices": ["に", "で", "を", "が"],
+    "answer": 2,
+    "why": "Động từ chuyển động (渡ります, 散歩します, 歩きます) dùng trợ từ を chỉ nơi chốn đi qua."
+  }
+]

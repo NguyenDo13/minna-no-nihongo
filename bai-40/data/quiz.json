@@ -1,0 +1,43 @@
+[
+  {
+    "q": "JL107便は 何時に 到着する( )、調べて ください。",
+    "choices": ["か", "か どうか", "が", "を"],
+    "answer": 0,
+    "why": "Câu hỏi có từ nghi vấn (何時) thì lồng bằng 〜か, không cần どうか."
+  },
+  {
+    "q": "台風は 東京へ 来る( )、まだ わかりません。",
+    "choices": ["か どうか", "か", "を", "に"],
+    "answer": 0,
+    "why": "Câu hỏi không có từ nghi vấn thì dùng 〜か どうか."
+  },
+  {
+    "q": "この 服を 着て ( ) いいですか。",
+    "choices": ["みても", "しても", "おいても", "あっても"],
+    "answer": 0,
+    "why": "V thể て + みます: thử làm; 〜て みても いいですか: làm thử có được không."
+  },
+  {
+    "q": "Danh từ hóa của tính từ 高い là gì?",
+    "choices": ["高さ", "高み", "高く", "高じ"],
+    "answer": 0,
+    "why": "Tính từ đuôi い: đổi い thành さ: 高い → 高さ."
+  },
+  {
+    "q": "Vì sao ⑥ dùng 「まちがいが ないか どうか」, không dùng 「あるか どうか」?",
+    "choices": [
+      "Vì người nói muốn xác nhận là không có sai sót",
+      "Vì あるか là sai ngữ pháp",
+      "Vì lịch sự hơn",
+      "Vì かどうか không đi với ある"
+    ],
+    "answer": 0,
+    "why": "Điều người nói muốn xác nhận là 「まちがいが ない」."
+  },
+  {
+    "q": "「ハンスは 学校で どうでしょうか。」 có sắc thái gì?",
+    "choices": ["Hỏi nhẹ nhàng, mềm mại", "Ra lệnh", "Phủ định", "Từ chối"],
+    "answer": 0,
+    "why": "〜でしょうか là cách hỏi không đòi câu trả lời chắc chắn, nhẹ nhàng hơn 〜ですか."
+  }
+]

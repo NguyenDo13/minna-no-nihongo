@@ -1,0 +1,11 @@
+{
+  "n": 49,
+  "total": 50,
+  "series": "Minna no Nihongo Sơ cấp",
+  "title": "第49課",
+  "sub": "Học tôn kính ngữ: thể tôn kính của động từ, お〜に なります, các động từ đặc biệt (いらっしゃいます, めしあがります…), お／ご 〜 ください.",
+  "video": { "youtube": "https://www.youtube.com/watch?v=8ncgbDCSYHg" },
+  "extra": [
+    { "id": "sk", "label": "Sự kiện theo mùa", "file": "extra-sk.html" }
+  ]
+}

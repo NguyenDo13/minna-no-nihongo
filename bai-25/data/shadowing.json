@@ -1,0 +1,51 @@
+{
+  "tabs": [
+    {
+      "id": "kaiwa",
+      "label": "Hội thoại",
+      "title": "いろいろ お世話に なりました",
+      "audio": "audio/kaiwa.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "木村", "jp": "{転勤|てんきん}、おめでとう ございます。", "vi": "Chúc mừng anh được chuyển công tác." },
+        { "who": "ミラー", "jp": "ありがとう ございます。", "vi": "Cảm ơn chị." },
+        {
+          "who": "木村",
+          "jp": "ミラーさんが {東京|とうきょう}へ {行|い}ったら、{寂|さび}しく なりますね。",
+          "vi": "Nếu anh Miller đi Tokyo thì buồn lắm nhỉ."
+        },
+        { "who": "佐藤", "jp": "そうですね。", "vi": "Đúng vậy nhỉ." },
+        {
+          "who": "木村",
+          "jp": "{東京|とうきょう}へ {行|い}っても、{大阪|おおさか}の ことを {忘|わす}れないで ください。",
+          "vi": "Cho dù đi Tokyo, anh đừng quên chuyện ở Osaka nhé."
+        },
+        {
+          "who": "ミラー",
+          "jp": "もちろん。{皆|みな}さん、{暇|ひま}が あったら、ぜひ {東京|とうきょう}へ {遊|あそ}びに {来|き}て ください。",
+          "vi": "Tất nhiên rồi. Mọi người, nếu rảnh thì nhất định hãy đến Tokyo chơi nhé."
+        },
+        {
+          "who": "サントス",
+          "jp": "ミラーさんも {大阪|おおさか}へ {来|き}たら、{電話|でんわ}を ください。いっしょに {飲|の}みましょう。",
+          "vi": "Anh Miller nếu đến Osaka thì cũng gọi điện cho tôi nhé. Mình cùng đi uống nào."
+        },
+        {
+          "who": "ミラー",
+          "jp": "ええ、ぜひ。{皆|みな}さん、ほんとうに いろいろ お{世話|せわ}に なりました。",
+          "vi": "Vâng, nhất định. Mọi người, thật sự cảm ơn đã giúp đỡ tôi nhiều."
+        },
+        {
+          "who": "佐藤",
+          "jp": "{頑張|がんば}って ください。お{体|からだ}に {気|き}を つけて。",
+          "vi": "Anh cố gắng nhé. Giữ gìn sức khỏe."
+        },
+        {
+          "who": "ミラー",
+          "jp": "はい。{皆|みな}さんも どうぞ お{元気|げんき}で。",
+          "vi": "Vâng. Mọi người cũng xin hãy giữ gìn sức khỏe."
+        }
+      ]
+    }
+  ]
+}

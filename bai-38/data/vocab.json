@@ -1,0 +1,98 @@
+{
+  "groups": {
+    "dt": { "name": "Động từ", "hue": 215 },
+    "kh": { "name": "Danh từ & từ khác", "hue": 40 },
+    "dd": { "name": "Địa danh", "hue": 330 },
+    "hc": { "name": "Hội thoại", "hue": 290 },
+    "dh": { "name": "Đọc hiểu", "hue": 25 }
+  },
+  "words": [
+    {
+      "g": "dt",
+      "kana": "さんかします",
+      "kanji": "参加します",
+      "vi": "tham gia [~ đi du lịch]: りょこうに さんかします (III)"
+    },
+    { "g": "dt", "kana": "そだてます", "kanji": "育てます", "vi": "chăm sóc (II)" },
+    { "g": "dt", "kana": "はこびます", "kanji": "運びます", "vi": "vận chuyển (I)" },
+    { "g": "dt", "kana": "にゅういんします", "kanji": "入院します", "vi": "nhập viện (III)" },
+    { "g": "dt", "kana": "たいいんします", "kanji": "退院します", "vi": "ra viện (III)" },
+    { "g": "dt", "kana": "いれます", "kanji": "入れます", "vi": "bật [điện nguồn]: でんげんを いれます (II)" },
+    { "g": "dt", "kana": "きります", "kanji": "切ります", "vi": "tắt [điện nguồn]: でんげんを きります (I)" },
+    { "g": "dt", "kana": "かけます", "kanji": "掛けます", "vi": "khóa [ổ khóa]: かぎを かけます (II)" },
+    { "g": "dt", "kana": "つきます", "kanji": "", "vi": "nói dối: うそを つきます (I)" },
+    { "g": "kh", "kana": "きもちが いい", "kanji": "気持ちが いい", "vi": "tâm trạng sảng khoái, tốt" },
+    { "g": "kh", "kana": "きもちが わるい", "kanji": "気持ちが 悪い", "vi": "tâm trạng không tốt" },
+    { "g": "kh", "kana": "おおきな 〜", "kanji": "大きな 〜", "vi": "〜 lớn, 〜 to" },
+    { "g": "kh", "kana": "ちいさな 〜", "kanji": "小さな 〜", "vi": "〜 bé, 〜 nhỏ" },
+    { "g": "kh", "kana": "あかちゃん", "kanji": "赤ちゃん", "vi": "em bé" },
+    { "g": "kh", "kana": "しょうがっこう", "kanji": "小学校", "vi": "trường tiểu học, trường cấp 1" },
+    { "g": "kh", "kana": "ちゅうがっこう", "kanji": "中学校", "vi": "trường trung học cơ sở, trường cấp 2" },
+    { "g": "kh", "kana": "えきまえ", "kanji": "駅前", "vi": "trước ga" },
+    { "g": "kh", "kana": "かいがん", "kanji": "海岸", "vi": "bờ biển" },
+    { "g": "kh", "kana": "こうじょう", "kanji": "工場", "vi": "nhà máy" },
+    { "g": "kh", "kana": "むら", "kanji": "村", "vi": "làng" },
+    { "g": "kh", "kana": "かな", "kanji": "", "vi": "chữ Kana" },
+    { "g": "kh", "kana": "ゆびわ", "kanji": "指輪", "vi": "nhẫn" },
+    { "g": "kh", "kana": "でんげん", "kanji": "電源", "vi": "điện nguồn" },
+    { "g": "kh", "kana": "しゅうかん", "kanji": "習慣", "vi": "thói quen, tập quán" },
+    { "g": "kh", "kana": "けんこう", "kanji": "健康", "vi": "sức khỏe" },
+    { "g": "kh", "kana": "〜せい", "kanji": "〜製", "vi": "hàng 〜" },
+    { "g": "kh", "kana": "おととし", "kanji": "", "vi": "năm kia" },
+    {
+      "g": "kh",
+      "kana": "[あ、]いけない。",
+      "kanji": "",
+      "vi": "[A,] không được rồi. (dùng khi làm nhầm hay thất bại việc gì đó)"
+    },
+    {
+      "g": "kh",
+      "kana": "おさきに [しつれいします]。",
+      "kanji": "お先に [失礼します]。",
+      "vi": "Tôi (xin phép) về trước."
+    },
+    {
+      "g": "dd",
+      "kana": "げんばくドーム",
+      "kanji": "原爆ドーム",
+      "vi": "nhà vòm tưởng niệm vụ ném bom nguyên tử ở Hiroshima"
+    },
+    {
+      "g": "dd",
+      "kana": "いずもたいしゃ",
+      "kanji": "出雲大社",
+      "vi": "đền thờ ở thành phố Izumo, tỉnh Shimane"
+    },
+    { "g": "dd", "kana": "チェンマイ", "kanji": "", "vi": "Chiềng Mai (ở Thái Lan)" },
+    { "g": "hc", "kana": "かいらん", "kanji": "回覧", "vi": "tài liệu thông báo" },
+    { "g": "hc", "kana": "けんきゅうしつ", "kanji": "研究室", "vi": "phòng nghiên cứu" },
+    { "g": "hc", "kana": "きちんと", "kanji": "", "vi": "ngay ngắn" },
+    { "g": "hc", "kana": "せいりします", "kanji": "整理します", "vi": "sắp xếp (III)" },
+    { "g": "hc", "kana": "ほうほう", "kanji": "方法", "vi": "phương pháp" },
+    { "g": "hc", "kana": "〜という", "kanji": "", "vi": "có tên gọi là 〜" },
+    {
+      "g": "hc",
+      "kana": "〜さつ",
+      "kanji": "〜冊",
+      "vi": "quyển, cuốn (trợ số từ dùng để đếm sách, v.v.)"
+    },
+    { "g": "hc", "kana": "はんこ", "kanji": "", "vi": "con dấu" },
+    { "g": "hc", "kana": "おします", "kanji": "押します", "vi": "đóng [dấu]: はんこを おします (I)" },
+    { "g": "dh", "kana": "ふたご", "kanji": "双子", "vi": "sinh đôi" },
+    { "g": "dh", "kana": "しまい", "kanji": "姉妹", "vi": "chị em" },
+    { "g": "dh", "kana": "〜ねんせい", "kanji": "〜年生", "vi": "năm thứ 〜 (5年生: năm thứ 5)" },
+    { "g": "dh", "kana": "にています", "kanji": "似て います", "vi": "giống (II)" },
+    { "g": "dh", "kana": "せいかく", "kanji": "性格", "vi": "tính cách" },
+    { "g": "dh", "kana": "おとなしい", "kanji": "", "vi": "ngoan ngoãn" },
+    { "g": "dh", "kana": "やさしい", "kanji": "優しい", "vi": "hiền lành" },
+    { "g": "dh", "kana": "せわを します", "kanji": "世話を します", "vi": "chăm sóc (III)" },
+    { "g": "dh", "kana": "じかんが たちます", "kanji": "時間が たちます", "vi": "thời gian trôi (I)" },
+    { "g": "dh", "kana": "だいすき[な]", "kanji": "大好き[な]", "vi": "rất thích" },
+    { "g": "dh", "kana": "〜てん", "kanji": "〜点", "vi": "〜 điểm" },
+    { "g": "dh", "kana": "きが つよい", "kanji": "気が 強い", "vi": "tính cách mạnh mẽ" },
+    { "g": "dh", "kana": "けんかします", "kanji": "", "vi": "cãi nhau (III)" },
+    { "g": "dh", "kana": "ふしぎ[な]", "kanji": "不思議[な]", "vi": "kỳ lạ" },
+    { "g": "dh", "kana": "ねんれい", "kanji": "年齢", "vi": "tuổi tác" },
+    { "g": "dh", "kana": "しかた", "kanji": "", "vi": "cách làm" }
+  ]
+}

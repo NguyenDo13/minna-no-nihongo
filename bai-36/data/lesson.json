@@ -1,0 +1,14 @@
+{
+  "n": 36,
+  "total": 50,
+  "series": "Minna no Nihongo Sơ cấp",
+  "title": "第36課",
+  "sub": "Diễn tả mục đích, sự thay đổi và nỗ lực bằng 〜ように, cùng chủ đề sức khỏe.",
+  "video": {
+    "youtube": "https://www.youtube.com/watch?v=KoytJtci5dA",
+    "drive": "1p1wejFwH-unodPvHt2HbQCbzHhcH5oMD"
+  },
+  "extra": [
+    { "id": "sk", "label": "Sức khỏe", "file": "extra-sk.html" }
+  ]
+}

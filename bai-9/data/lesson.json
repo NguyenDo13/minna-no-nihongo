@@ -1,0 +1,11 @@
+{
+  "n": 9,
+  "total": 50,
+  "series": "Minna no Nihongo Sơ cấp",
+  "title": "第9課",
+  "sub": "〜が 好きです／わかります, phó từ chỉ mức độ, 〜から và どうして",
+  "video": { "youtube": "https://www.youtube.com/watch?v=Aq-r3hKzkcw" },
+  "extra": [
+    { "id": "gn", "label": "Âm nhạc, thể thao & điện ảnh", "file": "extra-gn.html" }
+  ]
+}

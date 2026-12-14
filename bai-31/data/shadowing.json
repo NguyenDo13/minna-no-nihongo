@@ -1,0 +1,238 @@
+{
+  "tabs": [
+    {
+      "id": "kaiwa",
+      "label": "Hội thoại",
+      "title": "料理を 習おうと 思って います",
+      "audio": "audio/kaiwa.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "小川", "jp": "{来月|らいげつ}から {独身|どくしん}です。", "vi": "Từ tháng sau tôi sống độc thân." },
+        { "who": "ミラー", "jp": "えっ？", "vi": "Hả?" },
+        {
+          "who": "小川",
+          "jp": "{実|じつ}は {大阪|おおさか}の {本社|ほんしゃ}に {転勤|てんきん}なんです。",
+          "vi": "Thật ra tôi được chuyển về công ty mẹ ở Osaka."
+        },
+        {
+          "who": "ミラー",
+          "jp": "{本社|ほんしゃ}ですか。それは おめでとう ございます。でも、どうして {独身|どくしん}に なるんですか。",
+          "vi": "Công ty mẹ à? Xin chúc mừng anh. Nhưng sao lại thành độc thân?"
+        },
+        {
+          "who": "小川",
+          "jp": "{妻|つま}と {子|こ}どもは {東京|とうきょう}に {残|のこ}るんです。",
+          "vi": "Vợ và con tôi ở lại Tokyo."
+        },
+        { "who": "ミラー", "jp": "えっ、いっしょに {行|い}かないんですか。", "vi": "Ơ, mọi người không đi cùng à?" },
+        {
+          "who": "小川",
+          "jp": "{息子|むすこ}は {来年|らいねん} {大学|だいがく}の {入学試験|にゅうがくしけん}が あるから、{東京|とうきょう}に {残|のこ}ると {言|い}うし、{妻|つま}も {今|いま}の {会社|かいしゃ}を やめたくないと {言|い}うんです。",
+          "vi": "Con trai tôi sang năm có kỳ thi đầu vào đại học nên nói sẽ ở lại Tokyo, vợ tôi cũng nói không muốn nghỉ công ty hiện tại."
+        },
+        {
+          "who": "ミラー",
+          "jp": "それで、{別々|べつべつ}に {住|す}むんですね。",
+          "vi": "Vì vậy mà mọi người sống riêng nhỉ."
+        },
+        {
+          "who": "小川",
+          "jp": "ええ。でも、{月|つき}に 2、3{回|かい} {週末|しゅうまつ}に {帰|かえ}る つもりです。",
+          "vi": "Vâng. Nhưng mỗi tháng tôi định về khoảng 2, 3 lần vào cuối tuần."
+        },
+        { "who": "ミラー", "jp": "{大変|たいへん}ですね。", "vi": "Vất vả nhỉ." },
+        {
+          "who": "小川",
+          "jp": "でも、いい チャンスですから、{料理|りょうり}を {習|なら}おうと {思|おも}って います。",
+          "vi": "Nhưng đây là cơ hội tốt, nên tôi đang định học nấu ăn."
+        },
+        { "who": "ミラー", "jp": "それは いいですね。", "vi": "Thế thì hay quá." }
+      ]
+    },
+    {
+      "id": "bunkei",
+      "label": "Mẫu câu",
+      "title": "文型",
+      "audio": "audio/bunkei.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "いっしょに {行|い}こう。", "vi": "Cùng đi nhé." },
+        {
+          "who": "2",
+          "jp": "{将来|しょうらい} {自分|じぶん}の {会社|かいしゃ}を {作|つく}ろうと {思|おも}って います。",
+          "vi": "Trong tương lai tôi đang định lập công ty của riêng mình."
+        },
+        {
+          "who": "3",
+          "jp": "{来月|らいげつ} {車|くるま}を {買|か}う つもりです。",
+          "vi": "Tháng sau tôi định mua xe ô tô."
+        }
+      ]
+    },
+    {
+      "id": "reibun",
+      "label": "Ví dụ",
+      "title": "例文",
+      "audio": "audio/reibun.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1-A", "jp": "{疲|つか}れたね。ちょっと {休|やす}まない？", "vi": "Mệt nhỉ. Nghỉ chút không?" },
+        { "who": "1-B", "jp": "……うん、そう しよう。", "vi": "...Ừ, nghỉ nhé." },
+        { "who": "2-A", "jp": "お{正月|しょうがつ}は {何|なに}を しますか。", "vi": "Dịp đầu năm anh/chị làm gì?" },
+        {
+          "who": "2-B",
+          "jp": "……{家族|かぞく}と {温泉|おんせん}に {行|い}こうと {思|おも}って います。",
+          "vi": "...Tôi đang định đi suối nước nóng với gia đình."
+        },
+        { "who": "3-A", "jp": "レポートは もう できましたか。", "vi": "Báo cáo xong chưa?" },
+        {
+          "who": "3-B",
+          "jp": "……いいえ、まだ {書|か}いて いません。{金曜日|きんようび}までに まとめようと {思|おも}って います。",
+          "vi": "...Chưa, tôi chưa viết. Tôi đang định tổng hợp xong trước thứ Sáu."
+        },
+        {
+          "who": "4-A",
+          "jp": "{国|くに}へ {帰|かえ}っても、{日本語|にほんご}の {勉強|べんきょう}を {続|つづ}けますか。",
+          "vi": "Dù về nước, anh/chị có tiếp tục học tiếng Nhật không?"
+        },
+        { "who": "4-B", "jp": "……はい、{続|つづ}ける つもりです。", "vi": "...Có, tôi định tiếp tục." },
+        {
+          "who": "5-A",
+          "jp": "{夏休|なつやす}みは {国|くに}へ {帰|かえ}らないんですか。",
+          "vi": "Kỳ nghỉ hè anh/chị không về nước à?"
+        },
+        {
+          "who": "5-B",
+          "jp": "……ええ。{大学院|だいがくいん}の {試験|しけん}を {受|う}けますから、ことしは {帰|かえ}らない つもりです。",
+          "vi": "...Vâng. Tôi sẽ thi cao học nên năm nay định không về."
+        },
+        {
+          "who": "6-A",
+          "jp": "あしたから ニューヨークへ {出張|しゅっちょう}します。",
+          "vi": "Từ ngày mai tôi đi công tác ở New York."
+        },
+        { "who": "6-B", "jp": "……そうですか。いつ {帰|かえ}りますか。", "vi": "...Vậy à. Khi nào anh/chị về?" },
+        {
+          "who": "6-A",
+          "jp": "{来週|らいしゅう}の {金曜日|きんようび}に {帰|かえ}る {予定|よてい}です。",
+          "vi": "Dự định thứ Sáu tuần sau tôi về."
+        }
+      ]
+    },
+    {
+      "id": "a1",
+      "label": "Luyện A1",
+      "title": "練習A 1 (thể ます → thể ý định)",
+      "audio": "audio/a1.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "I", "jp": "かいます → かおう", "vi": "mua" },
+        { "who": "I", "jp": "あるきます → あるこう", "vi": "đi bộ" },
+        { "who": "I", "jp": "いそぎます → いそごう", "vi": "vội, gấp" },
+        { "who": "I", "jp": "なおします → なおそう", "vi": "sửa" },
+        { "who": "I", "jp": "まちます → まとう", "vi": "đợi" },
+        { "who": "I", "jp": "あそびます → あそぼう", "vi": "chơi" },
+        { "who": "I", "jp": "やすみます → やすもう", "vi": "nghỉ" },
+        { "who": "I", "jp": "のります → のろう", "vi": "lên (xe)" },
+        { "who": "II", "jp": "かえます → かえよう", "vi": "đổi" },
+        { "who": "II", "jp": "おぼえます → おぼえよう", "vi": "nhớ" },
+        { "who": "II", "jp": "みます → みよう", "vi": "xem" },
+        { "who": "III", "jp": "きます → こよう", "vi": "đến" },
+        { "who": "III", "jp": "します → しよう", "vi": "làm" },
+        { "who": "III", "jp": "きゅうけいします → きゅうけいしよう", "vi": "nghỉ giải lao" }
+      ]
+    },
+    {
+      "id": "a2",
+      "label": "Luyện A2",
+      "title": "練習A 2",
+      "audio": "audio/a2.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "{買|か}い{物|もの}に いこう。", "vi": "Đi mua sắm nhé." },
+        { "who": "2", "jp": "{公園|こうえん}を さんぽしよう。", "vi": "Đi dạo công viên nhé." }
+      ]
+    },
+    {
+      "id": "a3",
+      "label": "Luyện A3",
+      "title": "練習A 3",
+      "audio": "audio/a3.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "{外国|がいこく}で はたらこうと {思|おも}って います。",
+          "vi": "Tôi đang định làm việc ở nước ngoài."
+        },
+        {
+          "who": "2",
+          "jp": "{外国|がいこく}で {仕事|しごと}を みつけようと {思|おも}って います。",
+          "vi": "Tôi đang định tìm việc ở nước ngoài."
+        },
+        {
+          "who": "3",
+          "jp": "{外国|がいこく}で べんきょうしようと {思|おも}って います。",
+          "vi": "Tôi đang định học ở nước ngoài."
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "label": "Luyện A4",
+      "title": "練習A 4",
+      "audio": "audio/a4.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "レポートは まだ まとめて いません。", "vi": "Báo cáo tôi vẫn chưa tổng hợp." },
+        { "who": "2", "jp": "レポートは まだ だして いません。", "vi": "Báo cáo tôi vẫn chưa nộp." }
+      ]
+    },
+    {
+      "id": "a5",
+      "label": "Luyện A5",
+      "title": "練習A 5",
+      "audio": "audio/a5.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "わたしは ずっと {日本|にほん}に すむ つもりです。", "vi": "Tôi định sống ở Nhật suốt." },
+        {
+          "who": "2",
+          "jp": "わたしは {将来|しょうらい} {大学|だいがく}で けんきゅうする つもりです。",
+          "vi": "Tôi định sau này nghiên cứu ở trường đại học."
+        },
+        { "who": "3", "jp": "わたしは {国|くに}へ かえらない つもりです。", "vi": "Tôi định không về nước." },
+        {
+          "who": "4",
+          "jp": "わたしは {来年|らいねん}の {試験|しけん}を うけない つもりです。",
+          "vi": "Tôi định không thi kỳ thi năm sau."
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "label": "Luyện A6",
+      "title": "練習A 6",
+      "audio": "audio/a6.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "{部長|ぶちょう}は {支店|してん}へ いく {予定|よてい}です。",
+          "vi": "Trưởng phòng dự định đi chi nhánh."
+        },
+        {
+          "who": "2",
+          "jp": "{飛行機|ひこうき}は 11{時|じ}に つく {予定|よてい}です。",
+          "vi": "Máy bay dự kiến 11 giờ đến nơi."
+        },
+        {
+          "who": "3",
+          "jp": "{来週|らいしゅう}は しゅっちょうの {予定|よてい}です。",
+          "vi": "Tuần sau tôi có dự định đi công tác."
+        },
+        { "who": "4", "jp": "{午後|ごご}は かいぎの {予定|よてい}です。", "vi": "Buổi chiều có dự định họp." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "n": 34,
+  "total": 50,
+  "series": "Minna no Nihongo Sơ cấp",
+  "title": "第34課",
+  "sub": "Làm đúng như đã thấy, nối hai việc bằng あとで, và làm việc này mà không làm việc kia.",
+  "video": {
+    "youtube": "https://www.youtube.com/watch?v=xoxfsGfj16M",
+    "drive": "1p1wejFwH-unodPvHt2HbQCbzHhcH5oMD"
+  },
+  "extra": [
+    { "id": "na", "label": "Nấu ăn", "file": "extra-na.html" }
+  ]
+}

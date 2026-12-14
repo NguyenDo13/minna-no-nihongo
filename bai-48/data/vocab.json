@@ -1,0 +1,89 @@
+{
+  "groups": {
+    "dt": { "name": "Động từ", "hue": 215 },
+    "kh": { "name": "Danh từ & từ khác", "hue": 40 },
+    "hc": { "name": "Hội thoại", "hue": 290 },
+    "dh": { "name": "Đọc hiểu", "hue": 25 },
+    "dg": { "name": "Dạy bảo & rèn giũa", "hue": 170 }
+  },
+  "words": [
+    { "g": "dt", "kana": "おろします", "kanji": "降ろします、下ろします", "vi": "lấy xuống (I)" },
+    { "g": "dt", "kana": "とどけます", "kanji": "届けます", "vi": "đưa đến, chuyển đến (II)" },
+    { "g": "dt", "kana": "せわを します", "kanji": "世話を します", "vi": "chăm sóc (III)" },
+    { "g": "dt", "kana": "ろくおんします", "kanji": "録音します", "vi": "ghi âm (III)" },
+    { "g": "dt", "kana": "たのしみます", "kanji": "楽しみます", "vi": "tận hưởng (I)" },
+    { "g": "kh", "kana": "いや[な]", "kanji": "嫌[な]", "vi": "chán, không thích" },
+    { "g": "kh", "kana": "じゅく", "kanji": "塾", "vi": "lò luyện thi, nơi học thêm" },
+    { "g": "kh", "kana": "せいと", "kanji": "生徒", "vi": "học sinh" },
+    { "g": "kh", "kana": "ファイル", "kanji": "", "vi": "fai tài liệu, kẹp tài liệu" },
+    { "g": "kh", "kana": "じゆうに", "kanji": "自由に", "vi": "một cách tự do, một cách thoải mái" },
+    { "g": "kh", "kana": "〜かん", "kanji": "〜間", "vi": "trong khoảng 〜" },
+    { "g": "kh", "kana": "いい ことですね。", "kanji": "", "vi": "Điều đó hay quá nhỉ!" },
+    {
+      "g": "hc",
+      "kana": "おいそがしいですか。",
+      "kanji": "お忙しいですか。",
+      "vi": "Anh/Chị có bận không ạ? (dùng khi hỏi người trên)"
+    },
+    { "g": "hc", "kana": "えいぎょう", "kanji": "営業", "vi": "kinh doanh" },
+    { "g": "hc", "kana": "それまでに", "kanji": "", "vi": "cho đến lúc đấy" },
+    { "g": "hc", "kana": "かまいません。", "kanji": "", "vi": "Không sao." },
+    { "g": "dh", "kana": "おや", "kanji": "親", "vi": "bố mẹ" },
+    { "g": "dh", "kana": "しょうがくせい", "kanji": "小学生", "vi": "học sinh tiểu học" },
+    { "g": "dh", "kana": "〜パーセント", "kanji": "", "vi": "〜 phần trăm" },
+    { "g": "dh", "kana": "そのつぎ", "kanji": "その次", "vi": "tiếp theo đó" },
+    { "g": "dh", "kana": "しゅうじ", "kanji": "習字", "vi": "học viết chữ bằng bút lông" },
+    { "g": "dh", "kana": "ふつうの", "kanji": "普通の", "vi": "thông thường, bình thường" },
+    {
+      "g": "dg",
+      "kana": "しぜんの なかで あそぶ",
+      "kanji": "自然の 中で 遊ぶ",
+      "vi": "chơi ở môi trường thiên nhiên"
+    },
+    { "g": "dg", "kana": "スポーツを する", "kanji": "", "vi": "chơi thể thao" },
+    { "g": "dg", "kana": "ひとりで りょこうする", "kanji": "一人で 旅行する", "vi": "đi du lịch một mình" },
+    { "g": "dg", "kana": "いろいろな けいけんを する", "kanji": "いろいろな 経験を する", "vi": "trải nghiệm nhiều thứ" },
+    { "g": "dg", "kana": "いい ほんを たくさん よむ", "kanji": "いい 本を たくさん 読む", "vi": "đọc nhiều sách" },
+    {
+      "g": "dg",
+      "kana": "おとしよりの はなしを きく",
+      "kanji": "お年寄りの 話を 聞く",
+      "vi": "nghe chuyện của người già"
+    },
+    {
+      "g": "dg",
+      "kana": "ボランティアに さんかする",
+      "kanji": "ボランティアに 参加する",
+      "vi": "tham gia hoạt động tình nguyện"
+    },
+    { "g": "dg", "kana": "うちの しごとを てつだう", "kanji": "うちの 仕事を 手伝う", "vi": "giúp việc nhà" },
+    {
+      "g": "dg",
+      "kana": "おとうとや いもうと、おじいちゃん、おばあちゃんの せわを する",
+      "kanji": "弟や 妹、おじいちゃん、おばあちゃんの 世話を する",
+      "vi": "chăm sóc em, ông, bà"
+    },
+    {
+      "g": "dg",
+      "kana": "じぶんが やりたい ことを やる",
+      "kanji": "自分が やりたい ことを やる",
+      "vi": "làm những gì mình thích"
+    },
+    {
+      "g": "dg",
+      "kana": "じぶんの ことは じぶんで きめる",
+      "kanji": "自分の ことは 自分で 決める",
+      "vi": "tự lo liệu lấy việc của mình"
+    },
+    { "g": "dg", "kana": "じしんを もつ", "kanji": "自信を 持つ", "vi": "tự tin vào mình" },
+    { "g": "dg", "kana": "せきにんを もつ", "kanji": "責任を 持つ", "vi": "chịu trách nhiệm" },
+    { "g": "dg", "kana": "がまんする", "kanji": "我慢する", "vi": "chịu đựng" },
+    { "g": "dg", "kana": "じゅくへ いく", "kanji": "塾へ 行く", "vi": "đi học thêm" },
+    {
+      "g": "dg",
+      "kana": "ピアノや えいごを ならう",
+      "kanji": "ピアノや 英語を 習う",
+      "vi": "học đàn piano, tiếng Anh v.v."
+    }
+  ]
+}

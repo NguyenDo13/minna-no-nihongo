@@ -1,0 +1,11 @@
+{
+  "n": 12,
+  "total": 50,
+  "series": "Minna no Nihongo Sơ cấp",
+  "title": "第12課",
+  "sub": "Thì quá khứ của danh từ và tính từ, so sánh hơn (より, どちら) và so sánh nhất (いちばん)",
+  "video": { "youtube": "https://www.youtube.com/watch?v=K8YBRVsQCyU" },
+  "extra": [
+    { "id": "mh", "label": "Lễ hội & địa danh", "file": "extra-mh.html" }
+  ]
+}

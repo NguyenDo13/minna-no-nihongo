@@ -1,0 +1,210 @@
+{
+  "tabs": [
+    {
+      "id": "kaiwa",
+      "label": "Hội thoại",
+      "title": "わたしが した とおりに、して ください (Hãy làm đúng như tôi đã làm)",
+      "audio": "audio/kaiwa.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "クララ",
+          "jp": "{一度|いちど} {茶道|さどう}が {見|み}たいんですが……。",
+          "vi": "Tôi muốn xem trà đạo một lần…"
+        },
+        {
+          "who": "渡辺",
+          "jp": "じゃ、{来週|らいしゅう}の {土曜日|どようび} いっしょに {行|い}きませんか。",
+          "vi": "Vậy thứ Bảy tuần sau chúng ta cùng đi nhé?"
+        },
+        {
+          "who": "お茶の先生",
+          "jp": "{渡辺|わたなべ}さん、お{茶|ちゃ}を たてて ください。 クララさん、お{菓子|かし}を どうぞ。",
+          "vi": "Chị Watanabe, xin hãy pha trà. Chị Clara, mời chị dùng bánh."
+        },
+        { "who": "クララ", "jp": "えっ、{先|さき}に お{菓子|かし}を {食|た}べるんですか。", "vi": "Ơ, ăn bánh trước ạ?" },
+        {
+          "who": "お茶の先生",
+          "jp": "ええ。 {甘|あま}い お{菓子|かし}を {食|た}べた あとで、お{茶|ちゃ}を {飲|の}むと、おいしいんですよ。",
+          "vi": "Vâng. Sau khi ăn bánh ngọt rồi uống trà thì ngon lắm."
+        },
+        { "who": "クララ", "jp": "そうですか。", "vi": "Vậy ạ." },
+        {
+          "who": "お茶の先生",
+          "jp": "では、お{茶|ちゃ}を {飲|の}みましょう。 まず {右手|みぎて}で おちゃわんを {取|と}って、{左手|ひだりて}に {載|の}せます。 {次|つぎ}に おちゃわんを 2{回|かい} {回|まわ}して、それから {飲|の}みます。",
+          "vi": "Vậy chúng ta uống trà nào. Trước tiên, cầm bát trà bằng tay phải rồi đặt lên tay trái. Tiếp theo, xoay bát trà 2 vòng rồi mới uống."
+        },
+        { "who": "クララ", "jp": "はい。", "vi": "Vâng ạ." },
+        {
+          "who": "お茶の先生",
+          "jp": "じゃ、わたしが した とおりに、して ください。",
+          "vi": "Nào, hãy làm đúng như tôi đã làm."
+        },
+        { "who": "クララ", "jp": "これで いいですか。", "vi": "Như thế này có được không ạ?" },
+        { "who": "お茶の先生", "jp": "はい。 いかがですか。", "vi": "Được rồi. Thế nào ạ?" },
+        { "who": "クララ", "jp": "{少|すこ}し {苦|にが}いですが、おいしいです。", "vi": "Hơi đắng nhưng ngon ạ." }
+      ]
+    },
+    {
+      "id": "bunkei",
+      "label": "Mẫu câu",
+      "title": "文型 (Mẫu câu)",
+      "audio": "audio/bunkei.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "{先生|せんせい}が {言|い}った とおりに、{書|か}きます。",
+          "vi": "Tôi viết đúng như thầy/cô đã nói."
+        },
+        {
+          "who": "2",
+          "jp": "ごはんを {食|た}べた あとで、{歯|は}を {磨|みが}きます。",
+          "vi": "Sau khi ăn cơm thì tôi đánh răng."
+        },
+        {
+          "who": "3",
+          "jp": "コーヒーは {砂糖|さとう}を {入|い}れないで {飲|の}みます。",
+          "vi": "Tôi uống cà phê mà không cho đường."
+        }
+      ]
+    },
+    {
+      "id": "reibun",
+      "label": "Ví dụ",
+      "title": "例文 (Ví dụ)",
+      "audio": "audio/reibun.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "これは {新|あたら}しい ロボットです。……どんな ロボットですか。 {人|ひと}が した とおりに、{何|なん}でも するんです。",
+          "vi": "Đây là con rô-bốt mới. …Rô-bốt như thế nào vậy? Nó làm bất cứ việc gì đúng như con người đã làm."
+        },
+        {
+          "who": "2",
+          "jp": "この テーブルは {自分|じぶん}で {組|く}み{立|た}てるんですか。……ええ、{説明書|せつめいしょ}の とおりに、{組|く}み{立|た}てて ください。",
+          "vi": "Cái bàn này phải tự lắp ráp ạ? …Vâng, hãy lắp theo đúng sách hướng dẫn."
+        },
+        {
+          "who": "3",
+          "jp": "ちょっと {待|ま}って ください。 しょうゆは {砂糖|さとう}を {入|い}れた あとで、{入|い}れるんですよ。……はい、わかりました。",
+          "vi": "Xin chờ một chút. Xì dầu thì phải cho sau khi đã cho đường. …Vâng, tôi hiểu rồi."
+        },
+        {
+          "who": "4",
+          "jp": "{仕事|しごと}の あとで、{飲|の}みに {行|い}きませんか。……すみません。 きょうは スポーツクラブへ {行|い}く {日|ひ}なんです。",
+          "vi": "Sau giờ làm anh/chị có đi uống với tôi không? …Xin lỗi, hôm nay là ngày tôi đến câu lạc bộ thể thao."
+        },
+        {
+          "who": "5",
+          "jp": "{友達|ともだち}の {結婚式|けっこんしき}に {何|なに}を {着|き}て {行|い}ったら いいですか。……そうですね。 {日本|にほん}では {男|おとこ}の {人|ひと}は {黒|くろ}か {紺|こん}の スーツを {着|き}て、{白|しろ}い ネクタイを して {行|い}きます。",
+          "vi": "Đi dự đám cưới của bạn thì nên mặc gì? …Ừm. Ở Nhật, nam giới mặc vest đen hoặc xanh sẫm, đeo cà vạt trắng rồi đi."
+        },
+        {
+          "who": "6",
+          "jp": "これは ソースを つけるんですか。……いいえ、{何|なに}も つけないで {食|た}べて ください。",
+          "vi": "Món này có chấm nước sốt không? …Không, đừng chấm gì cả mà ăn đi."
+        },
+        {
+          "who": "7",
+          "jp": "{最近|さいきん} エレベーターに {乗|の}らないで、{階段|かいだん}を {使|つか}って いるんです。……いい {運動|うんどう}に なりますね。",
+          "vi": "Dạo này tôi không đi thang máy mà đi cầu thang bộ. …Thế là vận động tốt đấy nhỉ."
+        }
+      ]
+    },
+    {
+      "id": "a1",
+      "label": "Luyện A1",
+      "title": "練習A 1 (〜とおりに)",
+      "audio": "audio/a1.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "わたしが いった とおりに、{言|い}って ください。", "vi": "Hãy nói đúng như tôi đã nói." },
+        {
+          "who": "2",
+          "jp": "{先生|せんせい}が やった とおりに、やりました。",
+          "vi": "Tôi đã làm đúng như thầy/cô đã làm."
+        },
+        {
+          "who": "3",
+          "jp": "ビデオで みた とおりに、{踊|おど}って ください。",
+          "vi": "Hãy nhảy đúng như đã xem trong video."
+        },
+        {
+          "who": "4",
+          "jp": "{母|はは}に ならった とおりに、{作|つく}りました。",
+          "vi": "Tôi đã làm đúng như đã học từ mẹ."
+        },
+        {
+          "who": "5",
+          "jp": "せつめいしょの とおりに、{組|く}み{立|た}てました。",
+          "vi": "Tôi đã lắp ráp theo đúng sách hướng dẫn."
+        },
+        { "who": "6", "jp": "この とおりに、{書|か}いて ください。", "vi": "Hãy viết đúng như thế này." }
+      ]
+    },
+    {
+      "id": "a2",
+      "label": "Luyện A2",
+      "title": "練習A 2 (〜あとで)",
+      "audio": "audio/a2.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "{仕事|しごと}が おわった あとで、{飲|の}みに {行|い}きます。",
+          "vi": "Sau khi xong việc tôi đi uống."
+        },
+        {
+          "who": "2",
+          "jp": "{説明|せつめい}を きいた あとで、{質問|しつもん}しました。",
+          "vi": "Sau khi nghe giải thích, tôi đã đặt câu hỏi."
+        },
+        {
+          "who": "3",
+          "jp": "スポーツの あとで、シャワーを {浴|あ}びます。",
+          "vi": "Sau khi chơi thể thao, tôi tắm vòi sen."
+        },
+        { "who": "4", "jp": "しょくじの あとで、コーヒーを {飲|の}みます。", "vi": "Sau bữa ăn, tôi uống cà phê." }
+      ]
+    },
+    {
+      "id": "a3",
+      "label": "Luyện A3",
+      "title": "練習A 3 (〜て / 〜ないで)",
+      "audio": "audio/a3.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "{傘|かさ}を もって {出|で}かけます。", "vi": "Tôi cầm ô rồi ra ngoài." },
+        { "who": "2", "jp": "{朝|あさ}ごはんを たべて {出|で}かけます。", "vi": "Tôi ăn sáng rồi ra ngoài." },
+        { "who": "3", "jp": "{傘|かさ}を もたないで {出|で}かけます。", "vi": "Tôi ra ngoài mà không mang ô." },
+        { "who": "4", "jp": "{朝|あさ}ごはんを たべないで {出|で}かけます。", "vi": "Tôi ra ngoài mà không ăn sáng." }
+      ]
+    },
+    {
+      "id": "a4",
+      "label": "Luyện A4",
+      "title": "練習A 4 (〜ないで、〜)",
+      "audio": "audio/a4.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "{日曜日|にちようび} どこも いかないで、うちに います。",
+          "vi": "Chủ nhật tôi không đi đâu cả mà ở nhà."
+        },
+        {
+          "who": "2",
+          "jp": "エレベーターに のらないで、{階段|かいだん}を {使|つか}います。",
+          "vi": "Tôi không đi thang máy mà dùng cầu thang."
+        },
+        {
+          "who": "3",
+          "jp": "{仕事|しごと}を しないで、{遊|あそ}んで います。",
+          "vi": "Tôi không làm việc mà đang chơi."
+        }
+      ]
+    }
+  ]
+}

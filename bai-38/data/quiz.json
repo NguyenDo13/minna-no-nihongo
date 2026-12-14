@@ -1,0 +1,48 @@
+[
+  {
+    "q": "ワットさんは 片づける( ) 好きなんです。",
+    "choices": ["のが", "ので", "のに", "のを"],
+    "answer": 0,
+    "why": "V nguyên dạng + のが + 好きです: thích làm gì."
+  },
+  {
+    "q": "かぎを 持って 来る( ) 忘れました。",
+    "choices": ["のを", "のが", "のに", "のは"],
+    "answer": 0,
+    "why": "V nguyên dạng + のを 忘れました: quên làm gì."
+  },
+  {
+    "q": "Câu nào đúng để hỏi “Anh/chị có biết chị Kimura sinh em bé chưa?”",
+    "choices": [
+      "木村さんに 赤ちゃんが 生まれたのを 知って いますか。",
+      "木村さんに 赤ちゃんが 生まれましたのを 知って いますか。",
+      "木村さんに 赤ちゃんが 生まれたのが 知って いますか。",
+      "木村さんに 赤ちゃんが 生まれたのは 知って いますか。"
+    ],
+    "answer": 0,
+    "why": "Trước の dùng thể thông thường, và に の vai trò là を: 〜のを 知って いますか."
+  },
+  {
+    "q": "「知りませんでした」 dùng trong trường hợp nào?",
+    "choices": [
+      "Lúc được hỏi mới biết thông tin đó",
+      "Sau khi được hỏi vẫn không biết",
+      "Để hỏi lịch sự",
+      "Khi đang không biết"
+    ],
+    "answer": 0,
+    "why": "Ở ⑪, nhờ câu hỏi mà người nghe mới biết thông tin nên trả lời しりませんでした."
+  },
+  {
+    "q": "父が 生まれた( ) 北海道の 小さな 村です。",
+    "choices": ["のは", "のを", "のに", "のが"],
+    "answer": 0,
+    "why": "Mẫu nhấn mạnh: 〜のは N です."
+  },
+  {
+    "q": "Trước 〜のは trong mẫu nhấn mạnh, chủ thể của câu được biểu thị bằng trợ từ nào?",
+    "choices": ["が", "は", "を", "に"],
+    "answer": 0,
+    "why": "Chủ thể của câu ở trước 〜のは dùng が, không dùng は."
+  }
+]

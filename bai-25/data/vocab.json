@@ -1,0 +1,72 @@
+{
+  "groups": {
+    "dt": { "name": "Động từ", "hue": 215 },
+    "kh": { "name": "Danh từ & từ khác", "hue": 40 },
+    "hc": { "name": "Mẫu câu giao tiếp", "hue": 290 },
+    "dd": { "name": "Tên riêng", "hue": 330 },
+    "tk": { "name": "Cuộc đời", "hue": 170 }
+  },
+  "words": [
+    { "g": "dt", "kana": "かんがえます", "kanji": "考えます", "vi": "nghĩ, suy nghĩ (II)" },
+    { "g": "dt", "kana": "つきます", "kanji": "着きます", "vi": "đến (I)" },
+    { "g": "dt", "kana": "とります", "kanji": "取ります", "vi": "có, thêm [tuổi]: としを とります (I)" },
+    { "g": "dt", "kana": "たります", "kanji": "足ります", "vi": "đủ (II)" },
+    { "g": "dt", "kana": "がんばります", "kanji": "頑張ります", "vi": "cố, cố gắng (I)" },
+    { "g": "kh", "kana": "いなか", "kanji": "田舎", "vi": "quê, nông thôn" },
+    { "g": "kh", "kana": "チャンス", "kanji": "", "vi": "cơ hội" },
+    { "g": "kh", "kana": "おく", "kanji": "億", "vi": "một trăm triệu" },
+    { "g": "kh", "kana": "もし[～たら]", "kanji": "", "vi": "nếu" },
+    { "g": "kh", "kana": "いみ", "kanji": "意味", "vi": "nghĩa, ý nghĩa" },
+    {
+      "g": "kh",
+      "kana": "てんきん",
+      "kanji": "転勤",
+      "vi": "việc chuyển địa điểm làm việc (～します: chuyển địa điểm làm việc)"
+    },
+    { "g": "kh", "kana": "こと", "kanji": "", "vi": "việc, chuyện (～の こと: việc, chuyện về ～)" },
+    { "g": "kh", "kana": "ひま", "kanji": "暇", "vi": "thời gian rảnh" },
+    { "g": "hc", "kana": "もしもし", "kanji": "", "vi": "A-lô" },
+    {
+      "g": "hc",
+      "kana": "[いろいろ] おせわに なりました",
+      "kanji": "[いろいろ] お世話に なりました",
+      "vi": "Cám ơn anh/chị đã giúp đỡ tôi (nhiều)."
+    },
+    {
+      "g": "hc",
+      "kana": "どうぞ おげんきで",
+      "kanji": "どうぞ お元気で",
+      "vi": "Chúc anh/chị mạnh khỏe. Anh/Chị hãy bảo trọng. (câu nói trước khi chia tay với ai đó mà có lẽ lâu nữa mới gặp lại)"
+    },
+    { "g": "dd", "kana": "ベトナム", "kanji": "", "vi": "Việt Nam" },
+    { "g": "tk", "kana": "あかちゃん", "kanji": "赤ちゃん", "vi": "(0歳) em bé" },
+    { "g": "tk", "kana": "うまれます", "kanji": "生まれます", "vi": "sinh ra" },
+    { "g": "tk", "kana": "ほいくえん", "kanji": "保育園", "vi": "nhà trẻ" },
+    { "g": "tk", "kana": "ようちえん", "kanji": "幼稚園", "vi": "mẫu giáo" },
+    { "g": "tk", "kana": "こども", "kanji": "子ども", "vi": "(6歳) trẻ con" },
+    { "g": "tk", "kana": "がっこうに はいります", "kanji": "学校に 入ります", "vi": "đi học" },
+    { "g": "tk", "kana": "しょうがっこう", "kanji": "小学校", "vi": "tiểu học (6 năm)" },
+    { "g": "tk", "kana": "ちゅうがっこう", "kanji": "中学校", "vi": "trung học cơ sở (3 năm)" },
+    { "g": "tk", "kana": "こうとうがっこう", "kanji": "高等学校", "vi": "trung học phổ thông (3 năm)" },
+    { "g": "tk", "kana": "せいねん", "kanji": "青年", "vi": "(18歳) thanh niên" },
+    { "g": "tk", "kana": "だいがく", "kanji": "大学", "vi": "đại học (4 năm)" },
+    { "g": "tk", "kana": "たんだい", "kanji": "短大", "vi": "cao đẳng (2 năm)" },
+    {
+      "g": "tk",
+      "kana": "せんもんがっこう",
+      "kanji": "専門学校",
+      "vi": "trung học chuyên nghiệp, dạy nghề (2 năm)"
+    },
+    { "g": "tk", "kana": "だいがくいん", "kanji": "大学院", "vi": "trên đại học, cao học (2～6 năm)" },
+    { "g": "tk", "kana": "がっこうを でます", "kanji": "学校を 出ます", "vi": "tốt nghiệp" },
+    { "g": "tk", "kana": "しゅうしょくします", "kanji": "就職します", "vi": "đi làm" },
+    { "g": "tk", "kana": "けっこんします", "kanji": "結婚します", "vi": "lập gia đình" },
+    { "g": "tk", "kana": "こどもが うまれます", "kanji": "子どもが 生まれます", "vi": "sinh con" },
+    { "g": "tk", "kana": "ちゅうねん", "kanji": "中年", "vi": "(40歳) trung niên" },
+    { "g": "tk", "kana": "りこんします", "kanji": "離婚します", "vi": "ly hôn" },
+    { "g": "tk", "kana": "さいこんします", "kanji": "再婚します", "vi": "tái hôn" },
+    { "g": "tk", "kana": "しごとを やめます", "kanji": "仕事を やめます", "vi": "nghỉ hưu (khoảng 60歳)" },
+    { "g": "tk", "kana": "ろうじん", "kanji": "老人", "vi": "(70歳) người già" },
+    { "g": "tk", "kana": "しにます", "kanji": "死にます", "vi": "chết" }
+  ]
+}

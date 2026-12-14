@@ -1,0 +1,205 @@
+{
+  "tabs": [
+    {
+      "id": "kaiwa",
+      "label": "Hội thoại",
+      "title": "何でも 作れるんですね (Anh làm được mọi thứ nhỉ)",
+      "audio": "audio/kaiwa.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "ミラー", "jp": "{明|あか}るくて、いい {部屋|へや}ですね。", "vi": "Phòng sáng sủa, đẹp nhỉ." },
+        {
+          "who": "鈴木",
+          "jp": "ええ。 {天気|てんき}が いい {日|ひ}には {海|うみ}が {見|み}えるんです。",
+          "vi": "Vâng. Những ngày đẹp trời thì nhìn thấy biển."
+        },
+        {
+          "who": "ミラー",
+          "jp": "この テーブルは おもしろい デザインですね。 どこで {買|か}ったんですか。",
+          "vi": "Cái bàn này kiểu dáng thú vị nhỉ. Anh mua ở đâu vậy?"
+        },
+        { "who": "鈴木", "jp": "これは わたしが {作|つく}ったんですよ。", "vi": "Cái này tôi tự làm đấy." },
+        { "who": "ミラー", "jp": "えっ、ほんとうですか。", "vi": "Ơ, thật không?" },
+        {
+          "who": "鈴木",
+          "jp": "ええ。 {趣味|しゅみ}は {自分|じぶん}で {家具|かぐ}を {作|つく}る ことなんです。",
+          "vi": "Vâng. Sở thích của tôi là tự làm đồ gỗ."
+        },
+        {
+          "who": "ミラー",
+          "jp": "へえ。 じゃ、あの {本棚|ほんだな}も {作|つく}ったんですか。",
+          "vi": "Ồ. Vậy cái giá sách kia cũng là anh làm à?"
+        },
+        { "who": "鈴木", "jp": "ええ。", "vi": "Vâng." },
+        {
+          "who": "ミラー",
+          "jp": "すごいですね。 {鈴木|すずき}さん、{何|なん}でも {作|つく}れるんですね。",
+          "vi": "Giỏi quá. Anh Suzuki làm được mọi thứ nhỉ."
+        },
+        {
+          "who": "鈴木",
+          "jp": "わたしの {夢|ゆめ}は いつか {自分|じぶん}で {家|いえ}を {建|た}てる ことなんです。",
+          "vi": "Ước mơ của tôi là một ngày nào đó tự xây nhà."
+        },
+        { "who": "ミラー", "jp": "すばらしい {夢|ゆめ}ですね。", "vi": "Ước mơ tuyệt vời nhỉ." }
+      ]
+    },
+    {
+      "id": "bunkei",
+      "label": "Mẫu câu",
+      "title": "文型 (Mẫu câu)",
+      "audio": "audio/bunkei.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "わたしは {日本語|にほんご}が {少|すこ}し {話|はな}せます。",
+          "vi": "Tôi nói được một chút tiếng Nhật."
+        },
+        { "who": "2", "jp": "{山|やま}が はっきり {見|み}えます。", "vi": "Nhìn thấy núi rất rõ." },
+        {
+          "who": "3",
+          "jp": "{駅|えき}の {前|まえ}に {大|おお}きい スーパーが できました。",
+          "vi": "Trước ga có một siêu thị lớn được xây lên."
+        }
+      ]
+    },
+    {
+      "id": "reibun",
+      "label": "Ví dụ",
+      "title": "例文 (Ví dụ)",
+      "audio": "audio/reibun.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "{日本語|にほんご}の {新聞|しんぶん}が {読|よ}めますか。……いいえ、{読|よ}めません。",
+          "vi": "Anh đọc được báo tiếng Nhật không? …Không, tôi không đọc được."
+        },
+        {
+          "who": "2",
+          "jp": "{鳥|とり}の {声|こえ}が {聞|き}こえますね。……ええ。 もう {春|はる}ですね。",
+          "vi": "Nghe thấy tiếng chim nhỉ. …Vâng. Đã là mùa xuân rồi."
+        },
+        {
+          "who": "3",
+          "jp": "{法隆寺|ほうりゅうじ}は いつ できましたか。……607{年|ねん}に できました。",
+          "vi": "Chùa Horyuji được xây khi nào? …Được xây vào năm 607."
+        },
+        {
+          "who": "4",
+          "jp": "パワー{電気|でんき}は {何日|なんにち}ぐらい {夏休|なつやす}みが ありますか。……そうですね。 3{週間|しゅうかん}ぐらいです。 いいですね。 わたしの {会社|かいしゃ}は 1{週間|しゅうかん}しか {休|やす}めません。",
+          "vi": "Công ty Power Denki nghỉ hè khoảng mấy ngày? …Khoảng 3 tuần. Thích thật. Công ty tôi chỉ nghỉ được 1 tuần."
+        },
+        {
+          "who": "5",
+          "jp": "この マンションで ペットが {飼|か}えますか。……{小|ちい}さい {鳥|とり}や {魚|さかな}は {飼|か}えますが、{犬|いぬ}や {猫|ねこ}は {飼|か}えません。",
+          "vi": "Ở chung cư này nuôi thú cưng được không? …Chim và cá nhỏ thì nuôi được, chó mèo thì không."
+        }
+      ]
+    },
+    {
+      "id": "a1",
+      "label": "Luyện A1",
+      "title": "練習A 1 (Chia thể khả năng)",
+      "audio": "audio/a1.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "I-1", "jp": "うたいます → うたえます", "vi": "hát" },
+        { "who": "I-2", "jp": "ひきます → ひけます", "vi": "chơi (đàn)" },
+        { "who": "I-3", "jp": "およぎます → およげます", "vi": "bơi" },
+        { "who": "I-4", "jp": "なおします → なおせます", "vi": "sửa" },
+        { "who": "I-5", "jp": "もちます → もてます", "vi": "cầm" },
+        { "who": "I-6", "jp": "あそびます → あそべます", "vi": "chơi" },
+        { "who": "I-7", "jp": "よみます → よめます", "vi": "đọc" },
+        { "who": "I-8", "jp": "はしります → はしれます", "vi": "chạy" },
+        { "who": "II-1", "jp": "しらべます → しらべられます", "vi": "tra cứu" },
+        { "who": "II-2", "jp": "おぼえます → おぼえられます", "vi": "ghi nhớ" },
+        { "who": "II-3", "jp": "おります → おりられます", "vi": "xuống" },
+        { "who": "III-1", "jp": "きます → こられます", "vi": "đến" },
+        { "who": "III-2", "jp": "します → できます", "vi": "làm" }
+      ]
+    },
+    {
+      "id": "a2",
+      "label": "Luyện A2",
+      "title": "練習A 2 (N が + V khả năng)",
+      "audio": "audio/a2.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "わたしは はしが つかえます。", "vi": "Tôi dùng được đũa." },
+        { "who": "2", "jp": "わたしは さしみが たべられます。", "vi": "Tôi ăn được sashimi." }
+      ]
+    },
+    {
+      "id": "a3",
+      "label": "Luyện A3",
+      "title": "練習A 3 (見えます／聞こえます)",
+      "audio": "audio/a3.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "2{階|かい}から はなびが みえます。", "vi": "Từ tầng 2 nhìn thấy pháo hoa." },
+        {
+          "who": "2",
+          "jp": "{隣|となり}の {部屋|へや}から こえが きこえます。",
+          "vi": "Nghe thấy tiếng từ phòng bên cạnh."
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "label": "Luyện A4",
+      "title": "練習A 4 (できます)",
+      "audio": "audio/a4.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "{新|あたら}しい いえが できました。", "vi": "Ngôi nhà mới đã xây xong." },
+        { "who": "2", "jp": "ばんごはんが できました。", "vi": "Bữa tối đã xong." }
+      ]
+    },
+    {
+      "id": "a5",
+      "label": "Luyện A5",
+      "title": "練習A 5 (〜しか + phủ định)",
+      "audio": "audio/a5.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "わたしは ひらがなしか わかりません。", "vi": "Tôi chỉ biết chữ hiragana." },
+        {
+          "who": "2",
+          "jp": "わたしは {日本語|にほんご}が すこししか はなせません。",
+          "vi": "Tôi chỉ nói được một chút tiếng Nhật."
+        },
+        {
+          "who": "3",
+          "jp": "きのう {日本語|にほんご}を 1じかんしか べんきょうしませんでした。",
+          "vi": "Hôm qua tôi chỉ học tiếng Nhật 1 tiếng."
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "label": "Luyện A6",
+      "title": "練習A 6 (は đối sánh)",
+      "audio": "audio/a6.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "サッカーは しますが、やきゅうは しません。",
+          "vi": "Bóng đá thì tôi chơi, còn bóng chày thì không."
+        },
+        {
+          "who": "2",
+          "jp": "ひらがなは かけますが、かんじは かけません。",
+          "vi": "Hiragana thì tôi viết được, còn kanji thì không."
+        },
+        {
+          "who": "3",
+          "jp": "{山|やま}は みえますが、{海|うみ}は みえません。",
+          "vi": "Núi thì nhìn thấy, còn biển thì không."
+        }
+      ]
+    }
+  ]
+}

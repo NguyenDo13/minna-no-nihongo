@@ -1,0 +1,38 @@
+[
+  {
+    "q": "はし( ) 食べます。(Tôi ăn bằng đũa.)",
+    "choices": ["で", "を", "に", "と"],
+    "answer": 0,
+    "why": "Công cụ/phương tiện dùng trợ từ で."
+  },
+  {
+    "q": "木村さん( ) 花を あげました。(Tôi tặng hoa cho chị Kimura.)",
+    "choices": ["を", "で", "に", "が"],
+    "answer": 2,
+    "why": "Đối tượng nhận đi với に: N (người) に N を あげます."
+  },
+  {
+    "q": "[わたしは] 銀行( ) お金を 借りました。",
+    "choices": ["に", "から", "を", "で"],
+    "answer": 1,
+    "why": "Khi đối tượng là tổ chức (ngân hàng, công ty, trường học) thì dùng から, không dùng に."
+  },
+  {
+    "q": "「ありがとう」は 英語( ) 何ですか。",
+    "choices": ["を", "に", "が", "で"],
+    "answer": 3,
+    "why": "Ngôn ngữ dùng làm phương tiện: 〜語で 何ですか."
+  },
+  {
+    "q": "もう 荷物を 送りましたか。……いいえ、( )です。",
+    "choices": ["まだ", "もう", "いつも", "ちょっと"],
+    "answer": 0,
+    "why": "Chưa kết thúc: いいえ、まだです (hoặc まだ V て いません)."
+  },
+  {
+    "q": "ワンさんに 中国語を ( )。(Tôi học tiếng Trung từ ông Wang.)",
+    "choices": ["教えます", "貸します", "習います", "あげます"],
+    "answer": 2,
+    "why": "N (người) に N を ならいます: học từ ai đó."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "q": "ちょっと 休まない？……うん、( )。",
+    "choices": ["休みよう", "休めよう", "休もう", "休まる"],
+    "answer": 2,
+    "why": "Nhóm I: đổi âm dãy い (み) sang dãy お (も) rồi thêm う: 休みます → 休もう."
+  },
+  {
+    "q": "週末は 海へ 行こうと ( )。(Tôi đang định cuối tuần đi biển.)",
+    "choices": ["思って います", "思って おきます", "思って しまいます", "思って あります"],
+    "answer": 0,
+    "why": "V thể ý định と 思って います: ý định đã hình thành và tiếp diễn đến hiện tại."
+  },
+  {
+    "q": "あしたからは たばこを ( ) つもりです。(Từ ngày mai tôi định không hút thuốc nữa.)",
+    "choices": ["吸います", "吸おう", "吸えない", "吸わない"],
+    "answer": 3,
+    "why": "Phủ định dùng V thể ない + つもりです: 吸わない つもりです."
+  },
+  {
+    "q": "旅行は 1週間ぐらいの ( )です。",
+    "choices": ["つもり", "予定", "ところ", "はず"],
+    "answer": 1,
+    "why": "N の đi với 予定です. つもりです chỉ đi với động từ (thể nguyên dạng hoặc thể ない)."
+  },
+  {
+    "q": "レポートは もう 書きましたか。……いいえ、まだ 書いて ( )。",
+    "choices": ["いません", "ありません", "いませんでした", "おきません"],
+    "answer": 0,
+    "why": "まだ + V thể て いません: việc chưa hoàn thành tại thời điểm nói."
+  },
+  {
+    "q": "( )の 新幹線は どこから 乗りますか。(Tàu Shinkansen chiều về...)",
+    "choices": ["帰ります", "帰る", "帰って", "帰り"],
+    "answer": 3,
+    "why": "Thể ます bỏ ます dùng như danh từ: 帰ります → 帰り, đi với の."
+  }
+]

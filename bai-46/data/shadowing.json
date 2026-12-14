@@ -1,0 +1,191 @@
+{
+  "tabs": [
+    {
+      "id": "kaiwa",
+      "label": "Hội thoại",
+      "title": "先週 直して もらった ばかりなのに、また…… (Tuần trước vừa được sửa xong mà lại…)",
+      "audio": "audio/kaiwa.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "係員", "jp": "はい、ガスサービスセンターで ございます。", "vi": "Vâng, trung tâm dịch vụ ga xin nghe." },
+        {
+          "who": "タワポン",
+          "jp": "あのう、ガスレンジの {調子|ちょうし}が おかしいんですが……。",
+          "vi": "Xin lỗi, bếp ga nhà tôi đang trục trặc…"
+        },
+        { "who": "係員", "jp": "どんな {具合|ぐあい}ですか。", "vi": "Trục trặc như thế nào ạ?" },
+        {
+          "who": "タワポン",
+          "jp": "{先週|せんしゅう} {直|なお}して もらった ばかりなのに、また {火|ひ}が {消|き}えて しまうんです。 {危|あぶ}ないので、すぐ {見|み}に {来|き}て くれませんか。",
+          "vi": "Tuần trước vừa được sửa xong mà lại bị tắt lửa. Nguy hiểm nên anh làm ơn đến xem ngay được không?"
+        },
+        {
+          "who": "係員",
+          "jp": "わかりました。 5{時|じ}ごろには {行|い}けると {思|おも}います。 ご{住所|じゅうしょ}と お{名前|なまえ}を お{願|ねが}いします。",
+          "vi": "Tôi hiểu rồi. Tôi nghĩ khoảng 5 giờ sẽ đến được. Xin cho tôi địa chỉ và tên."
+        },
+        {
+          "who": "タワポン",
+          "jp": "もしもし、5{時|じ}ごろに ガスレンジを {見|み}に {来|き}て くれる はずなんですが、まだですが。",
+          "vi": "A-lô, lẽ ra khoảng 5 giờ sẽ có người đến xem bếp ga, mà vẫn chưa thấy."
+        },
+        {
+          "who": "係員",
+          "jp": "{申|もう}し{訳|わけ} ありません。 どちら{様|さま}でしょうか。",
+          "vi": "Xin lỗi anh. Xin cho biết quý danh ạ?"
+        },
+        { "who": "タワポン", "jp": "タワポンです。", "vi": "Tôi là Tawapon." },
+        {
+          "who": "係員",
+          "jp": "{少々|しょうしょう} お{待|ま}ち ください。 {係員|かかりいん}に {連絡|れんらく}しますから。",
+          "vi": "Xin anh chờ một chút. Tôi sẽ liên lạc với nhân viên."
+        },
+        {
+          "who": "係員",
+          "jp": "お{待|ま}たせしました。 {今|いま} そちらに {向|む}かって いる ところです。 あと 10{分|ぷん}ほど お{待|ま}ち ください。",
+          "vi": "Xin lỗi đã để anh chờ lâu. Hiện nhân viên đang trên đường đến chỗ anh. Xin chờ thêm khoảng 10 phút nữa."
+        }
+      ]
+    },
+    {
+      "id": "bunkei",
+      "label": "Mẫu câu",
+      "title": "文型 (Mẫu câu)",
+      "audio": "audio/bunkei.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "{会議|かいぎ}は {今|いま}から {始|はじ}まる ところです。",
+          "vi": "Cuộc họp bây giờ sắp bắt đầu."
+        },
+        {
+          "who": "2",
+          "jp": "{彼|かれ}は 3{月|がつ}に {大学|だいがく}を {卒業|そつぎょう}した ばかりです。",
+          "vi": "Anh ấy mới tốt nghiệp đại học hồi tháng 3."
+        },
+        {
+          "who": "3",
+          "jp": "ミラーさんは {会議室|かいぎしつ}に いる はずです。",
+          "vi": "Chắc chắn là anh Miller đang ở phòng họp."
+        }
+      ]
+    },
+    {
+      "id": "reibun",
+      "label": "Ví dụ",
+      "title": "例文 (Ví dụ)",
+      "audio": "audio/reibun.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "もしもし、{田中|たなか}ですが、{今|いま} いいですか。……すみません。 {電車|でんしゃ}に {乗|の}る ところなんです。 あとで こちらから {電話|でんわ}します。",
+          "vi": "A-lô, tôi là Tanaka, bây giờ nói chuyện được không? …Xin lỗi, tôi sắp lên tàu điện. Lát nữa tôi sẽ gọi lại."
+        },
+        {
+          "who": "2",
+          "jp": "{故障|こしょう}の {原因|げんいん}は わかりましたか。……いいえ、{今|いま} {調|しら}べて いる ところです。",
+          "vi": "Đã biết nguyên nhân hỏng chưa? …Chưa, bây giờ tôi đang kiểm tra."
+        },
+        {
+          "who": "3",
+          "jp": "{渡辺|わたなべ}さんは いますか。……あ、たった{今|いま} {帰|かえ}った ところです。 まだ エレベーターの {所|ところ}に いるかも しれません。",
+          "vi": "Chị Watanabe có ở đây không? …À, chị ấy vừa mới về. Có thể vẫn còn ở chỗ thang máy."
+        },
+        {
+          "who": "4",
+          "jp": "{仕事|しごと}は どうですか。……{先月|せんげつ} {会社|かいしゃ}に {入|はい}った ばかりなので、まだ よく わかりません。",
+          "vi": "Công việc thế nào? …Tôi mới vào công ty tháng trước nên vẫn chưa hiểu rõ."
+        },
+        {
+          "who": "5",
+          "jp": "この ビデオカメラ、{先週|せんしゅう} {買|か}った ばかりなのに、{動|うご}かないんです。……じゃ、ちょっと {見|み}せて ください。",
+          "vi": "Cái máy quay này mới mua tuần trước mà không chạy. …Vậy cho tôi xem một chút."
+        },
+        {
+          "who": "6",
+          "jp": "ミラーさんは まだですか。……さっき {駅|えき}から {電話|でんわ}が ありましたから、もうすぐ {来|く}る はずです。",
+          "vi": "Anh Miller vẫn chưa đến à? …Lúc nãy có điện thoại từ ga gọi, nên chắc chắn sắp đến rồi."
+        }
+      ]
+    },
+    {
+      "id": "a1",
+      "label": "Luyện A1",
+      "title": "練習A 1 (〜ところです)",
+      "audio": "audio/a1.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "ちょうど {今|いま}から {試合|しあい}が はじまる ところです。",
+          "vi": "Đúng lúc bây giờ trận đấu sắp bắt đầu."
+        },
+        {
+          "who": "2",
+          "jp": "これから みんなで しょくじする ところです。",
+          "vi": "Bây giờ mọi người sắp ăn cơm cùng nhau."
+        },
+        { "who": "3", "jp": "{今|いま} {部屋|へや}を かたづけて いる ところです。", "vi": "Bây giờ tôi đang dọn phòng." },
+        {
+          "who": "4",
+          "jp": "{今|いま} {論文|ろんぶん}を かいて いる ところです。",
+          "vi": "Bây giờ tôi đang viết luận văn."
+        },
+        { "who": "5", "jp": "たった{今|いま} バスが でた ところです。", "vi": "Xe buýt vừa mới rời bến." },
+        { "who": "6", "jp": "たった{今|いま} うちへ かえって きた ところです。", "vi": "Tôi vừa mới về đến nhà." }
+      ]
+    },
+    {
+      "id": "a2",
+      "label": "Luyện A2",
+      "title": "練習A 2 (〜た ばかりです)",
+      "audio": "audio/a2.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "わたしは さっき {昼|ひる}ごはんを たべた ばかりです。",
+          "vi": "Tôi vừa mới ăn cơm trưa lúc nãy."
+        },
+        {
+          "who": "2",
+          "jp": "ワットさんは {先月|せんげつ} けっこんした ばかりです。",
+          "vi": "Anh Watt mới cưới hồi tháng trước."
+        },
+        {
+          "who": "3",
+          "jp": "この コピー{機|き}は {先週|せんしゅう} しゅうりした ばかりです。",
+          "vi": "Cái máy photocopy này vừa mới sửa tuần trước."
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "label": "Luyện A3",
+      "title": "練習A 3 (〜はずです)",
+      "audio": "audio/a3.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "{荷物|にもつ}は あした とどく はずです。", "vi": "Hành lý chắc chắn ngày mai sẽ đến." },
+        {
+          "who": "2",
+          "jp": "グプタさんは お{酒|さけ}を のまない はずです。",
+          "vi": "Chắc chắn anh Gupta không uống rượu."
+        },
+        {
+          "who": "3",
+          "jp": "{部長|ぶちょう}は きょうは いそがしい はずです。",
+          "vi": "Chắc chắn hôm nay trưởng phòng bận."
+        },
+        {
+          "who": "4",
+          "jp": "{課長|かちょう}は ドイツ{語|ご}が じょうずな はずです。",
+          "vi": "Chắc chắn tổ trưởng giỏi tiếng Đức."
+        },
+        { "who": "5", "jp": "{小川|おがわ}さんは るすの はずです。", "vi": "Chắc chắn anh Ogawa đi vắng." }
+      ]
+    }
+  ]
+}

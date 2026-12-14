@@ -1,0 +1,95 @@
+{
+  "groups": {
+    "dt": { "name": "Động từ", "hue": 215 },
+    "kh": { "name": "Danh từ & từ khác", "hue": 40 },
+    "dd": { "name": "Tên riêng", "hue": 330 },
+    "tk": { "name": "Tập quán tặng quà", "hue": 170 }
+  },
+  "words": [
+    { "g": "dt", "kana": "くれます", "kanji": "", "vi": "cho, tặng (tôi) (II)" },
+    { "g": "dt", "kana": "なおします", "kanji": "直します", "vi": "chữa, sửa (I)" },
+    { "g": "dt", "kana": "つれて いきます", "kanji": "連れて 行きます", "vi": "dẫn (một ai đó) đi (I)" },
+    { "g": "dt", "kana": "つれて きます", "kanji": "連れて 来ます", "vi": "dẫn (một ai đó) đến (III)" },
+    { "g": "dt", "kana": "おくります", "kanji": "送ります", "vi": "tiễn [một ai đó]: ひとを おくります (I)" },
+    { "g": "dt", "kana": "しょうかいします", "kanji": "紹介します", "vi": "giới thiệu (III)" },
+    {
+      "g": "dt",
+      "kana": "あんないします",
+      "kanji": "案内します",
+      "vi": "hướng dẫn, giới thiệu, dẫn đường (III)"
+    },
+    { "g": "dt", "kana": "せつめいします", "kanji": "説明します", "vi": "giải thích, trình bày (III)" },
+    { "g": "kh", "kana": "おじいさん", "kanji": "", "vi": "ông nội, ông ngoại, ông (cụ/lão)" },
+    { "g": "kh", "kana": "おじいちゃん", "kanji": "", "vi": "ông nội, ông ngoại, ông (cụ/lão)" },
+    { "g": "kh", "kana": "おばあさん", "kanji": "", "vi": "bà nội, bà ngoại, bà (cụ/lão)" },
+    { "g": "kh", "kana": "おばあちゃん", "kanji": "", "vi": "bà nội, bà ngoại, bà (cụ/lão)" },
+    { "g": "kh", "kana": "じゅんび", "kanji": "準備", "vi": "sự chuẩn bị (～[を] します: chuẩn bị)" },
+    { "g": "kh", "kana": "ひっこし", "kanji": "引っ越し", "vi": "sự chuyển nhà (～[を] します: chuyển nhà)" },
+    { "g": "kh", "kana": "[お]かし", "kanji": "[お]菓子", "vi": "bánh kẹo" },
+    { "g": "kh", "kana": "ホームステイ", "kanji": "", "vi": "homestay" },
+    { "g": "kh", "kana": "ぜんぶ", "kanji": "全部", "vi": "toàn bộ, tất cả" },
+    { "g": "kh", "kana": "じぶんで", "kanji": "自分で", "vi": "tự (mình)" },
+    { "g": "kh", "kana": "ほかに", "kanji": "", "vi": "ngoài ra, bên cạnh đó" },
+    { "g": "dd", "kana": "ははのひ", "kanji": "母の日", "vi": "Ngày của Mẹ" },
+    {
+      "g": "tk",
+      "kana": "おとしだま",
+      "kanji": "お年玉",
+      "vi": "tiền mừng tuổi, tiền bố mẹ hoặc họ hàng tặng cho trẻ con trong ngày Tết"
+    },
+    {
+      "g": "tk",
+      "kana": "にゅうがくいわい",
+      "kanji": "入学祝い",
+      "vi": "tặng cho người vào học cấp mới, thường là tiền, văn phòng phẩm hoặc sách"
+    },
+    {
+      "g": "tk",
+      "kana": "そつぎょういわい",
+      "kanji": "卒業祝い",
+      "vi": "tặng cho người tốt nghiệp, thường là tiền, văn phòng phẩm hoặc sách"
+    },
+    {
+      "g": "tk",
+      "kana": "けっこんいわい",
+      "kanji": "結婚祝い",
+      "vi": "tặng cho người lập gia đình, thường là tiền hoặc đồ vật dùng trong nhà"
+    },
+    {
+      "g": "tk",
+      "kana": "しゅっさんいわい",
+      "kanji": "出産祝い",
+      "vi": "tặng cho người mới sinh con, thường là quần áo trẻ con, đồ chơi"
+    },
+    {
+      "g": "tk",
+      "kana": "おちゅうげん",
+      "kanji": "お中元",
+      "vi": "[tháng 7 hoặc tháng 8] tặng cho những người hàng ngày đã giúp đỡ mình như bác sĩ, thầy cô giáo, cấp trên, thường là đồ ăn"
+    },
+    {
+      "g": "tk",
+      "kana": "おせいぼ",
+      "kanji": "お歳暮",
+      "vi": "[tháng 12] tặng cho những người hàng ngày đã giúp đỡ mình như bác sĩ, thầy cô giáo, cấp trên, thường là đồ ăn"
+    },
+    {
+      "g": "tk",
+      "kana": "おこうでん",
+      "kanji": "お香典",
+      "vi": "tiền cúng điếu cho gia đình có người qua đời"
+    },
+    {
+      "g": "tk",
+      "kana": "おみまい",
+      "kanji": "お見舞い",
+      "vi": "tặng cho người bị bệnh, thường là hoa hoặc hoa quả"
+    },
+    {
+      "g": "tk",
+      "kana": "のしぶくろ",
+      "kanji": "熨斗袋",
+      "vi": "một kiểu phong bì đặc biệt để đựng tiền khi tặng cho người khác"
+    }
+  ]
+}

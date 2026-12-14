@@ -1,0 +1,49 @@
+[
+  {
+    "q": "音楽を 聞き( ) 食事します。",
+    "choices": ["ながら", "ので", "から", "たら"],
+    "answer": 0,
+    "why": "V1 ます bỏ ます + ながら + V2: vừa V1 vừa V2."
+  },
+  {
+    "q": "Trong 「V1 ながら V2」, hành động chính là?",
+    "choices": ["V2 (sau ながら)", "V1 (trước ながら)", "Cả hai như nhau", "Không có hành động chính"],
+    "answer": 0,
+    "why": "V2 là động tác chính và quyết định thì của câu."
+  },
+  {
+    "q": "毎朝 ジョギングを して ( )。",
+    "choices": ["います", "あります", "いきます", "きます"],
+    "answer": 0,
+    "why": "V て います còn diễn tả thói quen lặp đi lặp lại."
+  },
+  {
+    "q": "地下鉄は 速い( )、安いし、地下鉄で 行きましょう。",
+    "choices": ["し", "から", "が", "て"],
+    "answer": 0,
+    "why": "Thể thông thường + し: liệt kê lý do."
+  },
+  {
+    "q": "将来 小説家に なりたいです。( ) 今は アルバイトを しながら 小説を 書いて います。",
+    "choices": ["それで", "でも", "しかし", "それに"],
+    "answer": 0,
+    "why": "それで: vì thế (kết quả của lý do vừa nêu)."
+  },
+  {
+    "q": "「それに」 có nghĩa là?",
+    "choices": ["Hơn nữa", "Vì thế", "Nhưng", "Hoặc là"],
+    "answer": 0,
+    "why": "それに: thêm một nội dung nữa vào phần liệt kê."
+  },
+  {
+    "q": "「経験が あります」 theo ghi chú của bạn nghĩa là?",
+    "choices": [
+      "Đã có kinh nghiệm (của bản thân)",
+      "Làm gì đó để lấy kinh nghiệm",
+      "Muốn có kinh nghiệm",
+      "Sẽ có kinh nghiệm"
+    ],
+    "answer": 0,
+    "why": "〜が あります: kinh nghiệm đã có; 〜を します: làm gì đó để lấy kinh nghiệm."
+  }
+]

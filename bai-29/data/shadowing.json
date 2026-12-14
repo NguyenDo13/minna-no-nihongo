@@ -1,0 +1,192 @@
+{
+  "tabs": [
+    {
+      "id": "kaiwa",
+      "label": "Hội thoại",
+      "title": "忘れ物を して しまったんです",
+      "audio": "audio/kaiwa.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "イー",
+          "jp": "すみません。{今|いま}の {電車|でんしゃ}に {忘|わす}れ{物|もの}を して しまったんですが……。",
+          "vi": "Xin lỗi. Tôi lỡ để quên đồ trên chuyến tàu vừa rồi..."
+        },
+        { "who": "駅員", "jp": "{何|なに}を {忘|わす}れたんですか。", "vi": "Chị đã quên gì vậy?" },
+        {
+          "who": "イー",
+          "jp": "{青|あお}い かばんです。このくらいの……。{外側|そとがわ}に {大|おお}きい ポケットが {付|つ}いて います。",
+          "vi": "Là một cái cặp màu xanh. Cỡ chừng này... Ở mặt ngoài có một cái túi lớn."
+        },
+        { "who": "駅員", "jp": "どの {辺|へん}に {置|お}きましたか。", "vi": "Chị đã để ở khoảng chỗ nào?" },
+        {
+          "who": "イー",
+          "jp": "よく {覚|おぼ}えて いません。でも、{網棚|あみだな}の {上|うえ}に {置|お}きました。",
+          "vi": "Tôi không nhớ rõ. Nhưng tôi đã để trên giá hành lý."
+        },
+        { "who": "駅員", "jp": "{中|なか}に {何|なに}が {入|はい}って いますか。", "vi": "Bên trong có gì vậy?" },
+        {
+          "who": "イー",
+          "jp": "えーと、{確|たし}か、{本|ほん}と {傘|かさ}が {入|はい}って います。",
+          "vi": "Ừm, nếu tôi nhớ không nhầm thì có sách và ô."
+        },
+        {
+          "who": "駅員",
+          "jp": "じゃ、{調|しら}べますから、ちょっと {待|ま}って いて ください。",
+          "vi": "Vậy tôi sẽ kiểm tra, chị vui lòng đợi một chút."
+        },
+        { "who": "駅員", "jp": "ありましたよ。", "vi": "Tìm thấy rồi đấy." },
+        { "who": "イー", "jp": "ああ、よかった。", "vi": "Ôi, tốt quá." },
+        {
+          "who": "駅員",
+          "jp": "{今|いま} {新宿駅|しんじゅくえき}に ありますが、どう しますか。",
+          "vi": "Hiện nó đang ở ga Shinjuku, chị tính sao?"
+        },
+        { "who": "イー", "jp": "すぐ {取|と}りに {行|い}きます。", "vi": "Tôi sẽ đến lấy ngay." },
+        {
+          "who": "駅員",
+          "jp": "じゃ、{新宿駅|しんじゅくえき}の {事務所|じむしょ}に {行|い}って ください。",
+          "vi": "Vậy chị hãy đến văn phòng ở ga Shinjuku."
+        },
+        { "who": "イー", "jp": "はい。どうも ありがとう ございました。", "vi": "Vâng. Xin cảm ơn anh nhiều." }
+      ]
+    },
+    {
+      "id": "bunkei",
+      "label": "Mẫu câu",
+      "title": "文型",
+      "audio": "audio/bunkei.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "{窓|まど}が {閉|し}まって います。", "vi": "Cửa sổ đang đóng." },
+        {
+          "who": "2",
+          "jp": "{電車|でんしゃ}に {傘|かさ}を {忘|わす}れて しまいました。",
+          "vi": "Tôi đã để quên ô trên tàu điện rồi."
+        }
+      ]
+    },
+    {
+      "id": "reibun",
+      "label": "Ví dụ",
+      "title": "例文",
+      "audio": "audio/reibun.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1-A", "jp": "{会議室|かいぎしつ}の かぎが {掛|か}かって いますね。", "vi": "Phòng họp khóa rồi nhỉ." },
+        {
+          "who": "1-B",
+          "jp": "……じゃ、{渡辺|わたなべ}さんに {言|い}って、{開|あ}けて もらいましょう。",
+          "vi": "...Vậy thì nói với anh Watanabe nhờ anh ấy mở cửa cho nhé."
+        },
+        {
+          "who": "2-A",
+          "jp": "この パソコン、{使|つか}っても いいですか。",
+          "vi": "Tôi dùng máy tính này được không?"
+        },
+        {
+          "who": "2-B",
+          "jp": "……それは {故障|こしょう}して いますから、あちらのを {使|つか}って ください。",
+          "vi": "...Cái đó bị hỏng nên hãy dùng cái kia."
+        },
+        {
+          "who": "3-A",
+          "jp": "シュミットさんが {持|も}って {来|き}た ワインは どこですか。",
+          "vi": "Chai rượu vang anh Schmidt mang đến đâu rồi?"
+        },
+        { "who": "3-B", "jp": "……みんなで {飲|の}んで しまいました。", "vi": "...Mọi người đã uống hết rồi." },
+        { "who": "4-A", "jp": "いっしょに {帰|かえ}りませんか。", "vi": "Về cùng tôi không?" },
+        {
+          "who": "4-B",
+          "jp": "……すみません。この メールを {書|か}いて しまいますから、お{先|さき}に どうぞ。",
+          "vi": "...Xin lỗi. Tôi viết xong mail này đã, nên anh cứ về trước đi."
+        },
+        {
+          "who": "5-A",
+          "jp": "{約束|やくそく}の {時間|じかん}に {間|ま}に {合|あ}いましたか。",
+          "vi": "Anh có kịp giờ hẹn không?"
+        },
+        {
+          "who": "5-B",
+          "jp": "……いいえ、{遅|おく}れて しまいました。{道|みち}を まちがえたんです。",
+          "vi": "...Không, tôi bị muộn mất rồi. Tại tôi nhầm đường."
+        },
+        { "who": "6-A", "jp": "どう したんですか。", "vi": "Có chuyện gì vậy?" },
+        {
+          "who": "6-B",
+          "jp": "……タクシーに {荷物|にもつ}を {忘|わす}れて しまったんです。",
+          "vi": "...Tôi để quên hành lý trên taxi mất rồi."
+        }
+      ]
+    },
+    {
+      "id": "a1",
+      "label": "Luyện A1",
+      "title": "練習A 1",
+      "audio": "audio/a1.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "ドアが あいて います。", "vi": "Cửa đang mở." },
+        { "who": "2", "jp": "くるまが とまって います。", "vi": "Xe đang dừng." },
+        { "who": "3", "jp": "ガラスが われて います。", "vi": "Ly bị vỡ." }
+      ]
+    },
+    {
+      "id": "a2",
+      "label": "Luyện A2",
+      "title": "練習A 2",
+      "audio": "audio/a2.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "この ふくろは やぶれて います。", "vi": "Cái túi này bị rách." },
+        { "who": "2", "jp": "その コピーきは こしょうして います。", "vi": "Cái máy photo đó bị hỏng." },
+        { "who": "3", "jp": "あの きは おれて います。", "vi": "Cái cây kia bị gãy." }
+      ]
+    },
+    {
+      "id": "a3",
+      "label": "Luyện A3",
+      "title": "練習A 3",
+      "audio": "audio/a3.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "『げんじものがたり』は {全部|ぜんぶ} よんで しまいました。",
+          "vi": "Tôi đã đọc hết Genji Monogatari rồi."
+        },
+        {
+          "who": "2",
+          "jp": "かんじの しゅくだいは もう やって しまいました。",
+          "vi": "Bài tập kanji tôi đã làm xong rồi."
+        },
+        {
+          "who": "3",
+          "jp": "レポートは {今晩|こんばん} かいて しまいます。",
+          "vi": "Tối nay tôi sẽ viết xong báo cáo."
+        },
+        {
+          "who": "4",
+          "jp": "しりょうは {金曜日|きんようび}までに つくって しまいます。",
+          "vi": "Tôi sẽ làm xong tài liệu trước thứ Sáu."
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "label": "Luyện A4",
+      "title": "練習A 4",
+      "audio": "audio/a4.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "{財布|さいふ}を おとして しまいました。", "vi": "Tôi đánh rơi mất ví rồi." },
+        {
+          "who": "2",
+          "jp": "{電話番号|でんわばんごう}を まちがえて しまいました。",
+          "vi": "Tôi nhầm số điện thoại mất rồi."
+        },
+        { "who": "3", "jp": "パソコンが こわれて しまいました。", "vi": "Máy tính bị hỏng mất rồi." }
+      ]
+    }
+  ]
+}

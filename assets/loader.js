@@ -63,7 +63,7 @@
   }
 
   text("lesson.json").then(function (lt) {
-    if (lt === null) return script("data.js").then(function () { return script("../assets/app.js"); }, function () {
+    if (lt === null) return script("data.js").then(function () { return script("../assets/app.js"); }).then(function () { return script("../assets/romaji.js"); }, function () {
       throw new Error("Không tìm thấy data/lesson.json (và cũng không có data.js) tại " + new URL(BASE, location.href).href + ". Hãy kiểm tra thư mục data/ đã nằm trong bai-N, đã được commit và đã được deploy chưa.");
     });
     var lesson = json("lesson.json", lt), ids = (lesson.extra || []).map(function (e) { return e.file; });
@@ -83,7 +83,7 @@
       });
       var g = assemble(f);
       for (var k in g) window[k] = g[k];
-      return script("../assets/app.js");
+      return script("../assets/app.js").then(function () { return script("../assets/romaji.js"); });
     });
   }).catch(function (e) {
     var local = e instanceof TypeError || (location.protocol === "file:" && !/JSON|Thiếu/.test(e.message));

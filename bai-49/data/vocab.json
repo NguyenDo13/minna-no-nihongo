@@ -1,0 +1,119 @@
+{
+  "groups": {
+    "dt": { "name": "Động từ", "hue": 215 },
+    "kh": { "name": "Danh từ & từ khác", "hue": 40 },
+    "hc": { "name": "Hội thoại", "hue": 290 },
+    "dh": { "name": "Đọc hiểu", "hue": 25 },
+    "sk": { "name": "Sự kiện theo mùa", "hue": 170 }
+  },
+  "words": [
+    { "g": "dt", "kana": "りようします", "kanji": "利用します", "vi": "sử dụng (III)" },
+    { "g": "dt", "kana": "つとめます", "kanji": "勤めます", "vi": "làm việc [ở công ty]: かいしゃに つとめます (II)" },
+    { "g": "dt", "kana": "かけます", "kanji": "掛けます", "vi": "ngồi xuống [ghế]: いすに かけます (II)" },
+    { "g": "dt", "kana": "すごします", "kanji": "過ごします", "vi": "trải qua (I)" },
+    {
+      "g": "dt",
+      "kana": "いらっしゃいます",
+      "kanji": "",
+      "vi": "ở, đi, đến (kính ngữ của います, いきます, きます) (I)"
+    },
+    {
+      "g": "dt",
+      "kana": "めしあがります",
+      "kanji": "召し上がります",
+      "vi": "ăn, uống (kính ngữ của たべます, のみます) (I)"
+    },
+    { "g": "dt", "kana": "おっしゃいます", "kanji": "", "vi": "nói, tên là 〜 (kính ngữ của いいます) (I)" },
+    { "g": "dt", "kana": "なさいます", "kanji": "", "vi": "làm (kính ngữ của します) (I)" },
+    { "g": "dt", "kana": "ごらんに なります", "kanji": "ご覧に なります", "vi": "xem (kính ngữ của みます) (I)" },
+    { "g": "dt", "kana": "ごぞんじです", "kanji": "ご存じです", "vi": "biết (kính ngữ của しって います)" },
+    { "g": "dt", "kana": "だします", "kanji": "出します", "vi": "bị [sốt]: ねつを だします (I)" },
+    { "g": "dt", "kana": "めざします", "kanji": "目指します", "vi": "hướng đến, muốn trở thành (I)" },
+    { "g": "dt", "kana": "すすみます", "kanji": "進みます", "vi": "học lên (I)" },
+    { "g": "dt", "kana": "かいはつします", "kanji": "開発します", "vi": "phát triển (III)" },
+    { "g": "dt", "kana": "じゅしょうします", "kanji": "受賞します", "vi": "nhận giải thưởng (III)" },
+    { "g": "kh", "kana": "あいさつ", "kanji": "", "vi": "chào hỏi (〜を します: chào), lời chào mừng" },
+    { "g": "kh", "kana": "りょかん", "kanji": "旅館", "vi": "nhà khách kiểu Nhật truyền thống" },
+    { "g": "kh", "kana": "バスてい", "kanji": "バス停", "vi": "bến xe buýt" },
+    { "g": "kh", "kana": "おくさま", "kanji": "奥様", "vi": "vợ của người khác (kính ngữ của おくさん)" },
+    { "g": "kh", "kana": "〜さま", "kanji": "〜様", "vi": "(kính ngữ của 〜さん)" },
+    { "g": "kh", "kana": "たまに", "kanji": "", "vi": "thi thoảng" },
+    { "g": "kh", "kana": "どなたでも", "kanji": "", "vi": "vị nào cũng (kính ngữ của だれでも)" },
+    { "g": "kh", "kana": "〜と いいます", "kanji": "", "vi": "tên là 〜" },
+    { "g": "hc", "kana": "〜ねん〜くみ", "kanji": "〜年〜組", "vi": "lớp 〜 năm thứ 〜" },
+    {
+      "g": "hc",
+      "kana": "よろしく おつたえ ください。",
+      "kanji": "よろしく お伝え ください。",
+      "vi": "Cho tôi gửi lời hỏi thăm."
+    },
+    {
+      "g": "hc",
+      "kana": "しつれいいたします。",
+      "kanji": "失礼いたします。",
+      "vi": "Xin phép thầy tôi cúp máy ạ. (kính ngữ của しつれいします)"
+    },
+    { "g": "hc", "kana": "ひまわりしょうがっこう", "kanji": "ひまわり小学校", "vi": "trường tiểu học giả định" },
+    { "g": "dh", "kana": "けいれき", "kanji": "経歴", "vi": "lí lịch" },
+    { "g": "dh", "kana": "いがくぶ", "kanji": "医学部", "vi": "khoa y" },
+    { "g": "dh", "kana": "iPSさいぼう", "kanji": "iPS細胞", "vi": "tế bào iPS" },
+    { "g": "dh", "kana": "マウス", "kanji": "", "vi": "chuột" },
+    { "g": "dh", "kana": "ヒト", "kanji": "", "vi": "người" },
+    { "g": "dh", "kana": "こうえんかい", "kanji": "講演会", "vi": "buổi nói chuyện" },
+    {
+      "g": "dh",
+      "kana": "やまなかしんや",
+      "kanji": "山中伸弥",
+      "vi": "nhà nghiên cứu y học người Nhật (1962 - )"
+    },
+    { "g": "dh", "kana": "ノーベルしょう", "kanji": "ノーベル賞", "vi": "giải Nobel" },
+    {
+      "g": "sk",
+      "kana": "おしょうがつ",
+      "kanji": "お正月",
+      "vi": "Tết (1月1日～3日): Mừng việc bắt đầu một năm mới"
+    },
+    {
+      "g": "sk",
+      "kana": "まめまき",
+      "kanji": "豆まき",
+      "vi": "Tục lệ vãi đậu trừ tà (2月3日ごろ): Tục lệ vừa nói “Quỷ ra ngoài, Phúc vào trong” vừa vãi đậu vào tối trước của ngày lập xuân"
+    },
+    {
+      "g": "sk",
+      "kana": "ひなまつり",
+      "kanji": "ひな祭り",
+      "vi": "Lễ hội búp-bê (3月3日): Những gia đình có con gái thì trang trí búp-bê (hina-ningyo)"
+    },
+    {
+      "g": "sk",
+      "kana": "こどものひ",
+      "kanji": "こどもの日",
+      "vi": "Ngày Trẻ em (5月5日): Ngày mừng cho sự trưởng thành và sức khỏe của trẻ em"
+    },
+    {
+      "g": "sk",
+      "kana": "たなばた",
+      "kanji": "七夕",
+      "vi": "Tanabata (Ngày hội Ngưu Lang - Chức Nữ) (7月7日): Bắt nguồn từ truyền thuyết của Trung Quốc rằng Ngưu Lang và Chức Nữ mỗi người ở một bên bờ Đông, Tây của sông Ngân hà, và một năm chỉ gặp nhau một lần vào ngày này"
+    },
+    {
+      "g": "sk",
+      "kana": "おぼん",
+      "kanji": "お盆",
+      "vi": "Lễ hội Bon (Lễ Vu lan) (8月13日～15日): Phong tục của đạo Phật, vào ngày này mọi người làm lễ thờ để đón linh hồn của tổ tiên"
+    },
+    {
+      "g": "sk",
+      "kana": "おつきみ",
+      "kanji": "お月見",
+      "vi": "Hội ngắm trăng (9月15日ごろ): Mọi người vui ngắm trăng tròn và đẹp"
+    },
+    {
+      "g": "sk",
+      "kana": "おおみそか",
+      "kanji": "大みそか",
+      "vi": "Đêm Giao thừa (12月31日): Ngày cuối cùng của năm"
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "tabs": [
+    {
+      "id": "kaiwa",
+      "label": "Hội thoại",
+      "title": "この 写真みたいに して ください (Hãy cắt giống như tấm ảnh này)",
+      "audio": "audio/kaiwa.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "美容師",
+          "jp": "いらっしゃいませ。 きょうは どう なさいますか。",
+          "vi": "Xin chào quý khách. Hôm nay chị muốn làm gì ạ?"
+        },
+        { "who": "イー", "jp": "カット、お{願|ねが}いします。", "vi": "Cho tôi cắt tóc." },
+        {
+          "who": "美容師",
+          "jp": "じゃ、シャンプーを しますから、こちらへ どうぞ。",
+          "vi": "Vậy, tôi sẽ gội đầu trước, mời chị lại đây."
+        },
+        { "who": "美容師", "jp": "カットは どういうふうに なさいますか。", "vi": "Chị muốn cắt như thế nào ạ?" },
+        {
+          "who": "イー",
+          "jp": "ショートに したいんですけど……。 この {写真|しゃしん}みたいに して ください。",
+          "vi": "Tôi muốn cắt ngắn… Hãy cắt giống như tấm ảnh này."
+        },
+        { "who": "美容師", "jp": "あ、すてきですね。", "vi": "A, đẹp quá nhỉ." },
+        {
+          "who": "美容師",
+          "jp": "{前|まえ}の {長|なが}さは これで よろしいでしょうか。",
+          "vi": "Độ dài phía trước như thế này được chưa ạ?"
+        },
+        {
+          "who": "イー",
+          "jp": "そうですね。 もう {少|すこ}し {短|みじか}く して ください。",
+          "vi": "Ừm… hãy cắt ngắn thêm một chút nữa."
+        },
+        { "who": "美容師", "jp": "どうも お{疲|つか}れさまでした。", "vi": "Xong rồi ạ, cảm ơn chị." },
+        { "who": "イー", "jp": "ありがとう。", "vi": "Cảm ơn." }
+      ]
+    },
+    {
+      "id": "bunkei",
+      "label": "Mẫu câu",
+      "title": "文型 (Mẫu câu)",
+      "audio": "audio/bunkei.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "ゆうべ お{酒|さけ}を {飲|の}みすぎました。", "vi": "Tối qua tôi uống quá nhiều rượu." },
+        { "who": "2", "jp": "この パソコンは {使|つか}いやすいです。", "vi": "Cái máy vi tính này dễ sử dụng." },
+        { "who": "3", "jp": "ズボンを {短|みじか}く して ください。", "vi": "Hãy làm ngắn cái quần giúp tôi." }
+      ]
+    },
+    {
+      "id": "reibun",
+      "label": "Ví dụ",
+      "title": "例文 (Ví dụ)",
+      "audio": "audio/reibun.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "{泣|な}いて いるんですか。……いいえ、{笑|わら}いすぎて、{涙|なみだ}が {出|で}たんです。",
+          "vi": "Anh đang khóc à? …Không, tôi cười nhiều quá nên chảy nước mắt."
+        },
+        {
+          "who": "2",
+          "jp": "{最近|さいきん}の {車|くるま}は {操作|そうさ}が {簡単|かんたん}ですね。……ええ。 でも、{簡単|かんたん}すぎて、{運転|うんてん}が おもしろくないです。",
+          "vi": "Ô-tô gần đây thao tác dễ nhỉ. …Vâng. Nhưng đơn giản quá nên lái xe không thú vị."
+        },
+        {
+          "who": "3",
+          "jp": "{田舎|いなか}と {町|まち}と、どちらが {住|す}みやすいですか。……{田舎|いなか}の ほうが {住|す}みやすいと {思|おも}います。 {物価|ぶっか}も {安|やす}いし、{空気|くうき}も きれいですから。",
+          "vi": "Nông thôn và thành phố, bên nào dễ sống hơn? …Tôi nghĩ nông thôn dễ sống hơn. Vì vật giá rẻ, không khí cũng trong lành."
+        },
+        {
+          "who": "4",
+          "jp": "この コップは {丈夫|じょうぶ}で {割|わ}れにくいですよ。……{子|こ}どもが {使|つか}うのに {安全|あんぜん}で、いいですね。",
+          "vi": "Cái cốc này chắc và khó vỡ đấy. …An toàn cho trẻ con dùng, tốt nhỉ."
+        },
+        {
+          "who": "5",
+          "jp": "もう {夜|よる} {遅|おそ}いですから、{静|しず}かに して いただけませんか。……はい。 すみません。",
+          "vi": "Khuya rồi, anh làm ơn giữ yên lặng giúp được không? …Vâng. Xin lỗi."
+        },
+        {
+          "who": "6",
+          "jp": "{飲|の}み{物|もの}は {何|なに}に しますか。……ビールに します。",
+          "vi": "Anh chọn đồ uống gì? …Tôi chọn bia."
+        }
+      ]
+    },
+    {
+      "id": "a1",
+      "label": "Luyện A1",
+      "title": "練習A 1 (〜すぎます)",
+      "audio": "audio/a1.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "お{土産|みやげ}を かいすぎました。", "vi": "Tôi mua quá nhiều quà lưu niệm." },
+        { "who": "2", "jp": "ごはんを たべすぎました。", "vi": "Tôi ăn cơm quá nhiều." },
+        { "who": "3", "jp": "この {部屋|へや}は せますぎます。", "vi": "Căn phòng này chật quá." },
+        { "who": "4", "jp": "この {方法|ほうほう}は ふくざつすぎます。", "vi": "Phương pháp này phức tạp quá." }
+      ]
+    },
+    {
+      "id": "a2",
+      "label": "Luyện A2",
+      "title": "練習A 2 (〜やすいです / 〜にくいです)",
+      "audio": "audio/a2.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "この {薬|くすり}は のみやすいです。", "vi": "Thuốc này dễ uống." },
+        { "who": "2", "jp": "この はさみは つかいやすいです。", "vi": "Cái kéo này dễ dùng." },
+        { "who": "3", "jp": "{東京|とうきょう}は すみにくいです。", "vi": "Tokyo khó sống." },
+        { "who": "4", "jp": "この {靴|くつ}は あるきにくいです。", "vi": "Đôi giày này khó đi." }
+      ]
+    },
+    {
+      "id": "a3",
+      "label": "Luyện A3",
+      "title": "練習A 3 (〜やすい / 〜にくい: dễ/khó xảy ra)",
+      "audio": "audio/a3.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "{山|やま}の {天気|てんき}は かわりやすいです。", "vi": "Thời tiết trên núi dễ thay đổi." },
+        {
+          "who": "2",
+          "jp": "{事故|じこ}は {雨|あめ}の {日|ひ}に おきやすいです。",
+          "vi": "Tai nạn dễ xảy ra vào ngày mưa."
+        },
+        { "who": "3", "jp": "この コップは われにくいです。", "vi": "Cái cốc này khó vỡ." },
+        { "who": "4", "jp": "{厚|あつ}い タオルは かわきにくいです。", "vi": "Khăn tắm dày khó khô." }
+      ]
+    },
+    {
+      "id": "a4",
+      "label": "Luyện A4",
+      "title": "練習A 4 (〜く / 〜に します)",
+      "audio": "audio/a4.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "{髪|かみ}を みじかく します。", "vi": "Tôi làm ngắn tóc." },
+        { "who": "2", "jp": "{部屋|へや}を きれいに します。", "vi": "Tôi làm sạch phòng." },
+        { "who": "3", "jp": "{水|みず}の {量|りょう}を 2ばいに します。", "vi": "Tôi tăng lượng nước lên gấp đôi." }
+      ]
+    },
+    {
+      "id": "a5",
+      "label": "Luyện A5",
+      "title": "練習A 5 (〜に します)",
+      "audio": "audio/a5.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "{晩|ばん}ごはんは カレーライスに します。", "vi": "Bữa tối tôi chọn cơm cà ri." },
+        { "who": "2", "jp": "{晩|ばん}ごはんは てんぷらに します。", "vi": "Bữa tối tôi chọn tempura." }
+      ]
+    }
+  ]
+}

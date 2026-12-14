@@ -1,0 +1,38 @@
+[
+  {
+    "q": "ニュースを 聞い( )、びっくりしました。",
+    "choices": ["て", "ので", "から", "ために"],
+    "answer": 0,
+    "why": "V thể て biểu thị nguyên nhân, vế sau là cảm xúc (びっくりします)."
+  },
+  {
+    "q": "家族に 会え( )、寂しいです。",
+    "choices": ["なくて", "ないで", "なくだ", "なかて"],
+    "answer": 0,
+    "why": "Dạng phủ định biểu thị nguyên nhân: V ない → なくて."
+  },
+  {
+    "q": "話が 複雑( )、よく わかりませんでした。",
+    "choices": ["で", "に", "く", "な"],
+    "answer": 0,
+    "why": "Tính từ đuôi な: bỏ な, thêm で: 複雑[な] → 複雑で."
+  },
+  {
+    "q": "Vì nguy hiểm nên đừng sờ vào máy: ( )、機械に 触らないで ください。",
+    "choices": ["危ないですから", "危なくて", "危ないで", "危ない"],
+    "answer": 0,
+    "why": "Vế sau là mệnh lệnh, nhờ vả nên dùng 〜から, không dùng 〜て."
+  },
+  {
+    "q": "日本語が わからない( )、英語で 話して いただけませんか。",
+    "choices": ["ので", "のに", "のを", "のは"],
+    "answer": 0,
+    "why": "〜ので: nêu lý do nhẹ nhàng khi xin phép, nhờ vả."
+  },
+  {
+    "q": "「途中で」 trong 「来る 途中で 事故が あって」 có nghĩa là gì?",
+    "choices": ["Trên đường đi đến một nơi nào đó", "Sau khi đã đến nơi", "Trước khi xuất phát", "Thay vì đi"],
+    "answer": 0,
+    "why": "途中で: ở một địa điểm nào đó trên đường di chuyển đến một nơi."
+  }
+]

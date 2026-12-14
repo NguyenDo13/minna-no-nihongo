@@ -1,0 +1,11 @@
+{
+  "n": 10,
+  "total": 50,
+  "series": "Minna no Nihongo Sơ cấp",
+  "title": "第10課",
+  "sub": "あります／います, từ chỉ vị trí (上・下・隣…), 〜や〜 và xác nhận lại câu hỏi",
+  "video": { "youtube": "https://www.youtube.com/watch?v=Wxypr-m5QhM" },
+  "extra": [
+    { "id": "uc", "label": "Trong nhà", "file": "extra-uc.html" }
+  ]
+}

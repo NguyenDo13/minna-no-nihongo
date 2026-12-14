@@ -1,0 +1,32 @@
+{
+  "tabs": [
+    {
+      "id": "kaiwa",
+      "label": "Hội thoại",
+      "title": "これを ください",
+      "audio": "audio/kaiwa.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "店員A", "jp": "いらっしゃいませ。", "vi": "Xin chào quý khách." },
+        {
+          "who": "マリア",
+          "jp": "すみません。ワイン{売|う}り{場|ば}は どこですか。",
+          "vi": "Xin lỗi. Quầy bán rượu vang ở đâu vậy?"
+        },
+        { "who": "店員A", "jp": "{地下|ちか}1{階|かい}です。", "vi": "Ở tầng hầm 1 ạ." },
+        { "who": "マリア", "jp": "どうも。", "vi": "Cảm ơn." },
+        {
+          "who": "マリア",
+          "jp": "すみません。その ワインを {見|み}せて ください。",
+          "vi": "Xin lỗi. Cho tôi xem chai rượu vang đó."
+        },
+        { "who": "店員B", "jp": "はい、どうぞ。", "vi": "Vâng, xin mời." },
+        { "who": "マリア", "jp": "これは どこの ワインですか。", "vi": "Đây là rượu vang của nước nào vậy?" },
+        { "who": "店員B", "jp": "{日本|にほん}のです。", "vi": "Của Nhật ạ." },
+        { "who": "マリア", "jp": "いくらですか。", "vi": "Bao nhiêu tiền vậy?" },
+        { "who": "店員B", "jp": "2,500{円|えん}です。", "vi": "2.500 yên ạ." },
+        { "who": "マリア", "jp": "じゃ、これを ください。", "vi": "Vậy thì cho tôi cái này." }
+      ]
+    }
+  ]
+}

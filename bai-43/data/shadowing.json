@@ -1,0 +1,140 @@
+{
+  "tabs": [
+    {
+      "id": "kaiwa",
+      "label": "Hội thoại",
+      "title": "毎日 楽しそうです (Ngày nào cháu cũng có vẻ vui)",
+      "audio": "audio/kaiwa.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "林", "jp": "これ、どなたの {写真|しゃしん}ですか。", "vi": "Đây là ảnh của ai vậy?" },
+        {
+          "who": "シュミット",
+          "jp": "{息子|むすこ}の ハンスです。 {運動会|うんどうかい}の とき、{撮|と}った {写真|しゃしん}です。",
+          "vi": "Là Hans, con trai tôi. Ảnh chụp lúc hội thao."
+        },
+        { "who": "林", "jp": "{元気|げんき}そうですね。", "vi": "Trông có vẻ khỏe mạnh nhỉ." },
+        {
+          "who": "シュミット",
+          "jp": "ええ。 ハンスは {走|はし}るのが {速|はや}いんですよ。 {日本|にほん}の {小学校|しょうがっこう}にも {慣|な}れて、{友達|ともだち}も できて、{毎日|まいにち} {楽|たの}しそうです。",
+          "vi": "Vâng. Hans chạy nhanh lắm. Cháu cũng quen với trường tiểu học ở Nhật, có bạn bè, ngày nào trông cũng vui."
+        },
+        {
+          "who": "林",
+          "jp": "よかったですね。 こちらの {方|かた}は {奥|おく}さんですか。 きれいな {方|かた}ですね。",
+          "vi": "Tốt quá nhỉ. Vị này là vợ anh à? Chị ấy xinh quá."
+        },
+        {
+          "who": "シュミット",
+          "jp": "ありがとう ございます。 {妻|つま}は いろいろな ことに {興味|きょうみ}が あって、いっしょに いると、おもしろいんですよ。",
+          "vi": "Cảm ơn chị. Vợ tôi hứng thú với nhiều thứ, ở cùng thấy rất thú vị."
+        },
+        { "who": "林", "jp": "そうですか。", "vi": "Vậy à." },
+        {
+          "who": "シュミット",
+          "jp": "{特|とく}に {歴史|れきし}が {好|す}きで、{時間|じかん}が あれば、{古|ふる}い {町|まち}を {歩|ある}いて います。",
+          "vi": "Cô ấy đặc biệt thích lịch sử, hễ có thời gian là đi dạo những khu phố cổ."
+        }
+      ]
+    },
+    {
+      "id": "bunkei",
+      "label": "Mẫu câu",
+      "title": "文型 (Mẫu câu)",
+      "audio": "audio/bunkei.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "{今|いま}にも {雨|あめ}が {降|ふ}りそうです。", "vi": "Trời có vẻ sắp mưa đến nơi." },
+        {
+          "who": "2",
+          "jp": "ちょっと {切符|きっぷ}を {買|か}って {来|き}ます。",
+          "vi": "Tôi đi mua vé một chút rồi về."
+        }
+      ]
+    },
+    {
+      "id": "reibun",
+      "label": "Ví dụ",
+      "title": "例文 (Ví dụ)",
+      "audio": "audio/reibun.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "{上着|うわぎ}の ボタンが とれそうですよ。……あっ、ほんとうですね。 どうも ありがとう ございます。",
+          "vi": "Cúc áo khoác của anh sắp đứt rồi đấy. …A, đúng thật. Cảm ơn anh nhiều."
+        },
+        {
+          "who": "2",
+          "jp": "{暖|あたた}かく なりましたね。……ええ、もうすぐ {桜|さくら}が {咲|さ}きそうですね。",
+          "vi": "Ấm lên rồi nhỉ. …Vâng, hoa anh đào sắp nở rồi."
+        },
+        {
+          "who": "3",
+          "jp": "ドイツの りんごの ケーキです。 どうぞ。……わあ、おいしそうですね。 いただきます。",
+          "vi": "Bánh táo của Đức đây. Mời anh. …Ôi, trông ngon quá. Tôi xin phép dùng."
+        },
+        {
+          "who": "4",
+          "jp": "この アルバイト、よさそうですね。 {給料|きゅうりょう}も いいし、{仕事|しごと}も {楽|らく}そうだし。……でも、{夜|よる}の 12{時|じ}から {朝|あさ}の 6{時|じ}までですよ。",
+          "vi": "Việc làm thêm này có vẻ tốt nhỉ. Lương cao, công việc lại có vẻ nhàn. …Nhưng là từ 12 giờ đêm đến 6 giờ sáng đấy."
+        },
+        {
+          "who": "5",
+          "jp": "{資料|しりょう}が {足|た}りませんね。……{何枚|なんまい}ですか。 すぐ コピーして {来|き}ます。",
+          "vi": "Tài liệu thiếu rồi nhỉ. …Thiếu mấy tờ? Tôi đi photo ngay rồi quay lại."
+        },
+        {
+          "who": "6",
+          "jp": "ちょっと {出|で}かけて {来|き}ます。……{何時|なんじ}ごろ {帰|かえ}りますか。 4{時|じ}までに {帰|かえ}る つもりです。",
+          "vi": "Tôi ra ngoài một chút. …Khoảng mấy giờ anh về? Tôi định về trước 4 giờ."
+        }
+      ]
+    },
+    {
+      "id": "a1",
+      "label": "Luyện A1",
+      "title": "練習A 1 (〜そうです: sắp xảy ra)",
+      "audio": "audio/a1.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "{今|いま}にも {火|ひ}が きえそうです。", "vi": "Lửa sắp tắt đến nơi." },
+        { "who": "2", "jp": "{今|いま}にも {荷物|にもつ}が おちそうです。", "vi": "Hành lý sắp rơi đến nơi." },
+        { "who": "3", "jp": "あしたは {暑|あつ}く なりそうです。", "vi": "Ngày mai trời có vẻ sẽ nóng." },
+        { "who": "4", "jp": "ことしは {輸出|ゆしゅつ}が へりそうです。", "vi": "Năm nay xuất khẩu có vẻ sẽ giảm." }
+      ]
+    },
+    {
+      "id": "a2",
+      "label": "Luyện A2",
+      "title": "練習A 2 (〜そうです: vẻ bề ngoài)",
+      "audio": "audio/a2.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "この {料理|りょうり}は まずそうです。", "vi": "Món ăn này trông có vẻ dở." },
+        { "who": "2", "jp": "{彼女|かのじょ}は やさしそうです。", "vi": "Cô ấy trông có vẻ hiền lành." },
+        { "who": "3", "jp": "この {机|つくえ}は じょうぶそうです。", "vi": "Cái bàn này trông có vẻ chắc chắn." }
+      ]
+    },
+    {
+      "id": "a3",
+      "label": "Luyện A3",
+      "title": "練習A 3 (〜て 来ます)",
+      "audio": "audio/a3.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "ちょっと {飲|の}み{物|もの}を かって {来|き}ます。",
+          "vi": "Tôi đi mua đồ uống một chút rồi về."
+        },
+        {
+          "who": "2",
+          "jp": "ちょっと {電話|でんわ}を かけて {来|き}ます。",
+          "vi": "Tôi đi gọi điện một chút rồi quay lại."
+        },
+        { "who": "3", "jp": "ちょっと しょくじして {来|き}ます。", "vi": "Tôi đi ăn một chút rồi quay lại." }
+      ]
+    }
+  ]
+}

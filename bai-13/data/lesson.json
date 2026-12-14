@@ -1,0 +1,11 @@
+{
+  "n": 13,
+  "total": 50,
+  "series": "Minna no Nihongo Sơ cấp",
+  "title": "第13課",
+  "sub": "Muốn có (ほしい), muốn làm (〜たいです), đi để làm gì (〜に 行きます) và どこか／何か",
+  "video": { "youtube": "https://www.youtube.com/watch?v=9No9ipFAe7A" },
+  "extra": [
+    { "id": "tk", "label": "Trong khu phố", "file": "extra-tk.html" }
+  ]
+}

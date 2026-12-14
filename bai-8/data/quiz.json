@@ -1,0 +1,38 @@
+[
+  {
+    "q": "あそこは 静か( ) ありません。(Chỗ kia không yên tĩnh.)",
+    "choices": ["くは", "でも", "じゃ", "な"],
+    "answer": 2,
+    "why": "Tính từ đuôi な: bỏ な + じゃ (では) ありません."
+  },
+  {
+    "q": "この 本は おもしろ( )です。(Quyển sách này không hay.)",
+    "choices": ["くない", "じゃない", "ない", "くなかった"],
+    "answer": 0,
+    "why": "Tính từ đuôi い: bỏ い + くないです."
+  },
+  {
+    "q": "ワット先生は 親切( ) 先生です。",
+    "choices": ["で", "に", "く", "な"],
+    "answer": 3,
+    "why": "Tính từ đuôi な bổ nghĩa danh từ thì giữ な: 親切な 先生."
+  },
+  {
+    "q": "ペキンは ( ) 寒いです。(Bắc Kinh rất lạnh.)",
+    "choices": ["あまり", "とても", "どう", "どんな"],
+    "answer": 1,
+    "why": "とても dùng trong câu khẳng định, あまり dùng trong câu phủ định."
+  },
+  {
+    "q": "奈良は ( ) 町ですか。……古い 町です。",
+    "choices": ["どんな", "どう", "どれ", "なに"],
+    "answer": 0,
+    "why": "どんな + danh từ hỏi tính chất, trạng thái."
+  },
+  {
+    "q": "日本の 食べ物は おいしいです( )、高いです。",
+    "choices": ["から", "で", "が", "を"],
+    "answer": 2,
+    "why": "が nối hai mệnh đề ngược nghĩa (ngon nhưng đắt)."
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "tabs": [
+    {
+      "id": "kaiwa",
+      "label": "Hội thoại",
+      "title": "いらっしゃい",
+      "audio": "audio/kaiwa.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "山田一郎", "jp": "はい。", "vi": "Vâng." },
+        { "who": "ジョゼ・サントス", "jp": "サントスです。", "vi": "Tôi là Santos." },
+        { "who": "山田一郎", "jp": "いらっしゃい。どうぞ お{上|あ}がり ください。", "vi": "Chào mừng anh. Mời anh vào." },
+        { "who": "ジョゼ・サントス", "jp": "{失礼|しつれい}します。", "vi": "Xin phép tôi vào." },
+        { "who": "山田友子", "jp": "コーヒーは いかがですか。", "vi": "Chị dùng cà phê nhé?" },
+        { "who": "マリア・サントス", "jp": "ありがとう ございます。", "vi": "Xin cảm ơn chị." },
+        { "who": "山田友子", "jp": "どうぞ。", "vi": "Xin mời." },
+        {
+          "who": "マリア・サントス",
+          "jp": "いただきます。この スプーン、すてきですね。",
+          "vi": "Xin mời chị. Cái thìa này đẹp nhỉ."
+        },
+        {
+          "who": "山田友子",
+          "jp": "ええ。{会社|かいしゃ}の {人|ひと}に もらいました。メキシコの お{土産|みやげ}です。",
+          "vi": "Vâng. Tôi nhận từ người ở công ty. Là quà từ Mexico."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+[
+  {
+    "q": "Thể điều kiện (〜ば) của 飲みます là gì?",
+    "choices": ["飲めば", "飲れば", "飲むば", "飲んだば"],
+    "answer": 0,
+    "why": "Nhóm I: đổi âm cuối thể ます từ dãy い sang dãy え rồi thêm ば: のみます → のめば."
+  },
+  {
+    "q": "Thể điều kiện của 見ます (nhóm II) là gì?",
+    "choices": ["見れば", "見えば", "見めば", "見るば"],
+    "answer": 0,
+    "why": "Nhóm II: bỏ ます rồi thêm れば: みます → みれば."
+  },
+  {
+    "q": "Thể điều kiện của tính từ いい là gì?",
+    "choices": ["よければ", "いければ", "いいければ", "いいなら"],
+    "answer": 0,
+    "why": "いい đổi thành よければ (như よい → よければ)."
+  },
+  {
+    "q": "温泉に 行きたいんですが……。……温泉( )、白馬が いいですよ。",
+    "choices": ["なら", "ば", "たら", "と"],
+    "answer": 0,
+    "why": "Danh từ なら: đưa ra thông tin về chủ đề người kia vừa nêu."
+  },
+  {
+    "q": "Tục ngữ 「住めば都」 có nghĩa gì?",
+    "choices": [
+      "Sống lâu rồi quen thì nơi nào cũng tốt",
+      "Thủ đô là nơi tốt nhất",
+      "Nên chuyển lên thành phố",
+      "Nhà ở thành phố rất đắt"
+    ],
+    "answer": 0,
+    "why": "Sống ở đâu lâu rồi quen thì nơi đó thấy là nơi tốt nhất."
+  },
+  {
+    "q": "Vì sao hay dùng 「どこか いい 所は ありませんか」 thay vì 「ありますか」?",
+    "choices": [
+      "Lịch sự hơn, chừa cho người nghe dễ từ chối",
+      "Để phủ định rằng có chỗ tốt",
+      "Để ra lệnh",
+      "Để nhờ vả mạnh hơn"
+    ],
+    "answer": 0,
+    "why": "Câu hỏi phủ định mở đường cho người nghe dễ trả lời “không có”, nên lịch sự hơn."
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "n": 45,
+  "total": 50,
+  "series": "Minna no Nihongo Sơ cấp",
+  "title": "第45課",
+  "sub": "Nói trường hợp giả định bằng 〜場合は, và diễn đạt kết quả trái dự đoán, sự bất ngờ hay không bằng lòng bằng 〜のに.",
+  "video": { "youtube": "https://www.youtube.com/watch?v=BQOlppVitQU" },
+  "extra": [
+    { "id": "bv", "label": "Bệnh viện", "file": "extra-bv.html" }
+  ]
+}

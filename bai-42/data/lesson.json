@@ -1,0 +1,11 @@
+{
+  "n": 42,
+  "total": 50,
+  "series": "Minna no Nihongo Sơ cấp",
+  "title": "第42課",
+  "sub": "Nói mục đích bằng 〜ために, 〜のに; lượng từ + は/も; và nói người sáng tạo bằng 〜に よって.",
+  "video": { "youtube": "https://www.youtube.com/watch?v=nA73Nu6wQQk" },
+  "extra": [
+    { "id": "dv", "label": "Đồ dùng văn phòng", "file": "extra-dv.html" }
+  ]
+}

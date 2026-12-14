@@ -1,0 +1,124 @@
+{
+  "groups": {
+    "dt": { "name": "Động từ", "hue": 215 },
+    "kh": { "name": "Danh từ & từ khác", "hue": 40 },
+    "hc": { "name": "Hội thoại", "hue": 290 },
+    "dh": { "name": "Đọc hiểu", "hue": 25 },
+    "nh": { "name": "Thuê nhà", "hue": 170 }
+  },
+  "words": [
+    { "g": "dt", "kana": "うれます", "kanji": "売れます", "vi": "bán chạy [bánh mì ~]: パンが うれます (II)" },
+    { "g": "dt", "kana": "おどります", "kanji": "踊ります", "vi": "múa (I)" },
+    { "g": "dt", "kana": "かみます", "kanji": "", "vi": "nhai, cắn (I)" },
+    { "g": "dt", "kana": "えらびます", "kanji": "選びます", "vi": "lựa, lựa chọn (I)" },
+    { "g": "dt", "kana": "かよいます", "kanji": "通います", "vi": "đi học [đại học]: だいがくに かよいます (I)" },
+    { "g": "dt", "kana": "メモします", "kanji": "", "vi": "ghi lại, memo (III)" },
+    { "g": "dt", "kana": "さんかします", "kanji": "参加します", "vi": "tham gia (III)" },
+    { "g": "dt", "kana": "さそいます", "kanji": "誘います", "vi": "mời (I)" },
+    { "g": "kh", "kana": "まじめ[な]", "kanji": "", "vi": "nghiêm túc, ngoan" },
+    { "g": "kh", "kana": "ねっしん[な]", "kanji": "熱心[な]", "vi": "nhiệt tình" },
+    { "g": "kh", "kana": "えらい", "kanji": "偉い", "vi": "siêu, giỏi" },
+    { "g": "kh", "kana": "ちょうど いい", "kanji": "", "vi": "vừa vặn" },
+    { "g": "kh", "kana": "けしき", "kanji": "景色", "vi": "phong cảnh" },
+    { "g": "kh", "kana": "びよういん", "kanji": "美容院", "vi": "hiệu làm đẹp" },
+    { "g": "kh", "kana": "だいどころ", "kanji": "台所", "vi": "nhà bếp" },
+    {
+      "g": "kh",
+      "kana": "けいけん",
+      "kanji": "経験",
+      "vi": "kinh nghiệm (〜が あります: đã có kinh nghiệm của bản thân; 〜を します: làm gì đó để lấy kinh nghiệm)"
+    },
+    { "g": "kh", "kana": "ちから", "kanji": "力", "vi": "sức mạnh" },
+    {
+      "g": "kh",
+      "kana": "にんき",
+      "kanji": "人気",
+      "vi": "được yêu thích ([がくせいに]〜が あります: được [sinh viên] yêu thích)"
+    },
+    { "g": "kh", "kana": "かたち", "kanji": "形", "vi": "hình dạng" },
+    { "g": "kh", "kana": "いろ", "kanji": "色", "vi": "màu sắc" },
+    { "g": "kh", "kana": "あじ", "kanji": "味", "vi": "vị" },
+    { "g": "kh", "kana": "ガム", "kanji": "", "vi": "kẹo cao su" },
+    { "g": "kh", "kana": "しなもの", "kanji": "品物", "vi": "hàng hóa" },
+    { "g": "kh", "kana": "ねだん", "kanji": "値段", "vi": "giá cả" },
+    { "g": "kh", "kana": "きゅうりょう", "kanji": "給料", "vi": "lương" },
+    { "g": "kh", "kana": "ボーナス", "kanji": "", "vi": "thưởng" },
+    { "g": "kh", "kana": "ゲーム", "kanji": "", "vi": "trò chơi, game" },
+    { "g": "kh", "kana": "ばんぐみ", "kanji": "番組", "vi": "chương trình" },
+    { "g": "kh", "kana": "ドラマ", "kanji": "", "vi": "phim truyền hình" },
+    { "g": "kh", "kana": "かしゅ", "kanji": "歌手", "vi": "ca sĩ" },
+    { "g": "kh", "kana": "しょうせつ", "kanji": "小説", "vi": "tiểu thuyết" },
+    { "g": "kh", "kana": "しょうせつか", "kanji": "小説家", "vi": "nhà văn, tiểu thuyết gia" },
+    { "g": "kh", "kana": "〜か", "kanji": "〜家", "vi": "nhà 〜" },
+    { "g": "kh", "kana": "〜き", "kanji": "〜機", "vi": "máy 〜" },
+    { "g": "kh", "kana": "むすこ", "kanji": "息子", "vi": "con trai mình" },
+    { "g": "kh", "kana": "むすこさん", "kanji": "息子さん", "vi": "con trai người khác" },
+    { "g": "kh", "kana": "むすめ", "kanji": "娘", "vi": "con gái mình" },
+    { "g": "kh", "kana": "むすめさん", "kanji": "娘さん", "vi": "con gái người khác" },
+    { "g": "kh", "kana": "じぶん", "kanji": "自分", "vi": "mình" },
+    { "g": "kh", "kana": "しょうらい", "kanji": "将来", "vi": "tương lai" },
+    { "g": "kh", "kana": "しばらく", "kanji": "", "vi": "một lúc" },
+    { "g": "kh", "kana": "たいてい", "kanji": "", "vi": "thường thì" },
+    { "g": "kh", "kana": "それに", "kanji": "", "vi": "hơn nữa" },
+    { "g": "kh", "kana": "それで", "kanji": "", "vi": "vì thế" },
+    {
+      "g": "hc",
+      "kana": "[ちょっと] おねがいが あるんですが。",
+      "kanji": "[ちょっと] お願いが あるんですが。",
+      "vi": "Tôi có [chút] việc muốn nhờ."
+    },
+    { "g": "hc", "kana": "じつは", "kanji": "実は", "vi": "thực ra" },
+    { "g": "hc", "kana": "かいわ", "kanji": "会話", "vi": "hội thoại" },
+    { "g": "hc", "kana": "うーん", "kanji": "", "vi": "ừ" },
+    { "g": "dh", "kana": "おしらせ", "kanji": "お知らせ", "vi": "thông báo" },
+    { "g": "dh", "kana": "ひにち", "kanji": "日にち", "vi": "thời gian (ngày)" },
+    { "g": "dh", "kana": "ど", "kanji": "土", "vi": "thứ bảy" },
+    { "g": "dh", "kana": "たいいくかん", "kanji": "体育館", "vi": "nhà thi đấu thể thao" },
+    { "g": "dh", "kana": "むりょう", "kanji": "無料", "vi": "miễn phí" },
+    { "g": "dh", "kana": "イベント", "kanji": "", "vi": "sự kiện" },
+    { "g": "nh", "kana": "ちゅうおうせん", "kanji": "中央線", "vi": "tuyến tàu" },
+    { "g": "nh", "kana": "にしおぎくぼえき", "kanji": "西荻窪駅", "vi": "ga gần nhất" },
+    { "g": "nh", "kana": "とほごふん", "kanji": "徒歩5分", "vi": "đi bộ mất 5 phút" },
+    {
+      "g": "nh",
+      "kana": "マンション",
+      "kanji": "",
+      "vi": "nhà chung cư khung bê tông (アパート: nhà 1 hoặc 2 tầng, khung gỗ; 一戸建て: nhà riêng)"
+    },
+    { "g": "nh", "kana": "ちくさんねん", "kanji": "築3年", "vi": "3 năm tuổi (số năm từ khi khánh thành)" },
+    { "g": "nh", "kana": "やちん", "kanji": "家賃 19万8千円", "vi": "tiền thuê nhà" },
+    {
+      "g": "nh",
+      "kana": "しききん",
+      "kanji": "敷金 2か月分",
+      "vi": "tiền đặt cọc: giao cho chủ nhà, khi chuyển nhà sẽ được trả lại một phần"
+    },
+    {
+      "g": "nh",
+      "kana": "れいきん",
+      "kanji": "礼金 1か月分",
+      "vi": "tiền lễ: khoản tiền biếu chủ nhà để đáp lại việc người đó cho thuê nhà"
+    },
+    { "g": "nh", "kana": "かんりひ", "kanji": "管理費 1万2千円", "vi": "phí quản lý" },
+    { "g": "nh", "kana": "みなみむき", "kanji": "南向き", "vi": "hướng nam" },
+    {
+      "g": "nh",
+      "kana": "じっかいだてのはっかい",
+      "kanji": "10階建ての8階",
+      "vi": "tầng thứ tám của tòa nhà 10 tầng"
+    },
+    {
+      "g": "nh",
+      "kana": "2LDK",
+      "kanji": "",
+      "vi": "căn nhà gồm phòng khách, phòng ăn, bếp và 2 phòng"
+    },
+    {
+      "g": "nh",
+      "kana": "ろくじょう",
+      "kanji": "6畳",
+      "vi": "6 chiếu. 畳 là đơn vị đo diện tích phòng ở của Nhật; 1畳 khoảng 180×90 cm"
+    },
+    { "g": "nh", "kana": "ふどうさん", "kanji": "不動産", "vi": "đại lý bất động sản (やすい不動産)" }
+  ]
+}

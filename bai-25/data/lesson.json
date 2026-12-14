@@ -1,0 +1,13 @@
+{
+  "n": 25,
+  "total": 50,
+  "series": "Minna no Nihongo Sơ cấp",
+  "title": "第25課",
+  "sub": "〜たら, 〜ても, もし và chủ ngữ của mệnh đề phụ (kèm Column về chủ đề, chủ ngữ và mệnh đề)",
+  "video": { "youtube": "https://www.youtube.com/watch?v=co07Xjavkfo" },
+  "extra": [
+    { "id": "tk", "label": "Cuộc đời", "file": "extra-tk.html" },
+    { "id": "c1", "label": "Column 1", "file": "extra-c1.html" },
+    { "id": "c2", "label": "Column 2", "file": "extra-c2.html" }
+  ]
+}

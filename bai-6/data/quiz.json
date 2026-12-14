@@ -1,0 +1,38 @@
+[
+  {
+    "q": "ジュース( ) 飲みます。(Tôi uống nước hoa quả.)",
+    "choices": ["が", "を", "で", "に"],
+    "answer": 1,
+    "why": "Tân ngữ của ngoại động từ đi với trợ từ を."
+  },
+  {
+    "q": "駅( ) 新聞を 買います。(Tôi mua báo ở ga.)",
+    "choices": ["を", "に", "へ", "で"],
+    "answer": 3,
+    "why": "Địa điểm diễn ra hành động dùng で."
+  },
+  {
+    "q": "いっしょに 京都へ ( )。(Anh/Chị có đi Kyoto cùng tôi không?)",
+    "choices": ["行きませんか", "行きますか", "行きました", "行きません"],
+    "answer": 0,
+    "why": "V ませんか dùng để mời, đề nghị."
+  },
+  {
+    "q": "いっしょに 昼ごはんを 食べませんか。……ええ、( )。",
+    "choices": ["食べません", "食べました", "食べましょう", "食べますか"],
+    "answer": 2,
+    "why": "Đáp lại lời mời: ええ、V ましょう."
+  },
+  {
+    "q": "( ) 本ですか。(Quyển sách gì vậy?)",
+    "choices": ["なにの", "なんの", "なにを", "なんは"],
+    "answer": 1,
+    "why": "なん dùng trước từ bắt đầu bằng hàng た, だ, な (の thuộc hàng な)."
+  },
+  {
+    "q": "きのう ( ) しましたか。(Hôm qua anh/chị đã làm gì?)",
+    "choices": ["何で", "何の", "どこ", "何を"],
+    "answer": 3,
+    "why": "何を しますか/しましたか hỏi nội dung việc làm."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "q": "( ) は わたしの 本です。(Đây — vật ở gần người nói)",
+    "choices": ["それ", "これ", "あれ", "この"],
+    "answer": 1,
+    "why": "これ chỉ vật ở gần người nói."
+  },
+  {
+    "q": "( ) かばんは あなたのですか。(chiếc cặp ở xa cả hai người)",
+    "choices": ["これ", "それ", "この", "あの"],
+    "answer": 3,
+    "why": "あの + danh từ dùng cho vật ở xa cả người nói và người nghe."
+  },
+  {
+    "q": "それは 辞書ですか。……はい、( )。",
+    "choices": ["そうです", "違います", "そうですか", "どうぞ"],
+    "answer": 0,
+    "why": "Trả lời khẳng định cho câu hỏi danh từ: はい、そうです."
+  },
+  {
+    "q": "それは ミラーさんのですか。……いいえ、( )。",
+    "choices": ["そうです", "そうですか", "違います", "どうも"],
+    "answer": 2,
+    "why": "Trả lời phủ định không dùng そうです mà dùng 違います (hoặc nêu đáp án đúng)."
+  },
+  {
+    "q": "これは「9」ですか、「7」ですか。……( )。",
+    "choices": ["はい", "「9」です", "いいえ", "そうです"],
+    "answer": 1,
+    "why": "Câu hỏi lựa chọn: không trả lời はい/いいえ mà nói nguyên nội dung đã chọn."
+  },
+  {
+    "q": "あれは だれの かばんですか。……佐藤さん( )です。",
+    "choices": ["に", "は", "を", "の"],
+    "answer": 3,
+    "why": "の thay thế cho danh từ chỉ vật (さとうさんの かばん → さとうさんの)."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "q": "うち( ) 帰ります。(Tôi về nhà.)",
+    "choices": ["を", "へ", "で", "と"],
+    "answer": 1,
+    "why": "Động từ di chuyển + へ chỉ phương hướng (へ đọc là え)."
+  },
+  {
+    "q": "電車( ) 行きます。(Tôi đi bằng tàu điện.)",
+    "choices": ["を", "へ", "と", "で"],
+    "answer": 3,
+    "why": "Phương tiện đi lại dùng trợ từ で."
+  },
+  {
+    "q": "家族( ) 日本へ 来ました。(Tôi đến Nhật cùng gia đình.)",
+    "choices": ["と", "で", "を", "に"],
+    "answer": 0,
+    "why": "Người cùng thực hiện hành động dùng trợ từ と."
+  },
+  {
+    "q": "どこ( ) 行きません。(Tôi không đi đâu cả.)",
+    "choices": ["を", "で", "も", "と"],
+    "answer": 2,
+    "why": "Phủ định hoàn toàn: nghi vấn từ + も + động từ phủ định (どこ[へ]も)."
+  },
+  {
+    "q": "いつ 日本へ 来ましたか。……3月25日( ) 来ました。",
+    "choices": ["で", "に", "を", "と"],
+    "answer": 1,
+    "why": "Ngày tháng cụ thể đi với に."
+  },
+  {
+    "q": "いつ 広島へ 行きますか。……来週 ( ) 行きます。",
+    "choices": ["に", "で", "と", "(không cần trợ từ)"],
+    "answer": 3,
+    "why": "来週 và いつ không dùng に (xem Bài 4 Chú ý 1 và Bài 5 mục 5)."
+  }
+]

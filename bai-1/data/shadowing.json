@@ -1,0 +1,193 @@
+{
+  "tabs": [
+    {
+      "id": "kaiwa",
+      "label": "Hội thoại",
+      "title": "初めまして",
+      "audio": "audio/kaiwa.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "佐藤", "jp": "おはよう ございます。", "vi": "Chào buổi sáng." },
+        {
+          "who": "山田",
+          "jp": "おはよう ございます。{佐藤|さとう}さん、こちらは マイク・ミラーさんです。",
+          "vi": "Chào buổi sáng. Chị Sato, đây là anh Mike Miller."
+        },
+        {
+          "who": "ミラー",
+          "jp": "{初|はじ}めまして。マイク・ミラーです。アメリカから {来|き}ました。どうぞ よろしく。",
+          "vi": "Rất hân hạnh được gặp. Tôi là Mike Miller. Tôi đến từ Mỹ. Rất mong được giúp đỡ."
+        },
+        {
+          "who": "佐藤",
+          "jp": "{佐藤|さとう}けい{子|こ}です。どうぞ よろしく。",
+          "vi": "Tôi là Sato Keiko. Rất mong được giúp đỡ."
+        }
+      ]
+    },
+    {
+      "id": "bunkei",
+      "label": "Mẫu câu",
+      "title": "文型",
+      "audio": "audio/bunkei.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "わたしは マイク・ミラーです。", "vi": "Tôi là Mike Miller." },
+        {
+          "who": "2",
+          "jp": "サントスさんは {学生|がくせい}じゃ ありません。(では)",
+          "vi": "Anh Santos không phải là sinh viên."
+        },
+        {
+          "who": "3",
+          "jp": "ミラーさんは {会社員|かいしゃいん}ですか。",
+          "vi": "Anh Miller có phải là nhân viên công ty không?"
+        },
+        {
+          "who": "4",
+          "jp": "サントスさんも {会社員|かいしゃいん}です。",
+          "vi": "Anh Santos cũng là nhân viên công ty."
+        }
+      ]
+    },
+    {
+      "id": "reibun",
+      "label": "Ví dụ",
+      "title": "例文",
+      "audio": "audio/reibun.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1-A", "jp": "[あなたは] マイク・ミラーさんですか。", "vi": "[Anh] là anh Mike Miller phải không?" },
+        { "who": "1-B", "jp": "……はい、[わたしは] マイク・ミラーです。", "vi": "...Vâng, [tôi] là Mike Miller." },
+        { "who": "2-A", "jp": "ミラーさんは {学生|がくせい}ですか。", "vi": "Anh Miller là sinh viên phải không?" },
+        {
+          "who": "2-B",
+          "jp": "……いいえ、[わたしは] {学生|がくせい}じゃ ありません。",
+          "vi": "...Không, [tôi] không phải là sinh viên."
+        },
+        {
+          "who": "3-A",
+          "jp": "ワンさんは {銀行員|ぎんこういん}ですか。",
+          "vi": "Anh Wang là nhân viên ngân hàng phải không?"
+        },
+        {
+          "who": "3-B",
+          "jp": "……いいえ、[ワンさんは] {銀行員|ぎんこういん}じゃ ありません。{医者|いしゃ}です。",
+          "vi": "...Không, [anh Wang] không phải nhân viên ngân hàng. Anh ấy là bác sĩ."
+        },
+        { "who": "4-A", "jp": "あの {方|かた}は どなたですか。", "vi": "Người kia là ai vậy?" },
+        {
+          "who": "4-B",
+          "jp": "……ワットさんです。さくら{大学|だいがく}の {先生|せんせい}です。",
+          "vi": "...Là anh Watt. Anh ấy là giáo viên của trường đại học Sakura."
+        },
+        {
+          "who": "5-A",
+          "jp": "グプタさんは {会社員|かいしゃいん}ですか。",
+          "vi": "Anh Gupta là nhân viên công ty phải không?"
+        },
+        {
+          "who": "5-B",
+          "jp": "……はい、{会社員|かいしゃいん}です。",
+          "vi": "...Vâng, anh ấy là nhân viên công ty."
+        },
+        {
+          "who": "5-A",
+          "jp": "カリナさんも {会社員|かいしゃいん}ですか。",
+          "vi": "Chị Karina cũng là nhân viên công ty phải không?"
+        },
+        {
+          "who": "5-B",
+          "jp": "……いいえ。[カリナさんは] {学生|がくせい}です。",
+          "vi": "...Không. [Chị Karina] là sinh viên."
+        },
+        { "who": "6-A", "jp": "テレーザちゃんは {何歳|なんさい}ですか。", "vi": "Bé Teresa mấy tuổi vậy?" },
+        { "who": "6-B", "jp": "……9{歳|さい}です。", "vi": "...Bé 9 tuổi." }
+      ]
+    },
+    {
+      "id": "a1",
+      "label": "Luyện A1",
+      "title": "練習A 1",
+      "audio": "audio/a1.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "わたしは マイク・ミラーです。", "vi": "Tôi là Mike Miller." },
+        { "who": "2", "jp": "わたしは かいしゃいんです。", "vi": "Tôi là nhân viên công ty." },
+        { "who": "3", "jp": "ワンさんは ちゅうごくじんです。", "vi": "Anh Wang là người Trung Quốc." },
+        { "who": "4", "jp": "ワンさんは いしゃです。", "vi": "Anh Wang là bác sĩ." }
+      ]
+    },
+    {
+      "id": "a2",
+      "label": "Luyện A2",
+      "title": "練習A 2",
+      "audio": "audio/a2.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "わたしは カール・シュミットじゃ ありません。(では)", "vi": "Tôi không phải là Karl Schmidt." },
+        { "who": "2", "jp": "わたしは きょうしじゃ ありません。(では)", "vi": "Tôi không phải là giáo viên." },
+        { "who": "3", "jp": "イーさんは アメリカじんじゃ ありません。(では)", "vi": "Chị Lee không phải là người Mỹ." },
+        { "who": "4", "jp": "イーさんは がくせいじゃ ありません。(では)", "vi": "Chị Lee không phải là sinh viên." }
+      ]
+    },
+    {
+      "id": "a3",
+      "label": "Luyện A3",
+      "title": "練習A 3",
+      "audio": "audio/a3.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "あの {人|ひと}は きむらさんですか。", "vi": "Người kia là anh Kimura phải không?" },
+        { "who": "2", "jp": "あの {人|ひと}は マリアさんですか。", "vi": "Người kia là chị Maria phải không?" },
+        { "who": "3", "jp": "あの {人|ひと}は だれですか。", "vi": "Người kia là ai?" },
+        { "who": "4", "jp": "あの {方|かた}は どなたですか。", "vi": "Vị kia là ai ạ?" }
+      ]
+    },
+    {
+      "id": "a4",
+      "label": "Luyện A4",
+      "title": "練習A 4",
+      "audio": "audio/a4.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "わたしは IMCの しゃいんです。", "vi": "Tôi là nhân viên công ty IMC." },
+        {
+          "who": "2",
+          "jp": "カリナさんは ふじだいがくの がくせいです。",
+          "vi": "Chị Karina là sinh viên trường đại học Fuji."
+        },
+        {
+          "who": "3",
+          "jp": "ワットさんは さくらだいがくの せんせいです。",
+          "vi": "Anh Watt là giáo viên trường đại học Sakura."
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "label": "Luyện A5",
+      "title": "練習A 5",
+      "audio": "audio/a5.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "サントスさんは ブラジル{人|じん}です。", "vi": "Anh Santos là người Braxin." },
+        { "who": "2", "jp": "マリアさんも ブラジル{人|じん}です。", "vi": "Chị Maria cũng là người Braxin." },
+        { "who": "3", "jp": "あの ひとも ブラジル{人|じん}です。", "vi": "Người kia cũng là người Braxin." }
+      ]
+    },
+    {
+      "id": "a6",
+      "label": "Luyện A6",
+      "title": "練習A 6",
+      "audio": "audio/a6.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "テレーザちゃんは 9さいです。", "vi": "Bé Teresa 9 tuổi." },
+        { "who": "2", "jp": "たろうちゃんは 8さいです。", "vi": "Bé Taro 8 tuổi." },
+        { "who": "3", "jp": "テレーザちゃんは なんさいですか。", "vi": "Bé Teresa mấy tuổi?" },
+        { "who": "4", "jp": "たろうちゃんは おいくつですか。", "vi": "Bé Taro mấy tuổi ạ?" }
+      ]
+    }
+  ]
+}

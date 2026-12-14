@@ -1,0 +1,38 @@
+[
+  {
+    "q": "お金が ( )、旅行します。(Nếu có tiền thì tôi sẽ đi du lịch.)",
+    "choices": ["あるたら", "ありたら", "あったら", "あって"],
+    "answer": 2,
+    "why": "Thể thông thường quá khứ + ら: あった → あったら."
+  },
+  {
+    "q": "雨が ( )、洗濯します。(Cho dù trời mưa tôi cũng giặt quần áo.)",
+    "choices": ["降っても", "降ったら", "降ると", "降りて"],
+    "answer": 0,
+    "why": "〜ても: cho dù ～ (điều kiện giả định ngược)."
+  },
+  {
+    "q": "安( )、わたしは グループ旅行が 嫌いです。(Cho dù rẻ tôi cũng không thích tour đoàn.)",
+    "choices": ["いても", "でも", "くたら", "くても"],
+    "answer": 3,
+    "why": "Tính từ đuôi い: bỏ い + くても."
+  },
+  {
+    "q": "日曜日( )、働きます。(Cho dù chủ nhật tôi cũng làm việc.)",
+    "choices": ["にも", "でも", "ても", "なら"],
+    "answer": 1,
+    "why": "Danh từ + でも: cho dù là ～."
+  },
+  {
+    "q": "もし 1億円 ( )、いろいろな 国を 旅行したいです。",
+    "choices": ["あっても", "あると", "あったら", "あるから"],
+    "answer": 2,
+    "why": "もし đi cùng 〜たら, nhấn mạnh tâm lý giả định; vế sau có nguyện vọng nên không dùng 〜と."
+  },
+  {
+    "q": "Biểu hiện nào KHÔNG dùng được ở mệnh đề chính sau 〜と?",
+    "choices": ["雨が 降ります", "音が 大きく なります", "お釣りが 出ます", "コンサートに 行きませんか"],
+    "answer": 3,
+    "why": "Sau 〜と không đưa vào ý chí, nguyện vọng, mời rủ, nhờ vả; 行きませんか là lời mời."
+  }
+]

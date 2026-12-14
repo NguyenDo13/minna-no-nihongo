@@ -1,0 +1,138 @@
+{
+  "groups": {
+    "dt": { "name": "Động từ", "hue": 215 },
+    "kh": { "name": "Danh từ & từ khác", "hue": 40 },
+    "dd": { "name": "Tên riêng & địa danh", "hue": 330 },
+    "hc": { "name": "Hội thoại", "hue": 290 },
+    "dh": { "name": "Đọc hiểu", "hue": 25 },
+    "tt": { "name": "Trạng thái & vẻ ngoài", "hue": 170 }
+  },
+  "words": [
+    {
+      "g": "dt",
+      "kana": "あきます",
+      "kanji": "開きます",
+      "vi": "mở [cửa ~]: ドアが あきます (I). Hán Việt: khai (âm on: kai)."
+    },
+    {
+      "g": "dt",
+      "kana": "しまります",
+      "kanji": "閉まります",
+      "vi": "đóng [cửa ~]: ドアが しまります (I). Hán Việt: bế (âm on: hei)."
+    },
+    { "g": "dt", "kana": "つきます[điện]", "kanji": "", "vi": "sáng [điện ~]: でんきが つきます (I)" },
+    {
+      "g": "dt",
+      "kana": "きえます",
+      "kanji": "消えます",
+      "vi": "tắt [điện ~]: でんきが きえます (II). Hán Việt: tiêu (biến) (âm on: shou)."
+    },
+    {
+      "g": "dt",
+      "kana": "こわれます",
+      "kanji": "壊れます",
+      "vi": "hỏng [ghế ~]: いすが こわれます (II). Hán Việt: hoại (âm on: kai)."
+    },
+    {
+      "g": "dt",
+      "kana": "われます",
+      "kanji": "割れます",
+      "vi": "vỡ [cốc ~]: コップが われます (II). Hán Việt: cát (cử) (âm on: katsu)."
+    },
+    {
+      "g": "dt",
+      "kana": "おれます",
+      "kanji": "折れます",
+      "vi": "gãy [cây ~]: きが おれます (II). Hán Việt: chiết (âm on: setsu)."
+    },
+    {
+      "g": "dt",
+      "kana": "やぶれます",
+      "kanji": "破れます",
+      "vi": "rách [giấy ~]: かみが やぶれます (II). Hán Việt: phá (âm on: ha)."
+    },
+    {
+      "g": "dt",
+      "kana": "よごれます",
+      "kanji": "汚れます",
+      "vi": "bẩn [áo quần ~]: ふくが よごれます (II). Hán Việt: ô (uế) (âm on: o)."
+    },
+    {
+      "g": "dt",
+      "kana": "つきます[túi]",
+      "kanji": "付きます",
+      "vi": "có [túi] / dính [giấy ~]: ポケットが つきます (I). Hán Việt: phụ (đính kèm) (âm on: fu)."
+    },
+    { "g": "dt", "kana": "はずれます", "kanji": "外れます", "vi": "bung, rời [nút ~]: ボタンが はずれます (II)" },
+    {
+      "g": "dt",
+      "kana": "とまります",
+      "kanji": "止まります",
+      "vi": "dừng, đỗ [xe ~]: くるまが とまります (I). Hán Việt: (đình) chỉ (âm on: shi)."
+    },
+    { "g": "dt", "kana": "まちがえます", "kanji": "", "vi": "nhầm (II)" },
+    { "g": "dt", "kana": "おとします", "kanji": "落とします", "vi": "thả xuống, đánh rơi (I)" },
+    { "g": "dt", "kana": "かかります", "kanji": "掛かります", "vi": "đóng [khóa ~]: かぎが かかります (I)" },
+    { "g": "dt", "kana": "ふきます", "kanji": "", "vi": "lau, chùi (I)" },
+    { "g": "dt", "kana": "とりかえます", "kanji": "取り替えます", "vi": "thay (II)" },
+    { "g": "dt", "kana": "かたづけます", "kanji": "片づけます", "vi": "dọn dẹp (II)" },
+    { "g": "kh", "kana": "[お]さら", "kanji": "[お]皿", "vi": "đĩa" },
+    { "g": "kh", "kana": "[お]ちゃわん", "kanji": "", "vi": "bát, chén" },
+    { "g": "kh", "kana": "コップ", "kanji": "", "vi": "cốc" },
+    { "g": "kh", "kana": "ガラス", "kanji": "", "vi": "ly" },
+    { "g": "kh", "kana": "ふくろ", "kanji": "袋", "vi": "túi" },
+    { "g": "kh", "kana": "しょるい", "kanji": "書類", "vi": "giấy tờ" },
+    { "g": "kh", "kana": "えだ", "kanji": "枝", "vi": "cành cây" },
+    { "g": "kh", "kana": "えきいん", "kanji": "駅員", "vi": "nhân viên nhà ga" },
+    { "g": "kh", "kana": "こうばん", "kanji": "交番", "vi": "đồn cảnh sát, bốt cảnh sát" },
+    { "g": "kh", "kana": "スピーチ", "kanji": "", "vi": "diễn văn (~を します: đọc ~)" },
+    { "g": "kh", "kana": "へんじ", "kanji": "返事", "vi": "trả lời (~を します: trả lời)" },
+    { "g": "kh", "kana": "おさきに どうぞ", "kanji": "お先に どうぞ", "vi": "Mời anh/em cứ về trước." },
+    {
+      "g": "dd",
+      "kana": "げんじものがたり",
+      "kanji": "源氏物語",
+      "vi": "tiểu thuyết được viết bởi Murasaki Shikibu vào thời Heian"
+    },
+    { "g": "hc", "kana": "いまのでんしゃ", "kanji": "今の電車", "vi": "(chuyển) tàu điện vừa chạy" },
+    { "g": "hc", "kana": "わすれもの", "kanji": "忘れ物", "vi": "đồ bỏ quên" },
+    { "g": "hc", "kana": "このくらい", "kanji": "", "vi": "cỡ tầm này, khoảng chừng này" },
+    { "g": "hc", "kana": "～がわ", "kanji": "～側", "vi": "phía ～" },
+    { "g": "hc", "kana": "ポケット", "kanji": "", "vi": "túi" },
+    { "g": "hc", "kana": "～へん", "kanji": "～辺", "vi": "chỗ ～" },
+    { "g": "hc", "kana": "おぼえて いません", "kanji": "覚えて いません", "vi": "Tôi không nhớ." },
+    { "g": "hc", "kana": "あみだな", "kanji": "網棚", "vi": "giá để hành lý" },
+    { "g": "hc", "kana": "たしか", "kanji": "確か", "vi": "chắc là" },
+    {
+      "g": "hc",
+      "kana": "[ああ、]よかった",
+      "kanji": "",
+      "vi": "[Ôi,] tốt quá. (dùng khi biểu thị sự an tâm)"
+    },
+    { "g": "dd", "kana": "しんじゅく", "kanji": "新宿", "vi": "tên một địa điểm/nhà ga ở Tokyo" },
+    { "g": "dh", "kana": "じしん", "kanji": "地震", "vi": "động đất" },
+    { "g": "dh", "kana": "かべ", "kanji": "壁", "vi": "tường" },
+    { "g": "dh", "kana": "はり", "kanji": "針", "vi": "kim đồng hồ" },
+    { "g": "dh", "kana": "さします", "kanji": "指します", "vi": "chỉ (I)" },
+    { "g": "dh", "kana": "えきまえ", "kanji": "駅前", "vi": "trước ga" },
+    { "g": "dh", "kana": "たおれます", "kanji": "倒れます", "vi": "đổ (II)" },
+    { "g": "dh", "kana": "にし", "kanji": "西", "vi": "phía tây" },
+    { "g": "dh", "kana": "～の ほう", "kanji": "～の方", "vi": "bên ～" },
+    { "g": "dh", "kana": "もえます", "kanji": "燃えます", "vi": "cháy (II)" },
+    { "g": "dh", "kana": "レポーター", "kanji": "", "vi": "phóng viên" },
+    { "g": "tt", "kana": "ふとっている", "kanji": "太っている", "vi": "béo" },
+    { "g": "tt", "kana": "やせている", "kanji": "", "vi": "gầy" },
+    { "g": "tt", "kana": "ふくらんでいる", "kanji": "膨らんでいる", "vi": "phồng" },
+    { "g": "tt", "kana": "あなが あいている", "kanji": "穴が開いている", "vi": "thủng lỗ" },
+    { "g": "tt", "kana": "まがっている", "kanji": "曲がっている", "vi": "cong" },
+    { "g": "tt", "kana": "ゆがんでいる", "kanji": "", "vi": "méo" },
+    { "g": "tt", "kana": "へこんでいる", "kanji": "", "vi": "lõm" },
+    { "g": "tt", "kana": "ねじれている", "kanji": "", "vi": "xoắn" },
+    { "g": "tt", "kana": "かけている", "kanji": "欠けている", "vi": "sứt" },
+    { "g": "tt", "kana": "ひびが はいっている", "kanji": "ひびが入っている", "vi": "nứt" },
+    { "g": "tt", "kana": "くさっている", "kanji": "腐っている", "vi": "thiu" },
+    { "g": "tt", "kana": "かわいている", "kanji": "乾いている", "vi": "khô" },
+    { "g": "tt", "kana": "ぬれている", "kanji": "", "vi": "ướt" },
+    { "g": "tt", "kana": "こおっている", "kanji": "凍っている", "vi": "đóng băng" }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "tabs": [
+    {
+      "id": "kaiwa",
+      "label": "Hội thoại",
+      "title": "心から 感謝いたします (Từ đáy lòng xin cảm ơn)",
+      "audio": "audio/kaiwa.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "司会者",
+          "jp": "{優勝|ゆうしょう} おめでとう ございます。 すばらしい スピーチでした。",
+          "vi": "Chúc mừng anh đã chiến thắng. Bài phát biểu thật tuyệt vời."
+        },
+        { "who": "ミラー", "jp": "ありがとう ございます。", "vi": "Xin cảm ơn." },
+        { "who": "司会者", "jp": "{緊張|きんちょう} なさいましたか。", "vi": "Anh có hồi hộp không?" },
+        { "who": "ミラー", "jp": "はい、とても {緊張|きんちょう}いたしました。", "vi": "Có, tôi rất hồi hộp." },
+        {
+          "who": "司会者",
+          "jp": "{練習|れんしゅう}は {大変|たいへん}でしたか。",
+          "vi": "Việc luyện tập có vất vả không?"
+        },
+        {
+          "who": "ミラー",
+          "jp": "ええ。 {忙|いそが}しくて、なかなか {練習|れんしゅう}の {時間|じかん}が ありませんでした。",
+          "vi": "Vâng. Vì bận nên mãi mà không có thời gian luyện tập."
+        },
+        {
+          "who": "司会者",
+          "jp": "{賞金|しょうきん}は {何|なに}に お{使|つか}いに なりますか。",
+          "vi": "Anh sẽ dùng tiền thưởng vào việc gì?"
+        },
+        {
+          "who": "ミラー",
+          "jp": "そうですね。 わたしは {動物|どうぶつ}が {好|す}きで、{子|こ}どもの ときから アフリカへ {行|い}くのが {夢|ゆめ}でした。",
+          "vi": "Ừm. Tôi thích động vật nên từ nhỏ đi châu Phi là ước mơ của tôi."
+        },
+        { "who": "司会者", "jp": "じゃ、アフリカへ {行|い}かれますか。", "vi": "Vậy anh sẽ đi châu Phi chứ?" },
+        {
+          "who": "ミラー",
+          "jp": "はい。 アフリカの {自然|しぜん}の {中|なか}で きりんや {象|ぞう}を {見|み}たいと {思|おも}います。",
+          "vi": "Vâng. Tôi muốn ngắm hươu cao cổ và voi giữa thiên nhiên châu Phi."
+        },
+        {
+          "who": "司会者",
+          "jp": "{子|こ}どもの ころの {夢|ゆめ}が かなうんですね。",
+          "vi": "Ước mơ thời thơ ấu sắp thành hiện thực nhỉ."
+        },
+        {
+          "who": "ミラー",
+          "jp": "はい。 うれしいです。 {応援|おうえん}して くださった {皆様|みなさま}に {心|こころ}から {感謝|かんしゃ}いたします。 どうも ありがとう ございました。",
+          "vi": "Vâng. Tôi rất vui. Xin chân thành cảm ơn tất cả mọi người đã cổ vũ tôi. Xin cảm ơn rất nhiều."
+        }
+      ]
+    },
+    {
+      "id": "bunkei",
+      "label": "Mẫu câu",
+      "title": "文型 (Mẫu câu)",
+      "audio": "audio/bunkei.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "{今月|こんげつ}の スケジュールを お{送|おく}りします。",
+          "vi": "Tôi sẽ gửi lịch làm việc tháng này."
+        },
+        { "who": "2", "jp": "あした 3{時|じ}に {伺|うかが}います。", "vi": "Ngày mai 3 giờ tôi sẽ đến thăm." },
+        { "who": "3", "jp": "{私|わたくし}は アメリカから {参|まい}りました。", "vi": "Tôi đến từ Mỹ." }
+      ]
+    },
+    {
+      "id": "reibun",
+      "label": "Ví dụ",
+      "title": "例文 (Ví dụ)",
+      "audio": "audio/reibun.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "{重|おも}そうですね。 お{持|も}ちしましょうか。……すみません。 お{願|ねが}いします。",
+          "vi": "Trông nặng nhỉ. Để tôi mang giúp nhé? …Xin lỗi, nhờ anh."
+        },
+        {
+          "who": "2",
+          "jp": "ガイドさん、ここを {見|み}た あとで、どこへ {行|い}くんですか。……{江戸東京博物館|えどとうきょうはくぶつかん}へ ご{案内|あんない}します。",
+          "vi": "Cô hướng dẫn viên, sau khi xem chỗ này thì chúng ta đi đâu? …Tôi sẽ dẫn quý vị đến Bảo tàng Edo Tokyo."
+        },
+        {
+          "who": "3",
+          "jp": "グプタさんの {到着|とうちゃく}は 2{時|じ}ですね。 だれか {迎|むか}えに {行|い}くんですか。……はい、{私|わたくし}が {参|まい}ります。",
+          "vi": "Anh Gupta đến lúc 2 giờ nhỉ. Có ai đi đón không? …Vâng, tôi sẽ đi."
+        },
+        {
+          "who": "4",
+          "jp": "ちょっと {切符|きっぷ}を {拝見|はいけん}します。……はい。 どうも ありがとう ございました。",
+          "vi": "Xin cho tôi xem vé một chút. …Vâng. Xin cảm ơn."
+        },
+        {
+          "who": "5",
+          "jp": "こちらは ミラーさんです。……{初|はじ}めまして。 ミラーと {申|もう}します。 どうぞ よろしく お{願|ねが}いします。",
+          "vi": "Đây là anh Miller. …Rất hân hạnh. Tôi tên là Miller. Mong được giúp đỡ."
+        },
+        {
+          "who": "6",
+          "jp": "ご{家族|かぞく}は どちらに いらっしゃいますか。……ニューヨークに おります。",
+          "vi": "Gia đình anh ở đâu ạ? …Gia đình tôi ở New York."
+        }
+      ]
+    },
+    {
+      "id": "a1",
+      "label": "Luyện A1",
+      "title": "練習A 1 (お V ます します)",
+      "audio": "audio/a1.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "{私|わたくし}が コーヒーを おいれします。", "vi": "Tôi sẽ pha cà phê (cho anh/chị)." },
+        { "who": "2", "jp": "{私|わたくし}が {駅|えき}まで おおくりします。", "vi": "Tôi sẽ đưa anh/chị đến ga." }
+      ]
+    },
+    {
+      "id": "a2",
+      "label": "Luyện A2",
+      "title": "練習A 2 (ご + danh từ + します)",
+      "audio": "audio/a2.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "{私|わたくし}が きょうの {予定|よてい}を ごせつめいします。",
+          "vi": "Tôi sẽ giải thích lịch hôm nay."
+        },
+        {
+          "who": "2",
+          "jp": "{私|わたくし}が できるだけ {早|はや}く ごれんらくします。",
+          "vi": "Tôi sẽ liên lạc càng sớm càng tốt."
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "label": "Luyện A3",
+      "title": "練習A 3 (Khiêm nhường ngữ đặc biệt)",
+      "audio": "audio/a3.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "いきます／きます → まいります", "vi": "đi / đến" },
+        { "who": "2", "jp": "います → おります", "vi": "ở" },
+        { "who": "3", "jp": "たべます／のみます／もらいます → いただきます", "vi": "ăn / uống / nhận" },
+        { "who": "4", "jp": "いいます → もうします", "vi": "nói" },
+        { "who": "5", "jp": "します → いたします", "vi": "làm" },
+        { "who": "6", "jp": "しって います → ぞんじて おります", "vi": "biết" },
+        { "who": "7", "jp": "しりません → ぞんじません", "vi": "không biết" },
+        { "who": "8", "jp": "みます → はいけんします", "vi": "xem" },
+        { "who": "9", "jp": "ききます／(うちへ) いきます → うかがいます", "vi": "hỏi / đến thăm" },
+        { "who": "10", "jp": "あいます → おめに かかります", "vi": "gặp" }
+      ]
+    },
+    {
+      "id": "a4",
+      "label": "Luyện A4",
+      "title": "練習A 4 (伺います／お目に かかります)",
+      "audio": "audio/a4.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "あした 3{時|じ}に お{宅|たく}へ うかがいます。",
+          "vi": "Ngày mai 3 giờ tôi sẽ đến nhà ông/bà."
+        },
+        { "who": "2", "jp": "{来週|らいしゅう} おめに かかります。", "vi": "Tuần sau tôi sẽ gặp ông/bà." }
+      ]
+    },
+    {
+      "id": "a5",
+      "label": "Luyện A5",
+      "title": "練習A 5 (申します／おります)",
+      "audio": "audio/a5.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "{私|わたくし}は ミラーと もうします。", "vi": "Tên tôi là Miller." },
+        { "who": "2", "jp": "{私|わたくし}は IMCに つとめて おります。", "vi": "Tôi làm việc ở IMC." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "q": "「読みます」の 辞書形(thể nguyên dạng)は？",
+    "choices": ["読み", "読ま", "読む", "読んで"],
+    "answer": 2,
+    "why": "Nhóm I: đổi âm hàng い sang hàng う: み → む."
+  },
+  {
+    "q": "「待ちます」の 辞書形(thể nguyên dạng)は？",
+    "choices": ["待ちる", "待る", "待う", "待つ"],
+    "answer": 3,
+    "why": "Nhóm I: ち → つ: 待ちます → 待つ."
+  },
+  {
+    "q": "ミラーさんは 日本語( ) できます。(Anh Miller có thể nói tiếng Nhật.)",
+    "choices": ["が", "を", "に", "で"],
+    "answer": 0,
+    "why": "Tân ngữ của できます dùng trợ từ が."
+  },
+  {
+    "q": "わたしの 趣味は 映画を 見る( )です。",
+    "choices": ["もの", "とき", "こと", "ところ"],
+    "answer": 2,
+    "why": "Cụ thể hóa sở thích: V nguyên dạng + ことです."
+  },
+  {
+    "q": "寝る( )、本を 読みます。(Trước khi đi ngủ, tôi đọc sách.)",
+    "choices": ["あとで", "まえに", "ながら", "てから"],
+    "answer": 1,
+    "why": "V nguyên dạng + まえに: hành động ở vế sau xảy ra trước."
+  },
+  {
+    "q": "日本では ( ) 馬を 見る ことが できません。(Ở Nhật khó mà thấy ngựa.)",
+    "choices": ["ぜひ", "とても", "よく", "なかなか"],
+    "answer": 3,
+    "why": "なかなか + phủ định: không dễ gì, khó mà."
+  }
+]

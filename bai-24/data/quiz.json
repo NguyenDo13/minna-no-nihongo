@@ -1,0 +1,38 @@
+[
+  {
+    "q": "佐藤さんは わたしに クリスマスカードを ( )。(Chị Sato tặng tôi thiệp.)",
+    "choices": ["あげました", "くれました", "もらいました", "やりました"],
+    "answer": 1,
+    "why": "Người ngoài cho tôi (hoặc gia đình tôi) thì dùng くれます."
+  },
+  {
+    "q": "わたしは 木村さんに 本を 貸して ( )。(Tôi cho chị Kimura mượn sách.)",
+    "choices": ["くれました", "もらいました", "ください", "あげました"],
+    "answer": 3,
+    "why": "Người nói làm việc có lợi cho người khác: V て あげます."
+  },
+  {
+    "q": "わたしは 山田さんに 電話番号を 教えて ( )。(Tôi được anh Yamada cho biết số điện thoại.)",
+    "choices": ["もらいました", "くれました", "あげました", "ください"],
+    "answer": 0,
+    "why": "Người nói nhận ơn huệ, chủ ngữ là わたし: 〜に V て もらいます."
+  },
+  {
+    "q": "母は [わたしに] セーターを 送って ( )。(Mẹ gửi áo len cho tôi.)",
+    "choices": ["あげました", "もらいました", "くれました", "ください"],
+    "answer": 2,
+    "why": "Người khác làm cho tôi, chủ ngữ là người đó: V て くれます."
+  },
+  {
+    "q": "先生に: 「荷物が 多いですね。( )」(Đề nghị giúp người trên)",
+    "choices": ["持って あげましょうか。", "持ちましょうか。", "持って くれましょうか。", "持って もらいましょうか。"],
+    "answer": 1,
+    "why": "Với người trên không dùng 〜て あげます (dễ có ấn tượng khoe khoang); dùng V ます ましょうか."
+  },
+  {
+    "q": "おいしい ワインですね。……ええ、[この ワインは] 佐藤さん( ) くれました。",
+    "choices": ["を", "に", "で", "が"],
+    "answer": 3,
+    "why": "Người cho đóng vai trò chủ ngữ của câu nên dùng が."
+  }
+]

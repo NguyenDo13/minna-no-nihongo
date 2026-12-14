@@ -1,0 +1,11 @@
+{
+  "n": 1,
+  "total": 50,
+  "series": "Minna no Nihongo Sơ cấp",
+  "title": "第1課",
+  "sub": "Giới thiệu bản thân: 〜は 〜です, 〜じゃ ありません, 〜ですか, 〜も, 〜の và 〜さん",
+  "video": { "youtube": "https://www.youtube.com/watch?v=YBI4nM5HC4c" },
+  "extra": [
+    { "id": "qn", "label": "Nước, người & ngôn ngữ", "file": "extra-qn.html" }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "tabs": [
+    {
+      "id": "kaiwa",
+      "label": "Hội thoại",
+      "title": "遅れて、すみません (Xin lỗi vì tôi đến muộn)",
+      "audio": "audio/kaiwa.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "ミラー",
+          "jp": "{課長|かちょう}、{遅|おく}れて、すみません。",
+          "vi": "Trưởng phòng, xin lỗi vì tôi đến muộn."
+        },
+        { "who": "中村課長", "jp": "ミラーさん、どう したんですか。", "vi": "Anh Miller, có chuyện gì vậy?" },
+        {
+          "who": "ミラー",
+          "jp": "{実|じつ}は {来|く}る {途中|とちゅう}で {事故|じこ}が あって、バスが {遅|おく}れて しまったんです。",
+          "vi": "Thật ra trên đường đến đây có tai nạn nên xe buýt bị trễ."
+        },
+        { "who": "中村課長", "jp": "バスの {事故|じこ}ですか。", "vi": "Tai nạn của xe buýt à?" },
+        {
+          "who": "ミラー",
+          "jp": "いいえ。 {交差点|こうさてん}で トラックと {車|くるま}が ぶつかって、バスが {動|うご}かなかったんです。",
+          "vi": "Không ạ. Ở ngã tư xe tải và ô tô đâm nhau nên xe buýt không chạy được."
+        },
+        {
+          "who": "中村課長",
+          "jp": "それは {大変|たいへん}でしたね。 {連絡|れんらく}が ないので、みんな {心配|しんぱい}して いたんですよ。",
+          "vi": "Vậy thì vất vả quá. Vì không có liên lạc nên mọi người đều lo lắng đấy."
+        },
+        {
+          "who": "ミラー",
+          "jp": "{電話|でんわ}したかったんですが、ケータイを うちに {忘|わす}れて しまって……。 どうも すみませんでした。",
+          "vi": "Tôi muốn gọi điện nhưng lại để quên điện thoại di động ở nhà… Thành thật xin lỗi."
+        },
+        {
+          "who": "中村課長",
+          "jp": "わかりました。 じゃ、{会議|かいぎ}を {始|はじ}めましょう。",
+          "vi": "Tôi hiểu rồi. Thôi, chúng ta bắt đầu cuộc họp nhé."
+        }
+      ]
+    },
+    {
+      "id": "bunkei",
+      "label": "Mẫu câu",
+      "title": "文型 (Mẫu câu)",
+      "audio": "audio/bunkei.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "ニュースを {聞|き}いて、びっくりしました。", "vi": "Tôi giật mình khi nghe tin." },
+        { "who": "2", "jp": "{地震|じしん}で ビルが {倒|たお}れました。", "vi": "Tòa nhà đổ vì động đất." },
+        {
+          "who": "3",
+          "jp": "{体|からだ}の {調子|ちょうし}が {悪|わる}いので、{病院|びょういん}へ {行|い}きます。",
+          "vi": "Vì sức khỏe không tốt nên tôi đi bệnh viện."
+        }
+      ]
+    },
+    {
+      "id": "reibun",
+      "label": "Ví dụ",
+      "title": "例文 (Ví dụ)",
+      "audio": "audio/reibun.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "お{見合|みあ}いは どうでしたか。……{写真|しゃしん}を {見|み}た ときは、すてきな {人|ひと}だと {思|おも}いましたが、{会|あ}って、がっかりしました。",
+          "vi": "Buổi xem mặt thế nào? …Lúc xem ảnh tôi tưởng là người tuyệt vời, nhưng khi gặp thì thất vọng."
+        },
+        {
+          "who": "2",
+          "jp": "{今度|こんど}の {土曜日|どようび}に みんなで ハイキングに {行|い}くんですが、いっしょに {行|い}きませんか。……すみません。 {土曜日|どようび}は ちょっと {都合|つごう}が {悪|わる}くて、{行|い}けないんです。",
+          "vi": "Thứ Bảy tới cả nhóm đi dã ngoại, anh/chị đi cùng không? …Xin lỗi. Thứ Bảy tôi hơi bận nên không đi được."
+        },
+        {
+          "who": "3",
+          "jp": "きのうの {映画|えいが}は どうでしたか。……{話|はなし}が {複雑|ふくざつ}で、よく わかりませんでした。",
+          "vi": "Bộ phim hôm qua thế nào? …Chuyện phức tạp nên tôi không hiểu rõ lắm."
+        },
+        {
+          "who": "4",
+          "jp": "{遅|おそ}く なって、すみません。 どう したんですか。……{事故|じこ}で バスが {遅|おく}れたんです。",
+          "vi": "Xin lỗi, tôi đến muộn. Có chuyện gì vậy? …Vì tai nạn nên xe buýt bị trễ."
+        },
+        {
+          "who": "5",
+          "jp": "ちょっと {飲|の}みに {行|い}きませんか。……すみません。 {用事|ようじ}が あるので、お{先|さき}に {失礼|しつれい}します。 そうですか。 お{疲|つか}れさまでした。",
+          "vi": "Chúng ta đi uống chút nhé? …Xin lỗi. Tôi có việc nên xin phép về trước. Vậy à. Anh/chị đã vất vả rồi."
+        },
+        {
+          "who": "6",
+          "jp": "{最近|さいきん}、{布団|ふとん}で {寝|ね}て いるんですが、{便利|べんり}ですね。……ベッドは どう したんですか。 {部屋|へや}が {狭|せま}くて、{邪魔|じゃま}なので、{友達|ともだち}に あげました。",
+          "vi": "Dạo này tôi ngủ bằng futon, tiện thật nhỉ. …Thế còn cái giường thì sao? Vì phòng chật, vướng nên tôi cho bạn rồi."
+        }
+      ]
+    },
+    {
+      "id": "a1",
+      "label": "Luyện A1",
+      "title": "練習A 1 (〜て、〜)",
+      "audio": "audio/a1.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "メールを よんで、{安心|あんしん}しました。", "vi": "Tôi yên tâm khi đọc thư." },
+        {
+          "who": "2",
+          "jp": "{電話|でんわ}を もらって、{安心|あんしん}しました。",
+          "vi": "Tôi yên tâm khi nhận được điện thoại."
+        },
+        {
+          "who": "3",
+          "jp": "{家族|かぞく}に あえなくて、{寂|さび}しいです。",
+          "vi": "Tôi buồn vì không được gặp gia đình."
+        },
+        { "who": "4", "jp": "{友達|ともだち}が いなくて、{寂|さび}しいです。", "vi": "Tôi buồn vì không có bạn bè." },
+        {
+          "who": "5",
+          "jp": "{問題|もんだい}が むずかしくて、わかりません。",
+          "vi": "Vì bài tập khó nên tôi không hiểu."
+        },
+        {
+          "who": "6",
+          "jp": "{使|つか}い{方|かた}が ふくざつで、わかりません。",
+          "vi": "Vì cách dùng phức tạp nên tôi không hiểu."
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "label": "Luyện A2",
+      "title": "練習A 2 (名詞で、〜)",
+      "audio": "audio/a2.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "じしんで {人|ひと}が {大勢|おおぜい} {死|し}にました。",
+          "vi": "Nhiều người đã chết vì động đất."
+        },
+        {
+          "who": "2",
+          "jp": "つなみで {人|ひと}が {大勢|おおぜい} {死|し}にました。",
+          "vi": "Nhiều người đã chết vì sóng thần."
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "label": "Luyện A3",
+      "title": "練習A 3 (〜ので、〜)",
+      "audio": "audio/a3.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "{病院|びょういん}へ いくので、5{時|じ}に {帰|かえ}っても いいですか。",
+          "vi": "Vì tôi đi bệnh viện nên 5 giờ tôi về có được không?"
+        },
+        {
+          "who": "2",
+          "jp": "{日本語|にほんご}が わからないので、{英語|えいご}で {話|はな}して いただけませんか。",
+          "vi": "Vì tôi không hiểu tiếng Nhật nên anh/chị làm ơn nói tiếng Anh được không?"
+        },
+        {
+          "who": "3",
+          "jp": "バスが おくれたので、{約束|やくそく}に {間|ま}に あいませんでした。",
+          "vi": "Vì xe buýt trễ nên tôi không kịp cuộc hẹn."
+        },
+        {
+          "who": "4",
+          "jp": "{新聞|しんぶん}を よまなかったので、{事故|じこ}の ことを {知|し}りませんでした。",
+          "vi": "Vì tôi không đọc báo nên tôi không biết về vụ tai nạn."
+        },
+        {
+          "who": "5",
+          "jp": "{毎日|まいにち} いそがしいので、どこも {遊|あそ}びに {行|い}けません。",
+          "vi": "Vì ngày nào cũng bận nên tôi không đi chơi đâu được."
+        },
+        {
+          "who": "6",
+          "jp": "きょうは ひまなので、{買|か}い{物|もの}に {行|い}きます。",
+          "vi": "Vì hôm nay rảnh nên tôi đi mua sắm."
+        },
+        {
+          "who": "7",
+          "jp": "あしたは やすみなので、うちで ゆっくり {休|やす}みます。",
+          "vi": "Vì ngày mai được nghỉ nên tôi nghỉ ngơi thong thả ở nhà."
+        }
+      ]
+    }
+  ]
+}

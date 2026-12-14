@@ -1,0 +1,11 @@
+{
+  "n": 16,
+  "total": 50,
+  "series": "Minna no Nihongo Sơ cấp",
+  "title": "第16課",
+  "sub": "Nối câu bằng 〜て, 〜てから, N は N が Adj, N を 出ます／降ります, どうやって và どれ／どの",
+  "video": { "youtube": "https://www.youtube.com/watch?v=eY-bkEnUlMs" },
+  "extra": [
+    { "id": "tk", "label": "Cách dùng ATM", "file": "extra-tk.html" }
+  ]
+}

@@ -1,0 +1,276 @@
+{
+  "tabs": [
+    {
+      "id": "kaiwa",
+      "label": "Hội thoại",
+      "title": "ごみは どこに 出したら いいですか (Rác thì đổ ở đâu?)",
+      "audio": "audio/kaiwa.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "管理人",
+          "jp": "ミラーさん、{引|ひ}っ{越|こ}しの {荷物|にもつ}は {片|かた}づきましたか。",
+          "vi": "Anh Miller, hành lý chuyển nhà đã dọn xong chưa?"
+        },
+        {
+          "who": "ミラー",
+          "jp": "はい、だいたい {片|かた}づきました。 あのう、ごみを {捨|す}てたいんですが、どこに {出|だ}したら いいですか。",
+          "vi": "Vâng, gần xong rồi. À này, tôi muốn vứt rác, nên đổ ở đâu ạ?"
+        },
+        {
+          "who": "管理人",
+          "jp": "{燃|も}える ごみは {月曜日|げつようび}と {木曜日|もくようび}の {朝|あさ} {出|だ}して ください。 ごみ{置|お}き{場|ば}は {駐車場|ちゅうしゃじょう}の {横|よこ}です。",
+          "vi": "Rác cháy được xin đổ vào sáng thứ hai và thứ năm. Nơi để rác ở bên cạnh bãi đậu xe."
+        },
+        { "who": "ミラー", "jp": "{瓶|びん}や {缶|かん}は いつですか。", "vi": "Còn chai và lon thì khi nào ạ?" },
+        { "who": "管理人", "jp": "{土曜日|どようび}です。", "vi": "Thứ bảy." },
+        {
+          "who": "ミラー",
+          "jp": "わかりました。 それから お{湯|ゆ}が {出|で}ないんですが……。",
+          "vi": "Tôi hiểu rồi. Ngoài ra nước nóng không chảy…"
+        },
+        {
+          "who": "管理人",
+          "jp": "ガス{会社|がいしゃ}に {連絡|れんらく}したら、すぐ {来|き}て くれますよ。",
+          "vi": "Anh liên lạc với công ty ga thì họ sẽ đến ngay đấy."
+        },
+        {
+          "who": "ミラー",
+          "jp": "すみませんが、{電話番号|でんわばんごう}を {教|おし}えて いただけませんか。",
+          "vi": "Xin lỗi, anh cho tôi số điện thoại được không ạ?"
+        },
+        { "who": "管理人", "jp": "ええ、いいですよ。", "vi": "Vâng, được chứ." }
+      ]
+    },
+    {
+      "id": "bunkei",
+      "label": "Mẫu câu",
+      "title": "文型 (Mẫu câu)",
+      "audio": "audio/bunkei.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "あしたから {旅行|りょこう}なんです。", "vi": "Từ ngày mai tôi đi du lịch đấy." },
+        {
+          "who": "2",
+          "jp": "{生|い}け{花|ばな}を {習|なら}いたいんですが、いい {先生|せんせい}を {紹介|しょうかい}して いただけませんか。",
+          "vi": "Tôi muốn học cắm hoa, anh/chị giới thiệu cho tôi một giáo viên tốt được không?"
+        }
+      ]
+    },
+    {
+      "id": "reibun",
+      "label": "Ví dụ",
+      "title": "例文 (Ví dụ)",
+      "audio": "audio/reibun.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "{渡辺|わたなべ}さんは {時々|ときどき} {大阪弁|おおさかべん}を {使|つか}いますね。 {大阪|おおさか}に {住|す}んで いたんですか。……ええ、15{歳|さい}まで {大阪|おおさか}に {住|す}んで いました。",
+          "vi": "Chị Watanabe thỉnh thoảng nói giọng Osaka nhỉ. Chị từng sống ở Osaka à? …Vâng, tôi sống ở Osaka đến năm 15 tuổi."
+        },
+        {
+          "who": "2",
+          "jp": "おもしろい デザインの {靴|くつ}ですね。 どこで {買|か}ったんですか。……エドヤストアで {買|か}いました。 スペインの {靴|くつ}です。",
+          "vi": "Đôi giày kiểu thiết kế thú vị nhỉ. Mua ở đâu thế? …Tôi mua ở cửa hàng Edoya. Giày của Tây Ban Nha."
+        },
+        {
+          "who": "3",
+          "jp": "どうして {遅|おく}れたんですか。……バスが {来|こ}なかったんです。",
+          "vi": "Sao anh đến muộn? …Vì xe buýt không đến."
+        },
+        {
+          "who": "4",
+          "jp": "よく カラオケに {行|い}きますか。……いいえ、あまり {行|い}きません。 カラオケは {好|す}きじゃ ないんです。",
+          "vi": "Anh có hay đi karaoke không? …Không, ít khi đi. Tôi không thích karaoke."
+        },
+        {
+          "who": "5",
+          "jp": "{日本語|にほんご}で レポートを {書|か}いたんですが、ちょっと {見|み}て いただけませんか。……いいですよ。",
+          "vi": "Tôi viết báo cáo bằng tiếng Nhật, anh xem giúp tôi một chút được không? …Được chứ."
+        },
+        {
+          "who": "6",
+          "jp": "{国会議事堂|こっかいぎじどう}を {見学|けんがく}したいんですが、どう したら いいですか。……{直接|ちょくせつ} {行|い}ったら いいですよ。 {平日|へいじつ}は いつでも {見|み}る ことが できます。",
+          "vi": "Tôi muốn đi tham quan tòa nhà quốc hội thì làm thế nào? …Cứ đến thẳng là được. Ngày thường lúc nào cũng xem được."
+        }
+      ]
+    },
+    {
+      "id": "a1",
+      "label": "Luyện A1",
+      "title": "練習A 1 (Chia 〜んです)",
+      "audio": "audio/a1.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "いくんです／いかないんです／いったんです／いかなかったんです", "vi": "đi (các dạng)" },
+        {
+          "who": "2",
+          "jp": "きれいなんです／きれいじゃ ないんです／きれいだったんです／きれいじゃ なかったんです",
+          "vi": "đẹp, sạch (các dạng)"
+        },
+        { "who": "3", "jp": "さむいんです／さむくないんです／さむかったんです／さむくなかったんです", "vi": "lạnh (các dạng)" },
+        {
+          "who": "4",
+          "jp": "びょうきなんです／びょうきじゃ ないんです／びょうきだったんです／びょうきじゃ なかったんです",
+          "vi": "bị bệnh (các dạng)"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "label": "Luyện A2",
+      "title": "練習A 2 (〜んですか)",
+      "audio": "audio/a2.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "チケットが いるんですか。", "vi": "Anh cần vé à?" },
+        { "who": "2", "jp": "{新|あたら}しい パソコンを かったんですか。", "vi": "Anh mua máy tính mới à?" },
+        { "who": "3", "jp": "だれに チョコレートを あげるんですか。", "vi": "Anh tặng sô-cô-la cho ai thế?" },
+        { "who": "4", "jp": "いつ {日本|にほん}へ きたんですか。", "vi": "Anh đến Nhật khi nào?" }
+      ]
+    },
+    {
+      "id": "a3",
+      "label": "Luyện A3",
+      "title": "練習A 3 (Hỏi lý do và trả lời)",
+      "audio": "audio/a3.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "どうして {会社|かいしゃ}を やすんだんですか。……{頭|あたま}が いたかったんです。",
+          "vi": "Sao anh nghỉ làm? …Vì tôi bị đau đầu."
+        },
+        {
+          "who": "2",
+          "jp": "どうして エアコンを つけないんですか。……こしょうなんです。",
+          "vi": "Sao anh không bật điều hòa? …Vì nó bị hỏng."
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "label": "Luyện A4",
+      "title": "練習A 4 (Nêu lý do)",
+      "audio": "audio/a4.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "わたしは {運動会|うんどうかい}に {行|い}きません。 {用事|ようじ}が あるんです。",
+          "vi": "Tôi không đi hội thi thể thao. Vì tôi có việc."
+        },
+        {
+          "who": "2",
+          "jp": "わたしは {運動会|うんどうかい}に {行|い}きません。 {都合|つごう}が わるいんです。",
+          "vi": "Tôi không đi hội thi thể thao. Vì tôi không có thời gian."
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "label": "Luyện A5",
+      "title": "練習A 5 (〜んですが、〜て いただけませんか)",
+      "audio": "audio/a5.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "{資料|しりょう}が ほしいんですが、おくって いただけませんか。",
+          "vi": "Tôi cần tài liệu, anh gửi giúp tôi được không?"
+        },
+        {
+          "who": "2",
+          "jp": "{書|か}き{方|かた}が わからないんですが、おしえて いただけませんか。",
+          "vi": "Tôi không biết cách viết, anh chỉ giúp tôi được không?"
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "label": "Luyện A6",
+      "title": "練習A 6 (〜んですが、どう したら いいですか)",
+      "audio": "audio/a6.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "さくら{大学|だいがく}へ いきたいんですが、どこで おりたら いいですか。",
+          "vi": "Tôi muốn đến trường đại học Sakura, nên xuống ở đâu?"
+        },
+        {
+          "who": "2",
+          "jp": "{保険証|ほけんしょう}を わすれたんですが、どう したら いいですか。",
+          "vi": "Tôi quên thẻ bảo hiểm, nên làm thế nào?"
+        }
+      ]
+    },
+    {
+      "id": "k1",
+      "label": "Kaiwa N4: thân mật",
+      "title": "Kaiwa N4: hội thoại thân mật (Ví dụ 1)",
+      "audio": "audio/k1.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "A", "jp": "ねえ、ちょっと いい？", "vi": "Này, cậu rảnh một chút không?" },
+        { "who": "B", "jp": "うん。 どうした？", "vi": "Ừ. Sao thế?" },
+        {
+          "who": "A",
+          "jp": "このテーブルを {隣|となり}の {部屋|へや}に {運|はこ}びたいんだけど、ちょっと {手伝|てつだ}って くれない？",
+          "vi": "Tớ muốn khiêng cái bàn này sang phòng bên cạnh, cậu giúp một chút được không?"
+        },
+        { "who": "B", "jp": "うん、いいよ。", "vi": "Ừ, được thôi." },
+        { "who": "A", "jp": "{助|たす}かる！", "vi": "Cảm ơn nhé, đỡ quá!" }
+      ]
+    },
+    {
+      "id": "k2",
+      "label": "Kaiwa N4: lịch sự",
+      "title": "Kaiwa N4: hội thoại lịch sự (Ví dụ 2)",
+      "audio": "audio/k2.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "学生",
+          "jp": "{先生|せんせい}、すみません。 ちょっと よろしいですか。",
+          "vi": "Thưa cô, xin lỗi, cô có rảnh một chút không ạ?"
+        },
+        { "who": "先生", "jp": "はい。 どうしましたか。", "vi": "Vâng. Có chuyện gì vậy?" },
+        {
+          "who": "学生",
+          "jp": "{実|じつ}は、{来週|らいしゅう} スピーチコンテストに {参加|さんか}するんですが、{授業|じゅぎょう}が {終|お}わったら、{発音|はつおん}を チェックして いただけますか。",
+          "vi": "Thật ra tuần sau em tham gia cuộc thi hùng biện, sau giờ học cô kiểm tra phát âm giúp em được không ạ?"
+        },
+        { "who": "先生", "jp": "もちろんです。", "vi": "Tất nhiên rồi." },
+        { "who": "学生", "jp": "ありがとう ございます。", "vi": "Em cảm ơn cô." }
+      ]
+    },
+    {
+      "id": "k3",
+      "label": "Kaiwa N4: rất lịch sự",
+      "title": "Kaiwa N4: hội thoại rất lịch sự (Ví dụ 3)",
+      "audio": "audio/k3.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "部下",
+          "jp": "{部長|ぶちょう}、{今|いま} {少|すこ}し お{時間|じかん} よろしいでしょうか。",
+          "vi": "Thưa trưởng phòng, bây giờ anh có thể dành cho tôi chút thời gian không ạ?"
+        },
+        { "who": "部長", "jp": "ええ、いいよ。", "vi": "Ừ, được." },
+        {
+          "who": "部下",
+          "jp": "あさっての {会議|かいぎ}の {資料|しりょう}を {作|つく}ったんですが、{一度|いちど} {見|み}て いただけないでしょうか。",
+          "vi": "Tôi đã làm tài liệu cho cuộc họp ngày kia, anh xem qua giúp tôi một lần được không ạ?"
+        },
+        {
+          "who": "部長",
+          "jp": "わかった。 {後|あと}で {確認|かくにん}しておくよ。",
+          "vi": "Được rồi. Lát nữa tôi sẽ kiểm tra."
+        },
+        { "who": "部下", "jp": "ありがとうございます。", "vi": "Xin cảm ơn anh." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "tabs": [
+    {
+      "id": "kaiwa",
+      "label": "Hội thoại",
+      "title": "ナンプラー、ありますか",
+      "audio": "audio/kaiwa.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "ミラー", "jp": "すみません。アジアストアは どこですか。", "vi": "Xin lỗi. Siêu thị Ajia ở đâu vậy?" },
+        {
+          "who": "女の人",
+          "jp": "アジアストアですか。あそこに {白|しろ}い ビルが ありますね。あの ビルの {中|なか}です。",
+          "vi": "Siêu thị Ajia à? Anh thấy tòa nhà màu trắng đằng kia chứ? Nó ở trong tòa nhà đó."
+        },
+        { "who": "ミラー", "jp": "そうですか。どうも すみません。", "vi": "Vậy à. Cảm ơn chị." },
+        { "who": "女の人", "jp": "いいえ。", "vi": "Không có gì." },
+        {
+          "who": "ミラー",
+          "jp": "あのう、ナンプラー、ありますか。",
+          "vi": "Xin lỗi, ở đây có nước mắm nampla không ạ?"
+        },
+        {
+          "who": "店員",
+          "jp": "はい。あちらに タイ{料理|りょうり}の コーナーが あります。ナンプラーは いちばん {下|した}です。",
+          "vi": "Có ạ. Ở đằng kia có khu ẩm thực Thái. Nước mắm nampla ở dưới cùng."
+        },
+        { "who": "ミラー", "jp": "わかりました。どうも。", "vi": "Tôi hiểu rồi. Cảm ơn." }
+      ]
+    }
+  ]
+}

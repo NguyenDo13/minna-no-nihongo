@@ -1,0 +1,14 @@
+{
+  "n": 37,
+  "total": 50,
+  "series": "Minna no Nihongo Sơ cấp",
+  "title": "第37課",
+  "sub": "Thể bị động: bị hoặc được làm gì, và nói về việc được tạo ra từ đâu.",
+  "video": {
+    "youtube": "https://www.youtube.com/watch?v=xNHCD-O_Zqg",
+    "drive": "1p1wejFwH-unodPvHt2HbQCbzHhcH5oMD"
+  },
+  "extra": [
+    { "id": "tn", "label": "Tai nạn & vụ án", "file": "extra-tn.html" }
+  ]
+}

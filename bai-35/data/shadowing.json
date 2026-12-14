@@ -1,0 +1,241 @@
+{
+  "tabs": [
+    {
+      "id": "kaiwa",
+      "label": "Hội thoại",
+      "title": "どこか いい 所、ありませんか (Có chỗ nào hay không?)",
+      "audio": "audio/kaiwa.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "タワポン",
+          "jp": "{鈴木|すずき}さん、{冬休|ふゆやす}みに {友達|ともだち}と スキーに {行|い}きたいんですが、どこか いい {所|ところ}、ありませんか。",
+          "vi": "Anh Suzuki, kỳ nghỉ đông tôi muốn đi trượt tuyết với bạn, anh có chỗ nào tốt không?"
+        },
+        { "who": "鈴木", "jp": "{何日|なんにち}ぐらいの {予定|よてい}ですか。", "vi": "Dự định khoảng mấy ngày vậy?" },
+        { "who": "タワポン", "jp": "{3日|みっか}ぐらいです。", "vi": "Khoảng 3 ngày." },
+        {
+          "who": "鈴木",
+          "jp": "それなら、{草津|くさつ}か {志賀高原|しがこうげん}が いいと {思|おも}いますよ。 {温泉|おんせん}も あるし……。",
+          "vi": "Nếu thế thì tôi nghĩ Kusatsu hoặc cao nguyên Shiga là tốt đấy. Lại còn có suối nước nóng nữa…"
+        },
+        { "who": "タワポン", "jp": "どうやって {行|い}くんですか。", "vi": "Đi bằng cách nào vậy?" },
+        {
+          "who": "鈴木",
+          "jp": "JRでも {行|い}けますが、{夜行|やこう}バスなら、{朝|あさ} {着|つ}きますから、{便利|べんり}ですよ。",
+          "vi": "Đi JR cũng được, nhưng nếu đi xe buýt đêm thì sáng sẽ đến nơi nên tiện lắm."
+        },
+        { "who": "タワポン", "jp": "そうですか。 どちらが {安|やす}いんですか。", "vi": "Vậy à. Bên nào rẻ hơn ạ?" },
+        {
+          "who": "鈴木",
+          "jp": "さあ……。 {旅行社|りょこうしゃ}へ {行|い}けば もっと {詳|くわ}しい ことが わかりますよ。",
+          "vi": "Ờ… Nếu đến công ty du lịch thì sẽ biết chi tiết hơn đấy."
+        },
+        {
+          "who": "タワポン",
+          "jp": "それから スキーの {道具|どうぐ}や {服|ふく}は {何|なに}も {持|も}っていないんですが……。",
+          "vi": "Với lại, tôi chẳng có dụng cụ hay quần áo trượt tuyết gì cả…"
+        },
+        {
+          "who": "鈴木",
+          "jp": "{全部|ぜんぶ} スキー{場|じょう}で {借|か}りられますよ。 {心配|しんぱい}なら、{旅行社|りょこうしゃ}で {予約|よやく}も できるし……。",
+          "vi": "Tất cả đều có thể thuê ở khu trượt tuyết đấy. Nếu lo thì cũng có thể đặt trước ở công ty du lịch nữa…"
+        },
+        { "who": "タワポン", "jp": "そうですか。 どうも ありがとう ございました。", "vi": "Vậy à. Cảm ơn anh nhiều." }
+      ]
+    },
+    {
+      "id": "bunkei",
+      "label": "Mẫu câu",
+      "title": "文型 (Mẫu câu)",
+      "audio": "audio/bunkei.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "{春|はる}に なれば、{桜|さくら}が {咲|さ}きます。",
+          "vi": "Hễ đến mùa xuân thì hoa anh đào nở."
+        },
+        {
+          "who": "2",
+          "jp": "{天気|てんき}が よければ、{向|む}こうに {島|しま}が {見|み}えます。",
+          "vi": "Nếu thời tiết đẹp thì có thể nhìn thấy hòn đảo ở phía bên kia."
+        },
+        {
+          "who": "3",
+          "jp": "{北海道旅行|ほっかいどうりょこう}なら、6{月|がつ}が いいです。",
+          "vi": "Nếu đi du lịch Hokkaido thì tháng 6 là tốt."
+        }
+      ]
+    },
+    {
+      "id": "reibun",
+      "label": "Ví dụ",
+      "title": "例文 (Ví dụ)",
+      "audio": "audio/reibun.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "{車|くるま}の {窓|まど}が {開|あ}かないんですが……。……その ボタンを {押|お}せば、{開|あ}きますよ。",
+          "vi": "Cửa sổ xe không mở được… …Ấn cái nút đó thì sẽ mở đấy."
+        },
+        {
+          "who": "2",
+          "jp": "ほかに {意見|いけん}が ありますか。……いいえ、{特|とく}に ありません。 なければ、これで {終|お}わりましょう。",
+          "vi": "Còn ý kiến nào khác không? …Không, không có gì đặc biệt. Nếu không có thì chúng ta kết thúc ở đây."
+        },
+        {
+          "who": "3",
+          "jp": "{日本|にほん}の {生活|せいかつ}は どうですか。……とても {便利|べんり}です。 でも、もう {少|すこ}し {物価|ぶっか}が {安|やす}ければ、もっと いいと {思|おも}います。",
+          "vi": "Cuộc sống ở Nhật thế nào? …Rất tiện lợi. Nhưng nếu giá cả rẻ hơn một chút nữa thì sẽ tốt hơn."
+        },
+        {
+          "who": "4",
+          "jp": "あしたまでに レポートを {出|だ}さなければ なりませんか。……{無理|むり}なら、{金曜日|きんようび}までに {出|だ}して ください。",
+          "vi": "Tôi phải nộp báo cáo trước ngày mai à? …Nếu không thể thì hãy nộp trước thứ Sáu."
+        },
+        {
+          "who": "5",
+          "jp": "{本|ほん}を {借|か}りたいんですが、どう すれば いいですか。……{受付|うけつけ}で カードを {作|つく}って もらって ください。",
+          "vi": "Tôi muốn mượn sách thì phải làm thế nào? …Hãy làm thẻ ở quầy tiếp tân."
+        },
+        {
+          "who": "6",
+          "jp": "2、3{日|にち} {旅行|りょこう}を しようと {思|おも}っているんですが、どこか いい {所|ところ}は ありませんか。……そうですね。 2、3{日|にち}なら、{箱根|はこね}か {日光|にっこう}が いいと {思|おも}います。",
+          "vi": "Tôi định đi du lịch 2, 3 ngày, anh/chị có chỗ nào tốt không? …Ừm. Nếu 2, 3 ngày thì tôi nghĩ Hakone hoặc Nikko là tốt."
+        }
+      ]
+    },
+    {
+      "id": "a1",
+      "label": "Luyện A1",
+      "title": "練習A 1 (ます形 → 条件形)",
+      "audio": "audio/a1.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "I", "jp": "あいます → あえば", "vi": "gặp" },
+        { "who": "I", "jp": "ききます → きけば", "vi": "nghe, hỏi" },
+        { "who": "I", "jp": "いそぎます → いそげば", "vi": "vội" },
+        { "who": "I", "jp": "だします → だせば", "vi": "gửi, nộp" },
+        { "who": "I", "jp": "まちます → まてば", "vi": "đợi" },
+        { "who": "I", "jp": "よびます → よべば", "vi": "gọi" },
+        { "who": "I", "jp": "のみます → のめば", "vi": "uống" },
+        { "who": "I", "jp": "ふります → ふれば", "vi": "rơi (mưa)" },
+        { "who": "II", "jp": "はれます → はれれば", "vi": "nắng, quang" },
+        { "who": "II", "jp": "みます → みれば", "vi": "xem" },
+        { "who": "III", "jp": "きます → くれば", "vi": "đến" },
+        { "who": "III", "jp": "します → すれば", "vi": "làm" },
+        { "who": "い", "jp": "たかい → たかければ", "vi": "cao, đắt" },
+        { "who": "い", "jp": "いい → よければ", "vi": "tốt" },
+        { "who": "な", "jp": "きれい[な] → きれいなら", "vi": "đẹp, sạch" },
+        { "who": "な", "jp": "まじめ[な] → まじめなら", "vi": "nghiêm túc" },
+        { "who": "N", "jp": "あめ → あめなら", "vi": "mưa" },
+        { "who": "N", "jp": "むりょう → むりょうなら", "vi": "miễn phí" }
+      ]
+    },
+    {
+      "id": "a2",
+      "label": "Luyện A2",
+      "title": "練習A 2 (〜ば)",
+      "audio": "audio/a2.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "{説明書|せつめいしょ}を よめば、{使|つか}い{方|かた}が わかります。",
+          "vi": "Nếu đọc sách hướng dẫn thì sẽ biết cách dùng."
+        },
+        { "who": "2", "jp": "{雨|あめ}が ふれば、{涼|すず}しく なります。", "vi": "Nếu trời mưa thì sẽ mát hơn." },
+        { "who": "3", "jp": "{意見|いけん}が あれば、{言|い}って ください。", "vi": "Nếu có ý kiến thì hãy nói." }
+      ]
+    },
+    {
+      "id": "a3",
+      "label": "Luyện A3",
+      "title": "練習A 3 (〜なければ)",
+      "audio": "audio/a3.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "6{時|じ}に おきなければ、{会社|かいしゃ}に {遅|おく}れます。",
+          "vi": "Nếu không dậy lúc 6 giờ thì sẽ trễ làm."
+        },
+        {
+          "who": "2",
+          "jp": "バスが こなければ、タクシーで {行|い}きましょう。",
+          "vi": "Nếu xe buýt không đến thì chúng ta đi bằng taxi."
+        },
+        {
+          "who": "3",
+          "jp": "ボールペンが なければ、{鉛筆|えんぴつ}で {書|か}いて ください。",
+          "vi": "Nếu không có bút bi thì hãy viết bằng bút chì."
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "label": "Luyện A4",
+      "title": "練習A 4 (〜ば / 〜なら)",
+      "audio": "audio/a4.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "あした {体|からだ}の {調子|ちょうし}が よければ、{行|い}けると {思|おも}います。",
+          "vi": "Nếu ngày mai sức khỏe tốt thì tôi nghĩ là tôi đi được."
+        },
+        {
+          "who": "2",
+          "jp": "あした {都合|つごう}が わるければ、あさって {来|き}て ください。",
+          "vi": "Nếu ngày mai không tiện thì hãy đến vào ngày kia."
+        },
+        {
+          "who": "3",
+          "jp": "あした ひまなら、{釣|つ}りに {行|い}きませんか。",
+          "vi": "Nếu ngày mai rảnh thì đi câu cá không?"
+        },
+        {
+          "who": "4",
+          "jp": "あした いい てんきなら、{山登|やまのぼ}りに {行|い}きたいです。",
+          "vi": "Nếu ngày mai thời tiết đẹp thì tôi muốn đi leo núi."
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "label": "Luyện A5",
+      "title": "練習A 5 (どう すれば いいですか)",
+      "audio": "audio/a5.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "{東京|とうきょう}スカイツリーに {上|のぼ}りたいんですが、どう すれば いいですか。",
+          "vi": "Tôi muốn lên Tokyo Skytree thì phải làm thế nào?"
+        },
+        {
+          "who": "2",
+          "jp": "{東京|とうきょう}スカイツリーに {上|のぼ}りたいんですが、どうやって いけば いいですか。",
+          "vi": "Tôi muốn lên Tokyo Skytree thì đi bằng cách nào là tốt?"
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "label": "Luyện A6",
+      "title": "練習A 6 (〜なら)",
+      "audio": "audio/a6.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "もみじなら、{日光|にっこう}が いいです。", "vi": "Nếu là lá đỏ thì Nikko là tốt." },
+        {
+          "who": "2",
+          "jp": "にほんごがっこうなら、「みんなの {学校|がっこう}」が いいです。",
+          "vi": "Nếu là trường tiếng Nhật thì “Minna no Gakkou” là tốt."
+        }
+      ]
+    }
+  ]
+}

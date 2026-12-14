@@ -1,0 +1,197 @@
+{
+  "tabs": [
+    {
+      "id": "kaiwa",
+      "label": "Hội thoại",
+      "title": "よろしく お伝え ください (Xin gửi lời nhắn giúp tôi)",
+      "audio": "audio/kaiwa.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "先生",
+          "jp": "はい、ひまわり{小学校|しょうがっこう}です。",
+          "vi": "Vâng, trường tiểu học Himawari xin nghe."
+        },
+        {
+          "who": "クララ",
+          "jp": "おはよう ございます。 5{年|ねん}2{組|くみ}の ハンス・シュミットの {母|はは}ですが、{伊藤先生|いとうせんせい}は いらっしゃいますか。",
+          "vi": "Chào buổi sáng. Tôi là mẹ của Hans Schmidt lớp 5-2, thầy Ito có ở đó không ạ?"
+        },
+        { "who": "先生", "jp": "まだなんですが……。", "vi": "Thầy ấy chưa đến…" },
+        {
+          "who": "クララ",
+          "jp": "では、{伊藤先生|いとうせんせい}に {伝|つた}えて いただきたいんですが……。",
+          "vi": "Vậy tôi muốn nhờ chị nhắn lại với thầy Ito…"
+        },
+        { "who": "先生", "jp": "はい、{何|なん}でしょうか。", "vi": "Vâng, nhắn gì ạ?" },
+        {
+          "who": "クララ",
+          "jp": "{実|じつ}は ハンスが ゆうべ {熱|ねつ}を {出|だ}しまして、けさも まだ {下|さ}がらないんです。",
+          "vi": "Thực ra tối qua Hans bị sốt, sáng nay vẫn chưa hạ."
+        },
+        { "who": "先生", "jp": "それは いけませんね。", "vi": "Thế thì không ổn rồi." },
+        {
+          "who": "クララ",
+          "jp": "それで きょうは {学校|がっこう}を {休|やす}ませますので、{先生|せんせい}に よろしく お{伝|つた}え ください。",
+          "vi": "Vì thế hôm nay tôi cho cháu nghỉ học, nhờ chị nhắn lại với thầy giúp."
+        },
+        { "who": "先生", "jp": "わかりました。 どうぞ お{大事|だいじ}に。", "vi": "Tôi hiểu rồi. Chúc cháu mau khỏe." },
+        {
+          "who": "クララ",
+          "jp": "ありがとう ございます。 {失礼|しつれい}いたします。",
+          "vi": "Cảm ơn chị. Tôi xin phép cúp máy."
+        }
+      ]
+    },
+    {
+      "id": "bunkei",
+      "label": "Mẫu câu",
+      "title": "文型 (Mẫu câu)",
+      "audio": "audio/bunkei.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "{課長|かちょう}は {帰|かえ}られました。", "vi": "Tổ trưởng đã về." },
+        { "who": "2", "jp": "{社長|しゃちょう}は お{帰|かえ}りに なりました。", "vi": "Giám đốc đã về." },
+        {
+          "who": "3",
+          "jp": "{部長|ぶちょう}は アメリカへ {出張|しゅっちょう}なさいます。",
+          "vi": "Trưởng phòng sẽ đi công tác Mỹ."
+        },
+        { "who": "4", "jp": "しばらく お{待|ま}ち ください。", "vi": "Xin chờ một lát." }
+      ]
+    },
+    {
+      "id": "reibun",
+      "label": "Ví dụ",
+      "title": "例文 (Ví dụ)",
+      "audio": "audio/reibun.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "この {本|ほん}は {読|よ}まれましたか。……ええ、もう {読|よ}みました。",
+          "vi": "Quyển sách này anh đã đọc chưa ạ? …Vâng, tôi đọc rồi."
+        },
+        {
+          "who": "2",
+          "jp": "{部長|ぶちょう}は どちらですか。……さっき お{出|で}かけに なりました。",
+          "vi": "Trưởng phòng đâu rồi ạ? …Lúc nãy ngài đã ra ngoài."
+        },
+        {
+          "who": "3",
+          "jp": "よく {映画|えいが}を ごらんに なりますか。……そうですね。 たまに {妻|つま}と {見|み}に {行|い}きます。",
+          "vi": "Anh có hay xem phim không ạ? …Ừm, thỉnh thoảng tôi cùng vợ đi xem."
+        },
+        {
+          "who": "4",
+          "jp": "{小川|おがわ}さんの {息子|むすこ}さんが さくら{大学|だいがく}に {合格|ごうかく}したのを ご{存|ぞん}じですか。……いいえ、{知|し}りませんでした。",
+          "vi": "Anh có biết con trai anh Ogawa đỗ đại học Sakura không ạ? …Không, tôi không biết."
+        },
+        {
+          "who": "5",
+          "jp": "お{名前|なまえ}は {何|なん}と おっしゃいますか。……ワットと いいます。",
+          "vi": "Anh tên là gì ạ? …Tôi tên là Watt."
+        },
+        {
+          "who": "6",
+          "jp": "お{仕事|しごと}は {何|なに}を なさって いますか。……{銀行員|ぎんこういん}です。 アップル{銀行|ぎんこう}に {勤|つと}めて います。",
+          "vi": "Anh làm nghề gì ạ? …Tôi là nhân viên ngân hàng, làm ở ngân hàng Apple."
+        },
+        {
+          "who": "7",
+          "jp": "{松本部長|まつもとぶちょう}は いらっしゃいますか。……ええ、こちらの お{部屋|へや}です。 どうぞ お{入|はい}り ください。",
+          "vi": "Trưởng phòng Matsumoto có ở đây không ạ? …Có, ở phòng này. Xin mời vào."
+        }
+      ]
+    },
+    {
+      "id": "a1",
+      "label": "Luyện A1",
+      "title": "練習A 1 (Chia thể tôn kính)",
+      "audio": "audio/a1.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "I-1", "jp": "あいます → あわれます", "vi": "gặp" },
+        { "who": "I-2", "jp": "ききます → きかれます", "vi": "hỏi, nghe" },
+        { "who": "I-3", "jp": "いそぎます → いそがれます", "vi": "vội" },
+        { "who": "I-4", "jp": "はなします → はなされます", "vi": "nói" },
+        { "who": "I-5", "jp": "まちます → またれます", "vi": "đợi" },
+        { "who": "I-6", "jp": "よびます → よばれます", "vi": "gọi" },
+        { "who": "I-7", "jp": "よみます → よまれます", "vi": "đọc" },
+        { "who": "I-8", "jp": "かえります → かえられます", "vi": "về" },
+        { "who": "II-1", "jp": "かけます → かけられます", "vi": "ngồi xuống" },
+        { "who": "II-2", "jp": "でます → でられます", "vi": "ra" },
+        { "who": "II-3", "jp": "おきます → おきられます", "vi": "thức dậy" },
+        { "who": "II-4", "jp": "おります → おりられます", "vi": "xuống" },
+        { "who": "III-1", "jp": "きます → こられます", "vi": "đến" },
+        { "who": "III-2", "jp": "します → されます", "vi": "làm" }
+      ]
+    },
+    {
+      "id": "a2",
+      "label": "Luyện A2",
+      "title": "練習A 2 (V thể tôn kính)",
+      "audio": "audio/a2.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "{伊藤先生|いとうせんせい}は さっき こられました。", "vi": "Thầy Ito lúc nãy đã đến." },
+        { "who": "2", "jp": "{伊藤先生|いとうせんせい}は あしたは やすまれます。", "vi": "Ngày mai thầy Ito sẽ nghỉ." }
+      ]
+    },
+    {
+      "id": "a3",
+      "label": "Luyện A3",
+      "title": "練習A 3 (お V ます に なります)",
+      "audio": "audio/a3.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "{社長|しゃちょう}は お でかけに なりました。", "vi": "Giám đốc đã ra ngoài." },
+        { "who": "2", "jp": "{社長|しゃちょう}は おかえりに なりました。", "vi": "Giám đốc đã về." }
+      ]
+    },
+    {
+      "id": "a4",
+      "label": "Luyện A4",
+      "title": "練習A 4 (Tôn kính ngữ đặc biệt)",
+      "audio": "audio/a4.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "いきます／きます／います → いらっしゃいます", "vi": "đi / đến / ở" },
+        { "who": "2", "jp": "たべます／のみます → めしあがります", "vi": "ăn / uống" },
+        { "who": "3", "jp": "いいます → おっしゃいます", "vi": "nói" },
+        { "who": "4", "jp": "しって います → ごぞんじです", "vi": "biết" },
+        { "who": "5", "jp": "みます → ごらんに なります", "vi": "xem" },
+        { "who": "6", "jp": "します → なさいます", "vi": "làm" },
+        { "who": "7", "jp": "くれます → くださいます", "vi": "cho (tôi)" }
+      ]
+    },
+    {
+      "id": "a5",
+      "label": "Luyện A5",
+      "title": "練習A 5 (Tôn kính ngữ đặc biệt trong câu)",
+      "audio": "audio/a5.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "{社長|しゃちょう}は {会議室|かいぎしつ}に いらっしゃいます。",
+          "vi": "Giám đốc đang ở phòng họp."
+        },
+        { "who": "2", "jp": "{社長|しゃちょう}は ゴルフを なさいます。", "vi": "Giám đốc chơi golf." }
+      ]
+    },
+    {
+      "id": "a6",
+      "label": "Luyện A6",
+      "title": "練習A 6 (お／ご 〜 ください)",
+      "audio": "audio/a6.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "お かけ ください。", "vi": "Xin mời ngồi." },
+        { "who": "2", "jp": "お はいり ください。", "vi": "Xin mời vào." },
+        { "who": "3", "jp": "ご ちゅうい ください。", "vi": "Xin chú ý." },
+        { "who": "4", "jp": "ご れんらく ください。", "vi": "Xin liên lạc." }
+      ]
+    }
+  ]
+}

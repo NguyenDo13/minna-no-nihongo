@@ -1,0 +1,110 @@
+{
+  "groups": {
+    "kh": { "name": "Danh từ & từ khác", "hue": 40 },
+    "hc": { "name": "Mẫu câu giao tiếp", "hue": 290 },
+    "ho": { "name": "Họ người Nhật", "hue": 170 }
+  },
+  "words": [
+    { "g": "kh", "kana": "これ", "kanji": "", "vi": "cái này, đây (vật ở gần người nói)" },
+    { "g": "kh", "kana": "それ", "kanji": "", "vi": "cái đó, đó (vật ở gần người nghe)" },
+    {
+      "g": "kh",
+      "kana": "あれ",
+      "kanji": "",
+      "vi": "cái kia, kia (vật ở xa cả người nói và người nghe)"
+    },
+    { "g": "kh", "kana": "この ～", "kanji": "", "vi": "～ này (gần người nói)" },
+    { "g": "kh", "kana": "その ～", "kanji": "", "vi": "～ đó (gần người nghe)" },
+    { "g": "kh", "kana": "あの ～", "kanji": "", "vi": "～ kia (xa cả người nói và người nghe)" },
+    { "g": "kh", "kana": "ほん", "kanji": "本", "vi": "sách" },
+    { "g": "kh", "kana": "じしょ", "kanji": "辞書", "vi": "từ điển" },
+    { "g": "kh", "kana": "ざっし", "kanji": "雑誌", "vi": "tạp chí" },
+    { "g": "kh", "kana": "しんぶん", "kanji": "新聞", "vi": "báo" },
+    { "g": "kh", "kana": "ノート", "kanji": "", "vi": "vở" },
+    { "g": "kh", "kana": "てちょう", "kanji": "手帳", "vi": "sổ tay" },
+    { "g": "kh", "kana": "めいし", "kanji": "名刺", "vi": "danh thiếp" },
+    { "g": "kh", "kana": "カード", "kanji": "", "vi": "thẻ (tín dụng), các, cạc" },
+    { "g": "kh", "kana": "えんぴつ", "kanji": "鉛筆", "vi": "bút chì" },
+    { "g": "kh", "kana": "ボールペン", "kanji": "", "vi": "bút bi" },
+    { "g": "kh", "kana": "シャープペンシル", "kanji": "", "vi": "bút chì kim, bút chì bấm" },
+    { "g": "kh", "kana": "かぎ", "kanji": "", "vi": "chìa khóa" },
+    { "g": "kh", "kana": "とけい", "kanji": "時計", "vi": "đồng hồ" },
+    { "g": "kh", "kana": "かさ", "kanji": "傘", "vi": "ô, dù" },
+    { "g": "kh", "kana": "かばん", "kanji": "", "vi": "cặp sách, túi sách" },
+    { "g": "kh", "kana": "CD", "kanji": "", "vi": "đĩa CD" },
+    { "g": "kh", "kana": "テレビ", "kanji": "", "vi": "tivi" },
+    { "g": "kh", "kana": "ラジオ", "kanji": "", "vi": "radio" },
+    { "g": "kh", "kana": "カメラ", "kanji": "", "vi": "máy ảnh" },
+    { "g": "kh", "kana": "コンピューター", "kanji": "", "vi": "máy vi tính" },
+    { "g": "kh", "kana": "くるま", "kanji": "車", "vi": "ô tô, xe hơi" },
+    { "g": "kh", "kana": "つくえ", "kanji": "机", "vi": "bàn" },
+    { "g": "kh", "kana": "いす", "kanji": "", "vi": "ghế" },
+    { "g": "kh", "kana": "チョコレート", "kanji": "", "vi": "sôcôla" },
+    { "g": "kh", "kana": "コーヒー", "kanji": "", "vi": "cà phê" },
+    {
+      "g": "kh",
+      "kana": "[お]みやげ",
+      "kanji": "[お]土産",
+      "vi": "quà (mua khi đi xa về hoặc mang đi khi thăm nhà người nào đó)"
+    },
+    { "g": "kh", "kana": "えいご", "kanji": "英語", "vi": "tiếng Anh" },
+    { "g": "kh", "kana": "にほんご", "kanji": "日本語", "vi": "tiếng Nhật" },
+    { "g": "kh", "kana": "～ご", "kanji": "～語", "vi": "tiếng ～" },
+    { "g": "kh", "kana": "なん", "kanji": "何", "vi": "gì, cái gì" },
+    { "g": "kh", "kana": "そう", "kanji": "", "vi": "vậy" },
+    {
+      "g": "hc",
+      "kana": "あのう",
+      "kanji": "",
+      "vi": "à, ờ... (dùng để biểu thị sự ngại ngùng, do dự)"
+    },
+    {
+      "g": "hc",
+      "kana": "えっ",
+      "kanji": "",
+      "vi": "Hả? (dùng khi nghe một điều gì không mong muốn)"
+    },
+    { "g": "hc", "kana": "どうぞ", "kanji": "", "vi": "Xin mời. (dùng khi mời ai đó cái gì)" },
+    {
+      "g": "hc",
+      "kana": "[どうも] ありがとう [ございます]",
+      "kanji": "",
+      "vi": "Xin chân thành cám ơn, xin cám ơn rất nhiều."
+    },
+    { "g": "hc", "kana": "そうですか", "kanji": "", "vi": "Thế à." },
+    { "g": "hc", "kana": "ちがいます", "kanji": "違います", "vi": "Không phải, không đúng, sai rồi." },
+    { "g": "hc", "kana": "あ", "kanji": "", "vi": "Ôi! (dùng khi nhận ra điều gì)" },
+    {
+      "g": "hc",
+      "kana": "これから おせわに なります",
+      "kanji": "これから お世話に なります",
+      "vi": "Từ nay tôi rất mong được sự giúp đỡ của anh/chị."
+    },
+    {
+      "g": "hc",
+      "kana": "こちらこそ [どうぞ] よろしく [おねがいします]",
+      "kanji": "こちらこそ [どうぞ] よろしく [お願いします]",
+      "vi": "Chính tôi mới là người mong được sự giúp đỡ của anh/chị. (đáp lại câu [どうぞ] よろしく [おねがいします]。)"
+    },
+    { "g": "ho", "kana": "さとう", "kanji": "佐藤", "vi": "họ 佐藤 (hạng 1)" },
+    { "g": "ho", "kana": "すずき", "kanji": "鈴木", "vi": "họ 鈴木 (hạng 2)" },
+    { "g": "ho", "kana": "たかはし", "kanji": "高橋", "vi": "họ 高橋 (hạng 3)" },
+    { "g": "ho", "kana": "たなか", "kanji": "田中", "vi": "họ 田中 (hạng 4)" },
+    { "g": "ho", "kana": "わたなべ", "kanji": "渡辺", "vi": "họ 渡辺 (hạng 5)" },
+    { "g": "ho", "kana": "いとう", "kanji": "伊藤", "vi": "họ 伊藤 (hạng 6)" },
+    { "g": "ho", "kana": "やまもと", "kanji": "山本", "vi": "họ 山本 (hạng 7)" },
+    { "g": "ho", "kana": "なかむら", "kanji": "中村", "vi": "họ 中村 (hạng 8)" },
+    { "g": "ho", "kana": "こばやし", "kanji": "小林", "vi": "họ 小林 (hạng 9)" },
+    { "g": "ho", "kana": "かとう", "kanji": "加藤", "vi": "họ 加藤 (hạng 10)" },
+    { "g": "ho", "kana": "よしだ", "kanji": "吉田", "vi": "họ 吉田 (hạng 11)" },
+    { "g": "ho", "kana": "やまだ", "kanji": "山田", "vi": "họ 山田 (hạng 12)" },
+    { "g": "ho", "kana": "ささき", "kanji": "佐々木", "vi": "họ 佐々木 (hạng 13)" },
+    { "g": "ho", "kana": "さいとう", "kanji": "斎藤", "vi": "họ 斎藤 (hạng 14)" },
+    { "g": "ho", "kana": "やまぐち", "kanji": "山口", "vi": "họ 山口 (hạng 15)" },
+    { "g": "ho", "kana": "まつもと", "kanji": "松本", "vi": "họ 松本 (hạng 16)" },
+    { "g": "ho", "kana": "いのうえ", "kanji": "井上", "vi": "họ 井上 (hạng 17)" },
+    { "g": "ho", "kana": "きむら", "kanji": "木村", "vi": "họ 木村 (hạng 18)" },
+    { "g": "ho", "kana": "はやし", "kanji": "林", "vi": "họ 林 (hạng 19)" },
+    { "g": "ho", "kana": "しみず", "kanji": "清水", "vi": "họ 清水 (hạng 20)" }
+  ]
+}

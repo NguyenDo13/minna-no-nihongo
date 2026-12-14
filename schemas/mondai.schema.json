@@ -30,7 +30,8 @@
             "description": "Ví dụ: 問題1, 練習B"
           },
           "instruction": {
-            "type": "string"
+            "type": "string",
+            "description": "Hướng dẫn / ví dụ. Có furigana {漢字|かな}, xuống dòng bằng \\n"
           },
           "audio": {
             "type": "string",
@@ -41,8 +42,7 @@
             "items": {
               "type": "object",
               "required": [
-                "q",
-                "answer"
+                "q"
               ],
               "properties": {
                 "q": {
@@ -75,6 +75,14 @@
                 },
                 "why": {
                   "type": "string"
+                },
+                "open": {
+                  "type": "boolean",
+                  "description": "Câu hỏi mở: người học tự viết, không chấm điểm, có thể xem đáp án mẫu"
+                },
+                "sample": {
+                  "type": "string",
+                  "description": "Đáp án mẫu cho câu hỏi mở (furigana {漢字|かな})"
                 }
               }
             }
@@ -102,6 +110,10 @@
                 }
               }
             }
+          },
+          "passage": {
+            "type": "string",
+            "description": "Bài đọc đi kèm (furigana {漢字|かな}, xuống dòng bằng \\n)"
           }
         }
       }

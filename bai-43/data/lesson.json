@@ -1,0 +1,11 @@
+{
+  "n": 43,
+  "total": 50,
+  "series": "Minna no Nihongo Sơ cấp",
+  "title": "第43課",
+  "sub": "Đoán vẻ bề ngoài và dấu hiệu sắp xảy ra bằng 〜そうです, đi làm việc rồi về bằng 〜て きます, và nhờ vả bằng 〜て くれませんか.",
+  "video": { "youtube": "https://www.youtube.com/watch?v=6bpiS9vkN6E" },
+  "extra": [
+    { "id": "tc", "label": "Tính cách & tính chất", "file": "extra-tc.html" }
+  ]
+}

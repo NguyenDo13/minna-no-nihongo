@@ -1,0 +1,12 @@
+{
+  "n": 26,
+  "total": 50,
+  "series": "Minna no Nihongo Sơ cấp",
+  "title": "第26課",
+  "sub": "Hỏi và nêu lý do bằng 〜んです, nhờ vả bằng 〜て いただけませんか, xin lời khuyên bằng 〜たら いいですか. Có thêm tài liệu Kaiwa N4 · Buổi 1 (自己紹介 & 依頼).",
+  "video": { "youtube": "https://www.youtube.com/watch?v=Bofc2RvFxpg" },
+  "extra": [
+    { "id": "rg", "label": "Cách đổ rác", "file": "extra-rg.html" },
+    { "id": "kn", "label": "Kaiwa N4 · Buổi 1", "file": "extra-kn.html" }
+  ]
+}

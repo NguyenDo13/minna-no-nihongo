@@ -1,0 +1,11 @@
+{
+  "n": 50,
+  "total": 50,
+  "series": "Minna no Nihongo Sơ cấp",
+  "title": "第50課",
+  "sub": "Học khiêm nhường ngữ: お／ご 〜 します, các động từ đặc biệt (伺います, 参ります, 申します, いたします…) và cách nói lịch sự về hành vi của mình.",
+  "video": { "youtube": "https://www.youtube.com/watch?v=rQ8VKSF9Qng" },
+  "extra": [
+    { "id": "pb", "label": "Phong bì & bưu thiếp", "file": "extra-pb.html" }
+  ]
+}

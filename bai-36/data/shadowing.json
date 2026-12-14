@@ -1,0 +1,224 @@
+{
+  "tabs": [
+    {
+      "id": "kaiwa",
+      "label": "Hội thoại",
+      "title": "毎日 運動するように して います (Tôi cố gắng vận động mỗi ngày)",
+      "audio": "audio/kaiwa.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "アナウンサー",
+          "jp": "{皆|みな}さん、こんにちは。 きょうの お{客様|きゃくさま}は ことし 80{歳|さい}の {小川|おがわ}よねさんです。",
+          "vi": "Xin chào quý vị. Khách mời hôm nay là bà Ogawa Yone, năm nay 80 tuổi."
+        },
+        { "who": "小川よね", "jp": "こんにちは。", "vi": "Xin chào." },
+        {
+          "who": "アナウンサー",
+          "jp": "お{元気|げんき}ですね。 {何|なに}か {特別|とくべつ}な ことを して いらっしゃいますか。",
+          "vi": "Bà khỏe quá nhỉ. Bà có làm điều gì đặc biệt không ạ?"
+        },
+        {
+          "who": "小川よね",
+          "jp": "{毎日|まいにち} {運動|うんどう}するように して います。",
+          "vi": "Tôi cố gắng vận động mỗi ngày."
+        },
+        { "who": "アナウンサー", "jp": "どんな {運動|うんどう}ですか。", "vi": "Là vận động như thế nào ạ?" },
+        {
+          "who": "小川よね",
+          "jp": "ダンスとか、{水泳|すいえい}とか……。 {最近|さいきん} 500メートル {泳|およ}げるように なりました。",
+          "vi": "Nhảy múa hay bơi lội… Gần đây tôi đã bơi được 500 mét."
+        },
+        { "who": "アナウンサー", "jp": "すごいですね。 {食|た}べ{物|もの}は?", "vi": "Giỏi quá. Còn đồ ăn thì sao ạ?" },
+        {
+          "who": "小川よね",
+          "jp": "{何|なん}でも {食|た}べますが、{特|とく}に {魚|さかな}が {好|す}きです。 {毎日|まいにち} {違|ちが}う {料理|りょうり}を {作|つく}るように して います。",
+          "vi": "Món gì tôi cũng ăn, nhưng đặc biệt thích cá. Tôi cố gắng nấu món khác nhau mỗi ngày."
+        },
+        {
+          "who": "アナウンサー",
+          "jp": "{頭|あたま}と {体|からだ}を よく {使|つか}って いらっしゃるんですね。",
+          "vi": "Bà dùng cả đầu óc lẫn cơ thể nhiều nhỉ."
+        },
+        {
+          "who": "小川よね",
+          "jp": "ええ。 {来年|らいねん} フランスへ {行|い}きたいと {思|おも}って います。 それで フランス{語|ご}の {勉強|べんきょう}も {始|はじ}めました。",
+          "vi": "Vâng. Sang năm tôi định đi Pháp. Vì vậy tôi cũng bắt đầu học tiếng Pháp."
+        },
+        {
+          "who": "アナウンサー",
+          "jp": "{何|なん}でも チャレンジする {気持|きも}ちが {大切|たいせつ}なんですね。 {楽|たの}しい お{話|はなし}、どうも ありがとう ございました。",
+          "vi": "Có tâm thế thử sức mọi thứ là quan trọng nhỉ. Cảm ơn bà về câu chuyện thú vị."
+        }
+      ]
+    },
+    {
+      "id": "bunkei",
+      "label": "Mẫu câu",
+      "title": "文型 (Mẫu câu)",
+      "audio": "audio/bunkei.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "{速|はや}く {泳|およ}げるように、{毎日|まいにち} {練習|れんしゅう}して います。",
+          "vi": "Hằng ngày tôi luyện tập để có thể bơi nhanh."
+        },
+        {
+          "who": "2",
+          "jp": "やっと {自転車|じてんしゃ}に {乗|の}れるように なりました。",
+          "vi": "Cuối cùng thì tôi đã đi được xe đạp."
+        },
+        {
+          "who": "3",
+          "jp": "{毎日|まいにち} {日記|にっき}を {書|か}くように して います。",
+          "vi": "Hằng ngày tôi cố gắng viết nhật ký."
+        }
+      ]
+    },
+    {
+      "id": "reibun",
+      "label": "Ví dụ",
+      "title": "例文 (Ví dụ)",
+      "audio": "audio/reibun.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "それは {電子辞書|でんしじしょ}ですか。……ええ。 {知|し}らない ことばが あったら、すぐ {調|しら}べられるように、{持|も}って いるんです。",
+          "vi": "Đó là từ điển điện tử à? …Vâng. Tôi mang theo để nếu có từ nào không biết thì có thể tra ngay."
+        },
+        {
+          "who": "2",
+          "jp": "カレンダーの {赤|あか}い {丸|まる}は どういう {意味|いみ}ですか。……ごみの {日|ひ}です。 {忘|わす}れないように、{付|つ}けて あるんです。",
+          "vi": "Dấu tròn đỏ trên lịch có nghĩa là gì? …Là ngày đổ rác. Tôi đánh dấu để không quên."
+        },
+        {
+          "who": "3",
+          "jp": "もう {日本|にほん}の {食|た}べ{物|もの}に {慣|な}れましたか。……はい。 {初|はじ}めは {食|た}べられませんでしたが、{今|いま}は {何|なん}でも {食|た}べられるように なりました。",
+          "vi": "Anh/chị đã quen đồ ăn Nhật chưa? …Rồi. Lúc đầu tôi không ăn được, nhưng giờ thì món gì cũng ăn được."
+        },
+        {
+          "who": "4",
+          "jp": "ショパンの {曲|きょく}が {弾|ひ}けるように なりましたか。……いいえ、まだ {弾|ひ}けません。 {早|はや}く {弾|ひ}けるように なりたいです。",
+          "vi": "Anh/chị đã đánh được bản nhạc của Chopin chưa? …Chưa, tôi vẫn chưa đánh được. Tôi muốn sớm đánh được."
+        },
+        {
+          "who": "5",
+          "jp": "{新|あたら}しい {道|みち}が できましたね。……ええ。 {夫|おっと}の {田舎|いなか}まで 4{時間|じかん}で {帰|かえ}れるように なりました。",
+          "vi": "Đã có con đường mới rồi nhỉ. …Vâng. Giờ tôi có thể về quê chồng chỉ mất 4 tiếng."
+        },
+        {
+          "who": "6",
+          "jp": "{甘|あま}い {物|もの}は {食|た}べないんですか。……ええ。 できるだけ {食|た}べないように して いるんです。",
+          "vi": "Anh/chị không ăn đồ ngọt à? …Vâng. Tôi cố gắng hết sức để không ăn."
+        },
+        {
+          "who": "7",
+          "jp": "{試験|しけん}は 9{時|じ}からです。 {絶対|ぜったい}に {遅|おく}れないように して ください。 {遅|おく}れたら、{入|はい}れませんから。……はい、わかりました。",
+          "vi": "Kỳ thi bắt đầu từ 9 giờ. Nhất định đừng đến muộn nhé. Vì nếu muộn thì sẽ không được vào. …Vâng, tôi hiểu rồi."
+        }
+      ]
+    },
+    {
+      "id": "a1",
+      "label": "Luyện A1",
+      "title": "練習A 1 (〜ように、〜: mục đích)",
+      "audio": "audio/a1.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "{日本語|にほんご}が はなせるように、{毎日|まいにち} {練習|れんしゅう}します。",
+          "vi": "Hằng ngày tôi luyện tập để có thể nói được tiếng Nhật."
+        },
+        {
+          "who": "2",
+          "jp": "{会議|かいぎ}に まに あうように、タクシーで {行|い}きます。",
+          "vi": "Tôi đi bằng taxi để kịp cuộc họp."
+        },
+        {
+          "who": "3",
+          "jp": "ラッシュに あわないように、{早|はや}く うちを {出|で}ます。",
+          "vi": "Tôi ra khỏi nhà sớm để không bị kẹt xe."
+        },
+        {
+          "who": "4",
+          "jp": "{子|こ}どもが さわらないように、はさみを しまって おきます。",
+          "vi": "Tôi cất kéo đi để trẻ con không đụng vào."
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "label": "Luyện A2",
+      "title": "練習A 2 (〜ように なりました)",
+      "audio": "audio/a2.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "テレビの {日本語|にほんご}が かなり わかるように なりました。",
+          "vi": "Tôi đã hiểu khá nhiều tiếng Nhật trên tivi."
+        },
+        {
+          "who": "2",
+          "jp": "{日本語|にほんご}で {自分|じぶん}の {意見|いけん}が いえるように なりました。",
+          "vi": "Tôi đã có thể nói ý kiến của mình bằng tiếng Nhật."
+        },
+        {
+          "who": "3",
+          "jp": "インターネットで {何|なん}でも しらべられるように なりました。",
+          "vi": "Tôi đã có thể tra cứu mọi thứ trên Internet."
+        },
+        {
+          "who": "4",
+          "jp": "コンビニで いろいろな ことが できるように なりました。",
+          "vi": "Ở cửa hàng tiện lợi, giờ có thể làm được nhiều việc."
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "label": "Luyện A3",
+      "title": "練習A 3 (〜ように して います)",
+      "audio": "audio/a3.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "できるだけ 10{時|じ}までに うちへ かえるように して います。",
+          "vi": "Tôi cố gắng về nhà trước 10 giờ."
+        },
+        { "who": "2", "jp": "できるだけ {子|こ}どもと あそぶように して います。", "vi": "Tôi cố gắng chơi với con." },
+        {
+          "who": "3",
+          "jp": "できるだけ スポーツクラブは やすまないように して います。",
+          "vi": "Tôi cố gắng không nghỉ câu lạc bộ thể thao."
+        },
+        { "who": "4", "jp": "できるだけ ざんぎょうしないように して います。", "vi": "Tôi cố gắng không làm thêm giờ." }
+      ]
+    },
+    {
+      "id": "a4",
+      "label": "Luyện A4",
+      "title": "練習A 4 (〜ように して ください)",
+      "audio": "audio/a4.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "もっと {野菜|やさい}を たべるように して ください。", "vi": "Hãy cố gắng ăn rau nhiều hơn." },
+        {
+          "who": "2",
+          "jp": "{休|やす}む ときは、{必|かなら}ず れんらくするように して ください。",
+          "vi": "Khi nghỉ, hãy nhớ nhất định phải liên lạc."
+        },
+        {
+          "who": "3",
+          "jp": "{絶対|ぜったい}に パスポートを なくさないように して ください。",
+          "vi": "Tuyệt đối đừng đánh mất hộ chiếu."
+        },
+        { "who": "4", "jp": "{時間|じかん}を まちがえないように して ください。", "vi": "Hãy cố gắng đừng nhầm giờ." }
+      ]
+    }
+  ]
+}

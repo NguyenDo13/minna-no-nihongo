@@ -1,0 +1,11 @@
+{
+  "n": 28,
+  "total": 50,
+  "series": "Minna no Nihongo Sơ cấp",
+  "title": "第28課",
+  "sub": "Nói hai hành động đồng thời bằng 〜ながら, thói quen bằng 〜て います, liệt kê và nêu lý do bằng 〜し、〜し, và nối kết quả bằng それで.",
+  "video": { "youtube": "https://www.youtube.com/watch?v=0laezztlrR8" },
+  "extra": [
+    { "id": "nh", "label": "Thuê nhà", "file": "extra-nh.html" }
+  ]
+}

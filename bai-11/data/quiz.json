@@ -1,0 +1,38 @@
+[
+  {
+    "q": "りんごを 4( ) 買いました。(Tôi đã mua 4 quả táo.)",
+    "choices": ["人", "台", "枚", "つ"],
+    "answer": 3,
+    "why": "Đồ vật nói chung đếm từ 1 đến 10 bằng ひとつ, ふたつ… (4つ)."
+  },
+  {
+    "q": "外国人の 学生が 2( ) います。(Có hai sinh viên người nước ngoài.)",
+    "choices": ["人", "つ", "台", "枚"],
+    "answer": 0,
+    "why": "Người đếm bằng 〜人 (2人 = ふたり)."
+  },
+  {
+    "q": "みかんを ( ) 買いましたか。……8つ 買いました。",
+    "choices": ["何人", "何台", "いくつ", "何枚"],
+    "answer": 2,
+    "why": "Hỏi số lượng vật đếm bằng つ thì dùng いくつ."
+  },
+  {
+    "q": "大阪から 東京まで ( ) かかりますか。……2時間半 かかります。",
+    "choices": ["いくつ", "どのくらい", "いくら", "どこ"],
+    "answer": 1,
+    "why": "Hỏi độ dài thời gian dùng どのくらい."
+  },
+  {
+    "q": "1か月( ) 2回 映画を 見ます。(Một tháng tôi xem phim 2 lần.)",
+    "choices": ["に", "で", "を", "と"],
+    "answer": 0,
+    "why": "Tần suất: [khoảng thời gian] に 〜回."
+  },
+  {
+    "q": "休みは 日曜日( )です。(Ngày nghỉ chỉ có chủ nhật.)",
+    "choices": ["から", "まで", "だけ", "とか"],
+    "answer": 2,
+    "why": "だけ biểu thị 'chỉ ～', không có cái khác."
+  }
+]

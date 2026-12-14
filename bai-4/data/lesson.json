@@ -1,0 +1,10 @@
+{
+  "n": 4,
+  "total": 50,
+  "series": "Minna no Nihongo Sơ cấp",
+  "title": "第4課",
+  "sub": "Giờ giấc, động từ ます (hiện tại/quá khứ), に chỉ thời gian, 〜から〜まで, と và 〜ね",
+  "extra": [
+    { "id": "dp", "label": "Điện thoại & thư tín", "file": "extra-dp.html" }
+  ]
+}

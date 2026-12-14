@@ -1,0 +1,11 @@
+{
+  "n": 2,
+  "total": 50,
+  "series": "Minna no Nihongo Sơ cấp",
+  "title": "第2課",
+  "sub": "これ／それ／あれ, この／その／あの, そうです, 〜か、〜か và の thay thế danh từ",
+  "video": { "youtube": "https://www.youtube.com/watch?v=8GaOeIUHvfc" },
+  "extra": [
+    { "id": "ho", "label": "Họ người Nhật", "file": "extra-ho.html" }
+  ]
+}

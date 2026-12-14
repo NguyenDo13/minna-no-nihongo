@@ -1,0 +1,66 @@
+{
+  "groups": {
+    "dt": { "name": "Động từ", "hue": 215 },
+    "tm": { "name": "Cách nói thân mật", "hue": 20 },
+    "kh": { "name": "Danh từ & từ khác", "hue": 40 },
+    "hc": { "name": "Mẫu câu giao tiếp", "hue": 290 },
+    "xh": { "name": "Cách xưng hô", "hue": 170 }
+  },
+  "words": [
+    { "g": "dt", "kana": "いります", "kanji": "要ります", "vi": "cần [thị thực/visa]: ビザが いります (I)" },
+    { "g": "dt", "kana": "しらべます", "kanji": "調べます", "vi": "tìm hiểu, kiểm tra, điều tra (II)" },
+    { "g": "dt", "kana": "しゅうりします", "kanji": "修理します", "vi": "sửa chữa, tu sửa (III)" },
+    {
+      "g": "tm",
+      "kana": "ぼく",
+      "kanji": "僕",
+      "vi": "tôi, tớ (cách xưng thân mật của わたし được dùng bởi nam giới)"
+    },
+    {
+      "g": "tm",
+      "kana": "きみ",
+      "kanji": "君",
+      "vi": "cậu, bạn (cách nói thân mật của あなた được dùng cho người ngang hàng hoặc ít tuổi hơn)"
+    },
+    {
+      "g": "tm",
+      "kana": "～くん",
+      "kanji": "～君",
+      "vi": "anh ～, cậu ～ (cách nói thân mật của ～さん được dùng cho người ngang hàng hoặc ít tuổi hơn; thường được dùng sau tên bé trai)"
+    },
+    { "g": "tm", "kana": "うん", "kanji": "", "vi": "ừ (cách nói thân mật của はい)" },
+    { "g": "tm", "kana": "ううん", "kanji": "", "vi": "không (cách nói thân mật của いいえ)" },
+    { "g": "tm", "kana": "こっち", "kanji": "", "vi": "phía này, chỗ này (cách nói thân mật của こちら)" },
+    { "g": "tm", "kana": "そっち", "kanji": "", "vi": "phía đó, chỗ đó (cách nói thân mật của そちら)" },
+    { "g": "tm", "kana": "あっち", "kanji": "", "vi": "phía kia, chỗ kia (cách nói thân mật của あちら)" },
+    {
+      "g": "tm",
+      "kana": "どっち",
+      "kanji": "",
+      "vi": "cái nào (giữa hai cái), phía nào, đâu (cách nói thân mật của どちら)"
+    },
+    { "g": "tm", "kana": "～けど", "kanji": "", "vi": "～, nhưng (cách nói thân mật của が)" },
+    { "g": "kh", "kana": "ことば", "kanji": "", "vi": "từ, tiếng" },
+    {
+      "g": "kh",
+      "kana": "きもの",
+      "kanji": "着物",
+      "vi": "kimono (trang phục truyền thống của Nhật Bản)"
+    },
+    { "g": "kh", "kana": "ビザ", "kanji": "", "vi": "thị thực, visa" },
+    { "g": "kh", "kana": "はじめ", "kanji": "初め", "vi": "ban đầu, đầu tiên" },
+    { "g": "kh", "kana": "おわり", "kanji": "終わり", "vi": "kết thúc, hết phim" },
+    { "g": "kh", "kana": "みんなで", "kanji": "", "vi": "mọi người cùng" },
+    { "g": "kh", "kana": "いろいろ", "kanji": "", "vi": "nhiều thứ" },
+    { "g": "hc", "kana": "おなかが いっぱいです。", "kanji": "", "vi": "(Tôi) no rồi" },
+    { "g": "hc", "kana": "よかったら", "kanji": "", "vi": "nếu anh/chị thích thì" },
+    { "g": "xh", "kana": "おにいちゃん", "kanji": "お兄ちゃん", "vi": "anh trai" },
+    { "g": "xh", "kana": "おねえちゃん", "kanji": "お姉ちゃん", "vi": "chị gái" },
+    { "g": "xh", "kana": "おかあさん", "kanji": "", "vi": "mẹ" },
+    { "g": "xh", "kana": "ママ", "kanji": "", "vi": "mama" },
+    { "g": "xh", "kana": "おとうさん", "kanji": "", "vi": "bố" },
+    { "g": "xh", "kana": "パパ", "kanji": "", "vi": "papa" },
+    { "g": "xh", "kana": "おきゃくさま", "kanji": "お客様", "vi": "quý khách, quý ông, quý bà" },
+    { "g": "xh", "kana": "せんせい", "kanji": "先生", "vi": "thầy (cách bệnh nhân gọi bác sĩ)" }
+  ]
+}

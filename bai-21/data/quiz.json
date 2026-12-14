@@ -1,0 +1,38 @@
+[
+  {
+    "q": "あした 雨が ( )と 思います。(Tôi nghĩ ngày mai trời sẽ mưa.)",
+    "choices": ["降ります", "降る", "降った", "降って"],
+    "answer": 1,
+    "why": "Trước と 思います dùng thể thông thường: 降る."
+  },
+  {
+    "q": "ミラーさんは この ニュースを 知って いますか。……いいえ、( )と 思います。",
+    "choices": ["知りません", "知って いません", "知らなかった", "知らない"],
+    "answer": 3,
+    "why": "Nội dung phủ định: chuyển phần trước と sang thể phủ định thông thường: 知らない."
+  },
+  {
+    "q": "新しい 空港( ) どう 思いますか。(Anh/Chị nghĩ thế nào về sân bay mới?)",
+    "choices": ["について", "を", "に", "が"],
+    "answer": 0,
+    "why": "Hỏi ý kiến: 〜に ついて どう 思いますか (không dùng を sau どう)."
+  },
+  {
+    "q": "父( ) 留学したいと 言いました。(Tôi đã nói với bố là tôi muốn đi du học.)",
+    "choices": ["を", "で", "に", "が"],
+    "answer": 2,
+    "why": "Đối tượng của phát ngôn dùng trợ từ に."
+  },
+  {
+    "q": "北海道は 寒かった( )？(Hokkaido chắc là lạnh, phải không?)",
+    "choices": ["だでしょう", "でしょう", "でしょうです", "ますでしょう"],
+    "answer": 1,
+    "why": "でしょう đứng sau thể thông thường (寒かった); với Aな／N thì bỏ だ."
+  },
+  {
+    "q": "東京で サッカーの 試合( ) あります。(Có trận bóng đá ở Tokyo.)",
+    "choices": ["を", "に", "で", "が"],
+    "answer": 3,
+    "why": "N₁ で N₂ が あります: N₂ là sự kiện, được tổ chức/diễn ra."
+  }
+]

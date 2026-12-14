@@ -1,0 +1,118 @@
+{
+  "groups": {
+    "kh": { "name": "Danh từ & từ khác", "hue": 40 },
+    "hc": { "name": "Mẫu câu giao tiếp", "hue": 290 },
+    "dd": { "name": "Tên riêng & địa danh", "hue": 330 },
+    "bh": { "name": "Cửa hàng bách hóa", "hue": 170 }
+  },
+  "words": [
+    { "g": "kh", "kana": "ここ", "kanji": "", "vi": "chỗ này, đằng này, đây (gần người nói)" },
+    { "g": "kh", "kana": "そこ", "kanji": "", "vi": "chỗ đó, đó (gần người nghe)" },
+    {
+      "g": "kh",
+      "kana": "あそこ",
+      "kanji": "",
+      "vi": "chỗ kia, đằng kia, kia (xa cả người nói và người nghe)"
+    },
+    { "g": "kh", "kana": "どこ", "kanji": "", "vi": "chỗ nào, đâu" },
+    {
+      "g": "kh",
+      "kana": "こちら",
+      "kanji": "",
+      "vi": "phía này, đằng này, chỗ này, đây (cách nói lịch sự của ここ)"
+    },
+    {
+      "g": "kh",
+      "kana": "そちら",
+      "kanji": "",
+      "vi": "phía đó, đằng đó, chỗ đó, đó (cách nói lịch sự của そこ)"
+    },
+    {
+      "g": "kh",
+      "kana": "あちら",
+      "kanji": "",
+      "vi": "phía kia, đằng kia, chỗ kia, kia (cách nói lịch sự của あそこ)"
+    },
+    {
+      "g": "kh",
+      "kana": "どちら",
+      "kanji": "",
+      "vi": "phía nào, đằng nào, chỗ nào, đâu (cách nói lịch sự của どこ)"
+    },
+    { "g": "kh", "kana": "きょうしつ", "kanji": "教室", "vi": "lớp học, phòng học" },
+    { "g": "kh", "kana": "しょくどう", "kanji": "食堂", "vi": "nhà ăn" },
+    { "g": "kh", "kana": "じむしょ", "kanji": "事務所", "vi": "văn phòng" },
+    { "g": "kh", "kana": "かいぎしつ", "kanji": "会議室", "vi": "phòng họp" },
+    { "g": "kh", "kana": "うけつけ", "kanji": "受付", "vi": "quầy lễ tân, phòng thường trực" },
+    { "g": "kh", "kana": "ロビー", "kanji": "", "vi": "hành lang, đại sảnh" },
+    { "g": "kh", "kana": "へや", "kanji": "部屋", "vi": "căn phòng" },
+    {
+      "g": "kh",
+      "kana": "トイレ",
+      "kanji": "お手洗い",
+      "vi": "toa-lét, nhà vệ sinh, phòng vệ sinh (cũng gọi là おてあらい)"
+    },
+    { "g": "kh", "kana": "かいだん", "kanji": "階段", "vi": "cầu thang" },
+    { "g": "kh", "kana": "エレベーター", "kanji": "", "vi": "thang máy" },
+    { "g": "kh", "kana": "エスカレーター", "kanji": "", "vi": "thang cuốn" },
+    { "g": "kh", "kana": "じどうはんばいき", "kanji": "自動販売機", "vi": "máy bán hàng tự động" },
+    { "g": "kh", "kana": "でんわ", "kanji": "電話", "vi": "điện thoại" },
+    { "g": "kh", "kana": "[お]くに", "kanji": "[お]国", "vi": "nước (của bạn/anh/chị)" },
+    { "g": "kh", "kana": "かいしゃ", "kanji": "会社", "vi": "công ty" },
+    { "g": "kh", "kana": "うち", "kanji": "", "vi": "nhà" },
+    { "g": "kh", "kana": "くつ", "kanji": "靴", "vi": "giày" },
+    { "g": "kh", "kana": "ネクタイ", "kanji": "", "vi": "cà vạt" },
+    { "g": "kh", "kana": "ワイン", "kanji": "", "vi": "rượu vang" },
+    { "g": "kh", "kana": "うりば", "kanji": "売り場", "vi": "quầy bán (trong một bách hóa, v.v.)" },
+    { "g": "kh", "kana": "ちか", "kanji": "地下", "vi": "tầng hầm, dưới mặt đất" },
+    { "g": "kh", "kana": "～かい[～がい]", "kanji": "～階", "vi": "tầng thứ ～" },
+    { "g": "kh", "kana": "なんがい", "kanji": "何階", "vi": "tầng mấy" },
+    { "g": "kh", "kana": "～えん", "kanji": "～円", "vi": "～ yên" },
+    { "g": "kh", "kana": "いくら", "kanji": "", "vi": "bao nhiêu tiền" },
+    { "g": "kh", "kana": "ひゃく", "kanji": "百", "vi": "trăm" },
+    { "g": "kh", "kana": "せん", "kanji": "千", "vi": "nghìn" },
+    { "g": "kh", "kana": "まん", "kanji": "万", "vi": "mười nghìn, vạn" },
+    { "g": "hc", "kana": "すみません", "kanji": "", "vi": "Xin lỗi." },
+    { "g": "hc", "kana": "どうも", "kanji": "", "vi": "Cám ơn." },
+    {
+      "g": "hc",
+      "kana": "いらっしゃいませ",
+      "kanji": "",
+      "vi": "Xin chào quý khách, mời quý khách vào. (lời chào khách hàng khi họ vào quán, quầy, v.v.)"
+    },
+    { "g": "hc", "kana": "[～を] みせて ください", "kanji": "[～を] 見せて ください", "vi": "Cho tôi xem [～]." },
+    { "g": "hc", "kana": "じゃ", "kanji": "", "vi": "Thế thì/Vậy thì" },
+    { "g": "hc", "kana": "[～を] ください", "kanji": "", "vi": "Cho tôi [～]." },
+    { "g": "dd", "kana": "イタリア", "kanji": "", "vi": "Ý" },
+    { "g": "dd", "kana": "スイス", "kanji": "", "vi": "Thụy Sĩ" },
+    { "g": "dd", "kana": "フランス", "kanji": "", "vi": "Pháp" },
+    { "g": "dd", "kana": "ジャカルタ", "kanji": "", "vi": "Gia-các-ta" },
+    { "g": "dd", "kana": "バンコク", "kanji": "", "vi": "Băng-cốc" },
+    { "g": "dd", "kana": "ベルリン", "kanji": "", "vi": "Béc-lin" },
+    { "g": "dd", "kana": "しんおおさか", "kanji": "新大阪", "vi": "tên một ga ở Osaka" },
+    {
+      "g": "bh",
+      "kana": "おくじょう",
+      "kanji": "屋上",
+      "vi": "tầng thượng, sân thượng (nghĩa do mình ghi, sách không dịch riêng)"
+    },
+    { "g": "bh", "kana": "ゆうえんち", "kanji": "遊園地", "vi": "công viên giải trí" },
+    { "g": "bh", "kana": "レストラン", "kanji": "", "vi": "nhà hàng" },
+    { "g": "bh", "kana": "もよおしものかいじょう", "kanji": "催し物会場", "vi": "phòng tổ chức sự kiện" },
+    { "g": "bh", "kana": "めがね", "kanji": "眼鏡", "vi": "kính mắt" },
+    { "g": "bh", "kana": "スポーツようひん", "kanji": "スポーツ用品", "vi": "dụng cụ thể thao" },
+    { "g": "bh", "kana": "りょこうようひん", "kanji": "旅行用品", "vi": "đồ du lịch" },
+    { "g": "bh", "kana": "こどもふく", "kanji": "子ども服", "vi": "quần áo trẻ em" },
+    { "g": "bh", "kana": "おもちゃ", "kanji": "", "vi": "đồ chơi" },
+    { "g": "bh", "kana": "ぶんぼうぐ", "kanji": "文房具", "vi": "văn phòng phẩm" },
+    { "g": "bh", "kana": "かぐ", "kanji": "家具", "vi": "dụng cụ gia đình (đồ nội thất)" },
+    { "g": "bh", "kana": "しょっき", "kanji": "食器", "vi": "bát đũa" },
+    { "g": "bh", "kana": "でんかせいひん", "kanji": "電化製品", "vi": "sản phẩm điện máy" },
+    { "g": "bh", "kana": "しんしふく", "kanji": "紳士服", "vi": "quần áo nam" },
+    { "g": "bh", "kana": "ふじんふく", "kanji": "婦人服", "vi": "quần áo nữ" },
+    { "g": "bh", "kana": "アクセサリー", "kanji": "", "vi": "đồ trang sức" },
+    { "g": "bh", "kana": "けしょうひん", "kanji": "化粧品", "vi": "mỹ phẩm" },
+    { "g": "bh", "kana": "しょくひん", "kanji": "食品", "vi": "thực phẩm" },
+    { "g": "bh", "kana": "ちゅうしゃじょう", "kanji": "駐車場", "vi": "bãi đỗ xe" }
+  ]
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "q": "ドアが ( ) います。(Cửa đang mở.)",
+    "choices": ["あけて", "あいて", "あける", "あきます"],
+    "answer": 1,
+    "why": "あきます diễn tả cửa chuyển sang trạng thái mở. Kết quả còn lại thì dùng あいて います."
+  },
+  {
+    "q": "財布を 落として ( )。(Tôi đánh rơi mất ví rồi.)",
+    "choices": ["います", "ありました", "きました", "しまいました"],
+    "answer": 3,
+    "why": "〜て しまいました diễn tả việc đã xảy ra, kèm tâm trạng tiếc nuối."
+  },
+  {
+    "q": "昼ごはんまでに レポートを 書いて ( )。(Tôi sẽ viết xong báo cáo trước bữa trưa.)",
+    "choices": ["しまいます", "います", "しまいました", "あります"],
+    "answer": 0,
+    "why": "〜て しまいます diễn tả việc sẽ hoàn thành tại một thời điểm trong tương lai (まで に + thời hạn)."
+  },
+  {
+    "q": "来月から 大阪の 本社に 転勤なんです。……( ) おめでとう ございます。",
+    "choices": ["これは", "あれは", "それは", "どれは"],
+    "answer": 2,
+    "why": "それ chỉ nội dung đối phương vừa nói ngay trước đó."
+  },
+  {
+    "q": "どこ( ) 財布を なくして しまいました。",
+    "choices": ["かを", "かで", "かに", "かへ"],
+    "answer": 1,
+    "why": "Nơi xảy ra hành động đi với で. Sau どこか, で và に không được lược bỏ."
+  },
+  {
+    "q": "[Khi tìm thấy cặp] かばんが ( ) よ。",
+    "choices": ["あります", "ありません", "あって います", "ありました"],
+    "answer": 3,
+    "why": "ありました biểu thị người nói đã phát hiện ra, không phải nghĩa quá khứ 'đã có'."
+  }
+]

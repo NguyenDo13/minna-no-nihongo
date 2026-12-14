@@ -1,0 +1,38 @@
+[
+  {
+    "q": "ミラーさん( ) 住んで いた うちは 古いです。(Chủ ngữ của mệnh đề bổ nghĩa)",
+    "choices": ["を", "に", "は", "が"],
+    "answer": 3,
+    "why": "Chủ ngữ của mệnh đề bổ nghĩa cho danh từ được biểu thị bằng が."
+  },
+  {
+    "q": "京都へ ( ) 人 (người đã không đi Kyoto)",
+    "choices": ["行かなかった", "行かない", "行った", "行く"],
+    "answer": 0,
+    "why": "Mệnh đề bổ nghĩa dùng thể thông thường; “đã không đi” là 行かなかった."
+  },
+  {
+    "q": "65歳( ) 人 (người 65 tuổi)",
+    "choices": ["な", "の", "で", "に"],
+    "answer": 1,
+    "why": "Danh từ trong mệnh đề bổ nghĩa chuyển thành 〜の."
+  },
+  {
+    "q": "きれい( ) うち (ngôi nhà đẹp)",
+    "choices": ["の", "で", "な", "に"],
+    "answer": 2,
+    "why": "Tính từ đuôi な trong mệnh đề bổ nghĩa chuyển thành 〜な."
+  },
+  {
+    "q": "わたしは 朝ごはんを 食べる( ) が ありません。(Tôi không có thời gian ăn sáng.)",
+    "choices": ["ところ", "もの", "とき", "時間"],
+    "answer": 3,
+    "why": "V nguyên dạng + 時間／約束／用事: nội dung của thời gian, hẹn, việc phải làm."
+  },
+  {
+    "q": "この 部屋、きょう 見る ことが できますか。……ええ。今から ( )。",
+    "choices": ["行きましょうか", "行きますか", "行って ください", "行きません"],
+    "answer": 0,
+    "why": "V ます ましょうか: đề nghị cả hai cùng làm (chúng ta hãy ～ nhé?)."
+  }
+]

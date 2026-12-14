@@ -1,0 +1,38 @@
+[
+  {
+    "q": "部長は ミラーさんを アメリカへ 出張( )ました。",
+    "choices": ["させ", "され", "せ", "らせ"],
+    "answer": 0,
+    "why": "する → させます: 出張させます."
+  },
+  {
+    "q": "「食べます」 ở thể sai khiến (lịch sự) là?",
+    "choices": ["食べさせます", "食べられます", "食べせます", "食べらせます"],
+    "answer": 0,
+    "why": "Nhóm II: bỏ ます + させます."
+  },
+  {
+    "q": "「書きます」 ở thể sai khiến (lịch sự) là?",
+    "choices": ["書かせます", "書かされます", "書きせます", "書くせます"],
+    "answer": 0,
+    "why": "Nhóm I: đổi âm cuối sang hàng あ + せます: 書か + せます."
+  },
+  {
+    "q": "わたしは 子ども( ) 本を 読ませます。",
+    "choices": ["に", "を", "が", "で"],
+    "answer": 0,
+    "why": "Ngoại động từ (読む): người bị sai khiến dùng に."
+  },
+  {
+    "q": "わたしは 娘( ) 自由に 遊ばせました。",
+    "choices": ["を", "に", "が", "で"],
+    "answer": 0,
+    "why": "Nội động từ (遊ぶ): người được cho phép dùng を."
+  },
+  {
+    "q": "Xin phép trưởng phòng cho về sớm: 「早く 帰らせて ( )。」",
+    "choices": ["いただけませんか", "くれませんか", "もらいます", "あげませんか"],
+    "answer": 0,
+    "why": "V sai khiến thể て + いただけませんか: xin phép người trên một cách lịch sự."
+  }
+]

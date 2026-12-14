@@ -1,0 +1,187 @@
+{
+  "tabs": [
+    {
+      "id": "kaiwa",
+      "label": "Hội thoại",
+      "title": "友達が できたか どうか、心配です (Tôi lo không biết cháu có kết được bạn hay chưa)",
+      "audio": "audio/kaiwa.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "クララ",
+          "jp": "{先生|せんせい}、ハンスは {学校|がっこう}で どうでしょうか。 {友達|ともだち}が できたか どうか、{心配|しんぱい}なんですが……。",
+          "vi": "Thưa cô, Hans ở trường thế nào ạ? Tôi lo không biết cháu có kết được bạn hay chưa…"
+        },
+        {
+          "who": "伊藤先生",
+          "jp": "{大丈夫|だいじょうぶ}ですよ。 ハンス{君|くん}は クラスで とても {人気|にんき}が あります。",
+          "vi": "Không sao đâu ạ. Hans rất được yêu mến trong lớp."
+        },
+        {
+          "who": "クララ",
+          "jp": "そうですか。 {安心|あんしん}しました。 {勉強|べんきょう}は どうですか。 {漢字|かんじ}が {大変|たいへん}だと {言|い}って いますが……。",
+          "vi": "Vậy ạ. Tôi yên tâm rồi. Việc học thì thế nào ạ? Cháu nói chữ Hán vất vả…"
+        },
+        {
+          "who": "伊藤先生",
+          "jp": "{毎日|まいにち} {漢字|かんじ}の テストを して いますが、ハンス{君|くん}は いい {成績|せいせき}ですよ。",
+          "vi": "Hằng ngày chúng tôi có bài kiểm tra chữ Hán, nhưng Hans đạt thành tích tốt đấy."
+        },
+        { "who": "クララ", "jp": "そうですか。 ありがとう ございます。", "vi": "Vậy ạ. Cảm ơn cô." },
+        {
+          "who": "伊藤先生",
+          "jp": "ところで、もうすぐ {運動会|うんどうかい}ですが、お{父|とう}さんも いらっしゃいますか。",
+          "vi": "Nhân tiện, sắp tới có hội thao, bố cháu có đến không ạ?"
+        },
+        { "who": "クララ", "jp": "ええ。", "vi": "Có ạ." },
+        {
+          "who": "伊藤先生",
+          "jp": "ハンス{君|くん}が {学校|がっこう}で どんな {様子|ようす}か、ぜひ {見|み}て ください。",
+          "vi": "Xin hãy nhất định xem Hans ở trường như thế nào nhé."
+        },
+        {
+          "who": "クララ",
+          "jp": "わかりました。 これからも よろしく お{願|ねが}いします。",
+          "vi": "Tôi hiểu rồi. Từ nay cũng mong cô giúp đỡ ạ."
+        }
+      ]
+    },
+    {
+      "id": "bunkei",
+      "label": "Mẫu câu",
+      "title": "文型 (Mẫu câu)",
+      "audio": "audio/bunkei.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "JL107{便|びん}は {何時|なんじ}に {到着|とうちゃく}するか、{調|しら}べて ください。",
+          "vi": "Hãy kiểm tra xem chuyến bay JL107 đến lúc mấy giờ."
+        },
+        {
+          "who": "2",
+          "jp": "{台風|たいふう}9{号|ごう}は {東京|とうきょう}へ {来|く}るか どうか、まだ わかりません。",
+          "vi": "Chưa biết bão số 9 có vào Tokyo hay không."
+        },
+        {
+          "who": "3",
+          "jp": "この {服|ふく}を {着|き}て みても いいですか。",
+          "vi": "Tôi mặc thử bộ quần áo này có được không?"
+        }
+      ]
+    },
+    {
+      "id": "reibun",
+      "label": "Ví dụ",
+      "title": "例文 (Ví dụ)",
+      "audio": "audio/reibun.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "{二次会|にじかい}は どこへ {行|い}きましたか。……{酔|よ}って いたので、どこへ {行|い}ったか、{全然|ぜんぜん} {覚|おぼ}えて いないんです。",
+          "vi": "Tăng hai anh/chị đã đi đâu? …Vì say nên tôi hoàn toàn không nhớ đã đi đâu."
+        },
+        {
+          "who": "2",
+          "jp": "{山|やま}の {高|たか}さは どうやって {測|はか}るか、{知|し}って いますか。……さあ……。 インターネットで {調|しら}べましょう。",
+          "vi": "Anh/chị có biết người ta đo chiều cao của núi bằng cách nào không? …Ừm… Hãy tra trên Internet đi."
+        },
+        {
+          "who": "3",
+          "jp": "わたしたちが {初|はじ}めて {会|あ}ったのは いつか、{覚|おぼ}えて いますか。……{昔|むかし}の ことなので、もう {忘|わす}れて しまいました。",
+          "vi": "Anh/chị còn nhớ chúng ta gặp nhau lần đầu khi nào không? …Chuyện ngày xưa rồi nên tôi quên mất."
+        },
+        {
+          "who": "4",
+          "jp": "{忘年会|ぼうねんかい}に {出席|しゅっせき}できるか どうか、メールで {返事|へんじ}を ください。……はい、わかりました。",
+          "vi": "Anh/chị hãy trả lời bằng mail xem có tham dự được tiệc tất niên hay không. …Vâng, tôi hiểu rồi."
+        },
+        {
+          "who": "5",
+          "jp": "{大学|だいがく}に {出|だ}す {書類|しょるい}なんですが、まちがいが ないか どうか、{見|み}て いただけませんか。……いいですよ。",
+          "vi": "Đây là giấy tờ nộp cho trường đại học, anh/chị làm ơn xem giúp có sai sót gì không. …Được thôi."
+        },
+        {
+          "who": "6",
+          "jp": "{長崎|ながさき}へ {行|い}った ことが ありますか。……まだ ありません。 ぜひ {一度|いちど} {行|い}って みたいです。",
+          "vi": "Anh/chị đã từng đến Nagasaki chưa? …Chưa. Tôi nhất định muốn đến thử một lần."
+        }
+      ]
+    },
+    {
+      "id": "a1",
+      "label": "Luyện A1",
+      "title": "練習A 1 (〜か、わかりません)",
+      "audio": "audio/a1.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "どんな もんだいが {試験|しけん}に でるか、わかりません。",
+          "vi": "Tôi không biết đề thi sẽ ra dạng bài nào."
+        },
+        {
+          "who": "2",
+          "jp": "なんじに {試験|しけん}が はじまるか、わかりません。",
+          "vi": "Tôi không biết kỳ thi bắt đầu lúc mấy giờ."
+        },
+        {
+          "who": "3",
+          "jp": "どうして この {答|こた}えが ただしいか、わかりません。",
+          "vi": "Tôi không biết vì sao đáp án này đúng."
+        },
+        {
+          "who": "4",
+          "jp": "どれが {正|ただ}しい こたえか、わかりません。",
+          "vi": "Tôi không biết cái nào là đáp án đúng."
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "label": "Luyện A2",
+      "title": "練習A 2 (〜か どうか)",
+      "audio": "audio/a2.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "{会議室|かいぎしつ}が つかえるか どうか、{確|たし}かめて ください。",
+          "vi": "Hãy xác nhận xem phòng họp có dùng được không."
+        },
+        {
+          "who": "2",
+          "jp": "{傷|きず}が ないか どうか、{確|たし}かめて ください。",
+          "vi": "Hãy xác nhận xem có vết xước nào không."
+        },
+        {
+          "who": "3",
+          "jp": "{荷物|にもつ}が ついたか どうか、{確|たし}かめて ください。",
+          "vi": "Hãy xác nhận xem hành lý đã đến chưa."
+        },
+        {
+          "who": "4",
+          "jp": "その {話|はなし}は ほんとうか どうか、{確|たし}かめて ください。",
+          "vi": "Hãy xác nhận xem chuyện đó có thật không."
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "label": "Luyện A3",
+      "title": "練習A 3 (〜て みます)",
+      "audio": "audio/a3.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "この {靴|くつ}を はいて みます。", "vi": "Tôi sẽ mang thử đôi giày này." },
+        { "who": "2", "jp": "{先生|せんせい}に きいて みます。", "vi": "Tôi sẽ hỏi thử thầy cô." },
+        {
+          "who": "3",
+          "jp": "{日本語|にほんご}で せつめいして みます。",
+          "vi": "Tôi sẽ thử giải thích bằng tiếng Nhật."
+        }
+      ]
+    }
+  ]
+}

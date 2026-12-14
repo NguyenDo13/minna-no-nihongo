@@ -75,7 +75,7 @@ function fcTest(){var p=fcPool();if(!p.length){F.m="idle";$("#fcv").innerHTML='<
 F.set=p.slice();F.q=shuf(p.slice());F.m="type";F.wr={};F.first=0;F.res=null;F.hint=0;F.val="";fcv()}
 function fcv(){var v=F.q[0],h="",r=F.res;
 if(F.m=="idle")h='<div class="card note">Chọn bộ từ để bắt đầu.</div>';
-else if(F.m=="card")h='<p class="note">Thẻ còn lại: '+F.q.length+'</p><div class="card fcc" data-a="flip"><div class="big jp">'+(v[2]||v[1])+'</div>'+(F.flip?'<div class="jp" style="font-size:1.3rem">'+v[1]+'</div><div>'+v[3]+'</div>'+vxh(v[1]):'<div class="note">Bấm vào thẻ để lật</div>')+'</div><div class="row"><button class="go alt" data-a="say">🔊 Nghe</button>'+(F.flip?'<button class="go alt" data-a="again">Chưa nhớ</button><button class="go" data-a="know">Đã nhớ</button>':'')+'</div>';
+else if(F.m=="card")h='<p class="note">Thẻ còn lại: '+F.q.length+'</p><div class="card fcc" data-a="flip"><div class="big jp" data-rd="'+v[1]+'">'+(v[2]||v[1])+'</div>'+(F.flip?'<div class="jp" style="font-size:1.3rem">'+v[1]+'</div><div>'+v[3]+'</div>'+vxh(v[1]):'<div class="note">Bấm vào thẻ để lật</div>')+'</div><div class="row"><button class="go alt" data-a="say">🔊 Nghe</button>'+(F.flip?'<button class="go alt" data-a="again">Chưa nhớ</button><button class="go" data-a="know">Đã nhớ</button>':'')+'</div>';
 else if(F.m=="ready")h='<div class="card fcc"><div class="big">Xong vòng thẻ</div><div class="note">Giờ gõ lại '+F.set.length+' từ vừa học dựa trên nghĩa.</div><div class="row"><button class="go" data-a="typ">Bắt đầu gõ lại</button></div></div>';
 else if(F.m=="type")h='<p class="note">Còn lại: '+F.q.length+' từ</p><div class="card"><h3>'+v[3]+'</h3><span class="tag" style="--h:'+G[v[0]][1]+'">'+G[v[0]][0]+'</span><input class="ti jp" id="fci" lang="ja" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Gõ từ tiếng Nhật (kana hoặc kanji)"'+(r?' disabled':'')+'>'+(F.hint&&!r?'<p class="note">Gợi ý: bắt đầu bằng 「'+v[1].charAt(0)+'」, '+nz(v[1]).length+' chữ kana</p>':'')+(r?'<p class="msg '+(r.ok?'ok':'no')+'">'+(r.ok?'Chính xác!':'Chưa đúng. Đáp án: <span class="jp">'+(v[2]?v[2]+'（'+v[1]+'）':v[1])+'</span>')+'</p>':'')+'<div class="row">'+(r?'<button class="go" data-a="next">Tiếp tục</button>':'<button class="go alt" data-a="hint">Gợi ý</button><button class="go" data-a="chk">Kiểm tra</button>')+'</div></div>';
 else{var bad=F.set.filter(function(w){return F.wr[w[1]]}).map(function(w){return w[2]||w[1]}).join("、");h='<div class="card fcc"><div class="big">'+F.first+' / '+F.set.length+'</div><div class="note">từ gõ đúng ngay lần đầu</div>'+(bad?'<div class="jp">Cần ôn lại: '+bad+'</div>':'')+'<div class="row"><button class="go" data-a="new">Học lại thẻ</button></div></div>'}
@@ -123,12 +123,14 @@ save();try{localStorage.setItem("mnnlast",LESSON.n)}catch(e){}
 
 /* ---- Mondai theo giáo trình (data/mondai.json) ---- */
 function mondaiInit(){var M=window.MONDAI,s=document.getElementById("md");if(!s||!M)return;var tot=0,okc=0,dn=0;
-M.sections.forEach(function(x){tot+=(x.questions||[]).length});
+M.sections.forEach(function(x){(x.questions||[]).forEach(function(q){if(!q.open)tot++})});
 var h='<h2 class="jp">'+esc(M.title||"問題")+'</h2>'+(M.sub?'<p class="sub">'+esc(M.sub)+'</p>':'')+'<p class="sub" id="mdscore" role="status"></p>';
-M.sections.forEach(function(x,si){h+='<div class="card"><h3 class="jp">'+esc(x.title)+'</h3>'+(x.instruction?'<p class="note">'+esc(x.instruction)+'</p>':'')
+M.sections.forEach(function(x,si){h+='<div class="card"><h3 class="jp">'+esc(x.title)+'</h3>'+(x.instruction?'<p class="note mdi">'+fur(esc(x.instruction))+'</p>':'')
++(x.passage?'<div class="mpass jp">'+fur(esc(x.passage))+'</div>':'')
 +(x.audio?'<audio controls preload="none" src="'+esc(x.audio)+'" style="width:100%"></audio>':'')
 +(x.questions||[]).map(function(q,i){var b='<div class="mq" data-s="'+si+'" data-i="'+i+'"><div class="jp">'+(i+1)+'. '+fur(esc(q.q))+'</div>';
 if(q.choices)b+=q.choices.map(function(o,j){return '<button class="opt jp" data-j="'+j+'">'+fur(esc(o))+'</button>'}).join("");
+else if(q.open)b+='<input class="ti jp" lang="ja" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Viết câu trả lời của bạn (không chấm điểm)"><button class="go alt" data-show="1">'+(q.sample?"Xem đáp án mẫu":"Xong")+'</button>';
 else b+='<input class="ti jp" lang="ja" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Gõ đáp án"><button class="go" data-chk="1">Kiểm tra</button>';
 return b+'<div class="why" hidden></div></div>'}).join("")
 +(x.script&&x.script.length?'<details class="mscript"><summary class="note">Lời thoại (tapescript)</summary>'+x.script.map(function(l){return '<div class="ex"><b class="sp jp">'+esc(l.who||"")+'</b><div class="jp">'+fur(esc(l.jp))+'</div>'+(l.vi?'<span>'+esc(l.vi)+'</span>':'')+'</div>'}).join("")+'</details>':'')+'</div>'});
@@ -136,6 +138,7 @@ s.innerHTML=h;
 function sc(){$("#mdscore").textContent=tot?(dn==tot?"Kết quả: "+okc+" / "+tot:"Đã trả lời "+dn+" / "+tot):""}sc();
 function fin(c,ok,t){c.dataset.done=1;dn++;if(ok)okc++;var w=c.querySelector(".why");w.hidden=false;w.textContent=(ok?"Đúng. ":"Chưa đúng. ")+(t||"");sc()}
 s.onclick=function(e){var c=e.target.closest(".mq");if(!c||c.dataset.done)return;var q=M.sections[c.dataset.s].questions[c.dataset.i],b=e.target.closest(".opt");
+if(e.target.closest("[data-show]")){c.dataset.done=1;var w=c.querySelector(".why");w.hidden=false;w.innerHTML=fur(esc((q.sample?"Đáp án mẫu: "+q.sample+" ":"")+(q.why||"")));return}
 if(b&&q.choices){var j=+b.dataset.j,a=+q.answer;c.querySelectorAll(".opt").forEach(function(o,k){if(k==a)o.classList.add("ok")});if(j!=a)b.classList.add("no");fin(c,j==a,q.why);return}
 if(e.target.closest("[data-chk]")){var i=c.querySelector("input"),v=nj(i.value);if(!v)return;var acc=[].concat(q.answer),ok=acc.some(function(t){return nj(t)==v});i.disabled=true;fin(c,ok,(ok?"":"Đáp án: "+acc[0]+". ")+(q.why||""))}};
 s.onkeydown=function(e){if(e.key=="Enter"&&!e.isComposing&&e.target.tagName=="INPUT"){var b=e.target.closest(".mq").querySelector("[data-chk]");if(b)b.click()}}}

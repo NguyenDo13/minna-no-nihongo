@@ -1,0 +1,11 @@
+{
+  "n": 23,
+  "total": 50,
+  "series": "Minna no Nihongo Sơ cấp",
+  "title": "第23課",
+  "sub": "〜とき, 〜と (điều kiện tất yếu), N が Adj và N を ＋ động từ chuyển động",
+  "video": { "youtube": "https://www.youtube.com/watch?v=IWwTaqu1pfc" },
+  "extra": [
+    { "id": "tk", "label": "Đường sá & giao thông", "file": "extra-tk.html" }
+  ]
+}

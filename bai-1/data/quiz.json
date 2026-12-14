@@ -1,0 +1,38 @@
+[
+  {
+    "q": "ワンさんは 銀行員( )。(Anh Wang không phải nhân viên ngân hàng.)",
+    "choices": ["ですか", "じゃ ありません", "です", "も"],
+    "answer": 1,
+    "why": "Phủ định của です là じゃ (では) ありません."
+  },
+  {
+    "q": "ミラーさんは 会社員です。グプタさん( ) 会社員です。",
+    "choices": ["は", "の", "か", "も"],
+    "answer": 3,
+    "why": "も dùng khi nội dung tương tự câu trước (Gupta cũng là nhân viên công ty)."
+  },
+  {
+    "q": "ミラーさんは IMC( ) 社員です。",
+    "choices": ["の", "も", "は", "か"],
+    "answer": 0,
+    "why": "N₁ の N₂: ở bài 1, N₁ là nơi sở thuộc của N₂ (nhân viên của IMC)."
+  },
+  {
+    "q": "あの 方は ( )ですか。(Người kia là ai?)",
+    "choices": ["なん", "いくつ", "どなた", "どこ"],
+    "answer": 2,
+    "why": "どなた là cách hỏi lịch sự của だれ, dùng cho người."
+  },
+  {
+    "q": "テレーザちゃんは ( )ですか。……9歳です。",
+    "choices": ["だれ", "何歳", "どなた", "学生"],
+    "answer": 1,
+    "why": "Hỏi tuổi dùng 何歳 (なんさい) hoặc おいくつ."
+  },
+  {
+    "q": "ミラーさんは 学生ですか。……いいえ、( )。",
+    "choices": ["はい、そうです", "学生です", "学生ですか", "学生じゃ ありません"],
+    "answer": 3,
+    "why": "Trả lời phủ định: いいえ + じゃ ありません (hoặc nói nghề thật, ví dụ 会社員です)."
+  }
+]

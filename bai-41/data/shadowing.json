@@ -1,0 +1,243 @@
+{
+  "tabs": [
+    {
+      "id": "kaiwa",
+      "label": "Hội thoại",
+      "title": "ご結婚 おめでとう ございます (Chúc mừng đám cưới)",
+      "audio": "audio/kaiwa.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "学長",
+          "jp": "ワットさん、いずみさん、ご{結婚|けっこん} おめでとう ございます。 {乾杯|かんぱい}。",
+          "vi": "Anh Watt, chị Izumi, xin chúc mừng hai người kết hôn. Cạn ly."
+        },
+        { "who": "皆", "jp": "{乾杯|かんぱい}。", "vi": "Cạn ly." },
+        {
+          "who": "司会者",
+          "jp": "{次|つぎ}に こちらの {皆|みな}さんに ひとことずつ お{願|ねが}いします。",
+          "vi": "Tiếp theo xin mời từng vị ở đây phát biểu đôi lời."
+        },
+        {
+          "who": "松本良子",
+          "jp": "わたしは {去年|きょねん}の {夏|なつ}の クラスで ワット{先生|せんせい}に {英語|えいご}を {教|おし}えて いただきました。 {先生|せんせい}の {授業|じゅぎょう}は ユーモアが あって、{楽|たの}しかったです。 {実|じつ}は その クラスに いずみさんも いらっしゃったんです。",
+          "vi": "Mùa hè năm ngoái, em đã được thầy Watt dạy tiếng Anh ở lớp học. Giờ học của thầy có hài hước nên rất vui. Thật ra chị Izumi cũng có mặt trong lớp đó."
+        },
+        {
+          "who": "大学職員",
+          "jp": "わたしは {先生|せんせい}に『{上手|じょうず}な {整理|せいり}の {方法|ほうほう}』と いう {本|ほん}を いただきました。 {先生|せんせい}は {整理|せいり}するのが お{上手|じょうず}で、{研究室|けんきゅうしつ}は いつも きれいです。 きっと お{二人|ふたり}の お{宅|たく}も すてきだと {思|おも}います。",
+          "vi": "Tôi được thầy tặng cuốn sách “Phương pháp sắp xếp giỏi”. Thầy giỏi sắp xếp nên phòng nghiên cứu lúc nào cũng sạch sẽ. Chắc chắn nhà của hai người cũng rất đẹp."
+        },
+        {
+          "who": "ミラー",
+          "jp": "ワットさん、{今度|こんど}は『すてきな {人|ひと}と {結婚|けっこん}する {方法|ほうほう}』と いう {本|ほん}を {書|か}いて くださいませんか。 ぜひ {読|よ}んで、{勉強|べんきょう}したいです。 どうぞ お{幸|しあわ}せに。",
+          "vi": "Anh Watt, lần tới anh viết cuốn sách “Cách kết hôn với người tuyệt vời” cho chúng tôi được không? Tôi nhất định muốn đọc để học hỏi. Chúc hai người hạnh phúc."
+        }
+      ]
+    },
+    {
+      "id": "bunkei",
+      "label": "Mẫu câu",
+      "title": "文型 (Mẫu câu)",
+      "audio": "audio/bunkei.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "わたしは ワット{先生|せんせい}に {本|ほん}を いただきました。",
+          "vi": "Tôi được thầy Watt tặng sách."
+        },
+        {
+          "who": "2",
+          "jp": "わたしは {先生|せんせい}に {漢字|かんじ}の まちがいを {直|なお}して いただきました。",
+          "vi": "Tôi được thầy sửa lỗi chữ Hán cho."
+        },
+        {
+          "who": "3",
+          "jp": "{部長|ぶちょう}の {奥|おく}さんが お{茶|ちゃ}を {教|おし}えて くださいました。",
+          "vi": "Vợ trưởng phòng đã dạy tôi trà đạo."
+        },
+        {
+          "who": "4",
+          "jp": "わたしは {息子|むすこ}に {紙飛行機|かみひこうき}を {作|つく}って やりました。",
+          "vi": "Tôi làm máy bay giấy cho con trai."
+        }
+      ]
+    },
+    {
+      "id": "reibun",
+      "label": "Ví dụ",
+      "title": "例文 (Ví dụ)",
+      "audio": "audio/reibun.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "きれいな お{皿|さら}ですね。……ええ。 {結婚|けっこん}の お{祝|いわ}いに {田中|たなか}さんが くださいました。",
+          "vi": "Cái đĩa đẹp nhỉ. …Vâng. Anh Tanaka tặng làm quà cưới."
+        },
+        {
+          "who": "2",
+          "jp": "お{母|かあ}さん、{猿|さる}に お{菓子|かし}を やっても いい？……だめよ。 あそこに えさを やっては いけないと {書|か}いて あるでしょう？",
+          "vi": "Mẹ ơi, con cho khỉ ăn bánh được không? …Không được. Ở kia có viết là không được cho ăn mà, đúng không?"
+        },
+        {
+          "who": "3",
+          "jp": "{相撲|すもう}を {見|み}に {行|い}った ことが ありますか。……ええ。 この {間|あいだ} {部長|ぶちょう}に {連|つ}れて {行|い}って いただきました。 とても おもしろかったです。",
+          "vi": "Anh/chị đã từng đi xem sumo chưa? …Rồi. Hôm trước tôi được trưởng phòng dẫn đi. Rất thú vị."
+        },
+        {
+          "who": "4",
+          "jp": "{夏休|なつやす}みの ホームステイは どうでしたか。……{楽|たの}しかったです。 {家族|かぞく}の {皆|みな}さんが とても {親切|しんせつ}に して くださいました。",
+          "vi": "Kỳ homestay mùa hè thế nào? …Vui lắm. Mọi người trong gia đình đối xử rất tử tế với tôi."
+        },
+        {
+          "who": "5",
+          "jp": "{連休|れんきゅう}は {何|なに}を しますか。……{子|こ}どもを ディズニーランドへ {連|つ}れて {行|い}って やります。",
+          "vi": "Kỳ nghỉ dài ngày anh/chị làm gì? …Tôi sẽ dẫn con đi Disneyland."
+        },
+        {
+          "who": "6",
+          "jp": "{新|あたら}しい コピー{機|き}の {使|つか}い{方|かた}が よく わからないんですが、ちょっと {教|おし}えて くださいませんか。……いいですよ。",
+          "vi": "Tôi không hiểu rõ cách dùng máy photocopy mới, anh/chị chỉ giúp tôi một chút được không? …Được thôi."
+        }
+      ]
+    },
+    {
+      "id": "a1",
+      "label": "Luyện A1",
+      "title": "練習A 1 (〜に 〜を いただきました)",
+      "audio": "audio/a1.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "わたしは しゃちょうに お{土産|みやげ}を いただきました。", "vi": "Tôi được giám đốc tặng quà." },
+        {
+          "who": "2",
+          "jp": "わたしは {先生|せんせい}に お{土産|みやげ}を いただきました。",
+          "vi": "Tôi được thầy/cô tặng quà."
+        },
+        {
+          "who": "3",
+          "jp": "わたしは やまださんに お{土産|みやげ}を いただきました。",
+          "vi": "Tôi được anh Yamada tặng quà."
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "label": "Luyện A2",
+      "title": "練習A 2 (〜が 〜を くださいました)",
+      "audio": "audio/a2.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "しゃちょうが わたしに お{土産|みやげ}を くださいました。", "vi": "Giám đốc cho tôi quà." },
+        { "who": "2", "jp": "{先生|せんせい}が わたしに お{土産|みやげ}を くださいました。", "vi": "Thầy/cô cho tôi quà." },
+        { "who": "3", "jp": "やまださんが わたしに お{土産|みやげ}を くださいました。", "vi": "Anh Yamada cho tôi quà." }
+      ]
+    },
+    {
+      "id": "a3",
+      "label": "Luyện A3",
+      "title": "練習A 3 (〜に 〜を やりました)",
+      "audio": "audio/a3.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "わたしは まごに お{菓子|かし}を やりました。", "vi": "Tôi cho cháu kẹo." },
+        { "who": "2", "jp": "わたしは きに {水|みず}を やりました。", "vi": "Tôi tưới nước cho cây." },
+        { "who": "3", "jp": "わたしは ねこに えさを やりました。", "vi": "Tôi cho mèo ăn." }
+      ]
+    },
+    {
+      "id": "a4",
+      "label": "Luyện A4",
+      "title": "練習A 4 (〜て いただきました)",
+      "audio": "audio/a4.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "わたしは {先生|せんせい}に {旅行|りょこう}の {写真|しゃしん}を みせて いただきました。",
+          "vi": "Tôi được thầy/cô cho xem ảnh du lịch."
+        },
+        {
+          "who": "2",
+          "jp": "わたしは {先生|せんせい}に {京都|きょうと}へ つれて いって いただきました。",
+          "vi": "Tôi được thầy/cô dẫn đến Kyoto."
+        },
+        {
+          "who": "3",
+          "jp": "わたしは {先生|せんせい}に レポートを なおして いただきました。",
+          "vi": "Tôi được thầy/cô sửa báo cáo cho."
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "label": "Luyện A5",
+      "title": "練習A 5 (〜て くださいました)",
+      "audio": "audio/a5.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "{先生|せんせい}が {旅行|りょこう}の {写真|しゃしん}を みせて くださいました。",
+          "vi": "Thầy/cô cho tôi xem ảnh du lịch."
+        },
+        {
+          "who": "2",
+          "jp": "{先生|せんせい}が {京都|きょうと}へ つれて いって くださいました。",
+          "vi": "Thầy/cô dẫn tôi đến Kyoto."
+        },
+        { "who": "3", "jp": "{先生|せんせい}が レポートを なおして くださいました。", "vi": "Thầy/cô sửa báo cáo cho tôi." }
+      ]
+    },
+    {
+      "id": "a6",
+      "label": "Luyện A6",
+      "title": "練習A 6 (〜て やりました)",
+      "audio": "audio/a6.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "わたしは {孫|まご}に {英語|えいご}を おしえて やりました。",
+          "vi": "Tôi dạy tiếng Anh cho cháu."
+        },
+        {
+          "who": "2",
+          "jp": "わたしは {孫|まご}を {幼稚園|ようちえん}まで むかえに いって やりました。",
+          "vi": "Tôi đến đón cháu ở trường mầm non."
+        },
+        {
+          "who": "3",
+          "jp": "わたしは {孫|まご}の {宿題|しゅくだい}を みて やりました。",
+          "vi": "Tôi xem bài tập về nhà cho cháu."
+        }
+      ]
+    },
+    {
+      "id": "a7",
+      "label": "Luyện A7",
+      "title": "練習A 7 (〜て くださいませんか)",
+      "audio": "audio/a7.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "ひらがなで かいて くださいませんか。",
+          "vi": "Anh/chị viết bằng chữ hiragana cho tôi được không?"
+        },
+        {
+          "who": "2",
+          "jp": "もう {少|すこ}し ゆっくり はなして くださいませんか。",
+          "vi": "Anh/chị nói chậm hơn một chút được không?"
+        },
+        {
+          "who": "3",
+          "jp": "この {漢字|かんじ}の {読|よ}み{方|かた}を おしえて くださいませんか。",
+          "vi": "Anh/chị chỉ cho tôi cách đọc chữ Hán này được không?"
+        }
+      ]
+    }
+  ]
+}

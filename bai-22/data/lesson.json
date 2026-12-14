@@ -1,0 +1,11 @@
+{
+  "n": 22,
+  "total": 50,
+  "series": "Minna no Nihongo Sơ cấp",
+  "title": "第22課",
+  "sub": "Mệnh đề bổ nghĩa cho danh từ, V nguyên dạng ＋ 時間／約束／用事 và 〜ましょうか (cùng làm)",
+  "video": { "youtube": "https://www.youtube.com/watch?v=dteyn-jIypY" },
+  "extra": [
+    { "id": "tk", "label": "Quần áo", "file": "extra-tk.html" }
+  ]
+}

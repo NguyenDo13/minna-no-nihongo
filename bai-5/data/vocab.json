@@ -1,0 +1,137 @@
+{
+  "groups": {
+    "dt": { "name": "Động từ", "hue": 215 },
+    "kh": { "name": "Danh từ & từ khác", "hue": 40 },
+    "hc": { "name": "Mẫu câu giao tiếp & tàu xe", "hue": 290 },
+    "dd": { "name": "Tên riêng & địa danh", "hue": 330 },
+    "sj": { "name": "Ngày nghỉ quốc gia", "hue": 170 }
+  },
+  "words": [
+    { "g": "dt", "kana": "いきます", "kanji": "行きます", "vi": "đi (I)" },
+    { "g": "dt", "kana": "きます", "kanji": "来ます", "vi": "đến (III)" },
+    { "g": "dt", "kana": "かえります", "kanji": "帰ります", "vi": "về (I)" },
+    { "g": "kh", "kana": "がっこう", "kanji": "学校", "vi": "trường học" },
+    { "g": "kh", "kana": "スーパー", "kanji": "", "vi": "siêu thị" },
+    { "g": "kh", "kana": "えき", "kanji": "駅", "vi": "ga, nhà ga" },
+    { "g": "kh", "kana": "ひこうき", "kanji": "飛行機", "vi": "máy bay" },
+    { "g": "kh", "kana": "ふね", "kanji": "船", "vi": "thuyền, tàu thủy" },
+    { "g": "kh", "kana": "でんしゃ", "kanji": "電車", "vi": "tàu điện" },
+    { "g": "kh", "kana": "ちかてつ", "kanji": "地下鉄", "vi": "tàu điện ngầm" },
+    {
+      "g": "kh",
+      "kana": "しんかんせん",
+      "kanji": "新幹線",
+      "vi": "tàu Shinkansen (tàu điện cao tốc của Nhật)"
+    },
+    { "g": "kh", "kana": "バス", "kanji": "", "vi": "xe buýt" },
+    { "g": "kh", "kana": "タクシー", "kanji": "", "vi": "tắc-xi" },
+    { "g": "kh", "kana": "じてんしゃ", "kanji": "自転車", "vi": "xe đạp" },
+    { "g": "kh", "kana": "あるいて", "kanji": "歩いて", "vi": "đi bộ" },
+    { "g": "kh", "kana": "ひと", "kanji": "人", "vi": "người" },
+    { "g": "kh", "kana": "ともだち", "kanji": "友達", "vi": "bạn, bạn bè" },
+    { "g": "kh", "kana": "かれ", "kanji": "彼", "vi": "anh ấy, bạn trai" },
+    { "g": "kh", "kana": "かのじょ", "kanji": "彼女", "vi": "chị ấy, bạn gái" },
+    { "g": "kh", "kana": "かぞく", "kanji": "家族", "vi": "gia đình" },
+    { "g": "kh", "kana": "ひとりで", "kanji": "一人で", "vi": "một mình" },
+    { "g": "kh", "kana": "せんしゅう", "kanji": "先週", "vi": "tuần trước" },
+    { "g": "kh", "kana": "こんしゅう", "kanji": "今週", "vi": "tuần này" },
+    { "g": "kh", "kana": "らいしゅう", "kanji": "来週", "vi": "tuần sau" },
+    { "g": "kh", "kana": "せんげつ", "kanji": "先月", "vi": "tháng trước" },
+    { "g": "kh", "kana": "こんげつ", "kanji": "今月", "vi": "tháng này" },
+    { "g": "kh", "kana": "らいげつ", "kanji": "来月", "vi": "tháng sau" },
+    { "g": "kh", "kana": "きょねん", "kanji": "去年", "vi": "năm ngoái" },
+    { "g": "kh", "kana": "ことし", "kanji": "", "vi": "năm nay" },
+    { "g": "kh", "kana": "らいねん", "kanji": "来年", "vi": "sang năm" },
+    { "g": "kh", "kana": "～ねん", "kanji": "～年", "vi": "năm ～" },
+    { "g": "kh", "kana": "なんねん", "kanji": "何年", "vi": "mấy năm" },
+    { "g": "kh", "kana": "～がつ", "kanji": "～月", "vi": "tháng ～" },
+    { "g": "kh", "kana": "なんがつ", "kanji": "何月", "vi": "tháng mấy" },
+    { "g": "kh", "kana": "ついたち", "kanji": "1日", "vi": "ngày mồng 1" },
+    { "g": "kh", "kana": "ふつか", "kanji": "2日", "vi": "ngày mồng 2, 2 ngày" },
+    { "g": "kh", "kana": "みっか", "kanji": "3日", "vi": "ngày mồng 3, 3 ngày" },
+    { "g": "kh", "kana": "よっか", "kanji": "4日", "vi": "ngày mồng 4, 4 ngày" },
+    { "g": "kh", "kana": "いつか", "kanji": "5日", "vi": "ngày mồng 5, 5 ngày" },
+    { "g": "kh", "kana": "むいか", "kanji": "6日", "vi": "ngày mồng 6, 6 ngày" },
+    { "g": "kh", "kana": "なのか", "kanji": "7日", "vi": "ngày mồng 7, 7 ngày" },
+    { "g": "kh", "kana": "ようか", "kanji": "8日", "vi": "ngày mồng 8, 8 ngày" },
+    { "g": "kh", "kana": "ここのか", "kanji": "9日", "vi": "ngày mồng 9, 9 ngày" },
+    { "g": "kh", "kana": "とおか", "kanji": "10日", "vi": "ngày mồng 10, 10 ngày" },
+    { "g": "kh", "kana": "じゅうよっか", "kanji": "14日", "vi": "ngày 14, 14 ngày" },
+    { "g": "kh", "kana": "はつか", "kanji": "20日", "vi": "ngày 20, 20 ngày" },
+    { "g": "kh", "kana": "にじゅうよっか", "kanji": "24日", "vi": "ngày 24, 24 ngày" },
+    { "g": "kh", "kana": "～にち", "kanji": "～日", "vi": "ngày ～, ～ ngày" },
+    {
+      "g": "kh",
+      "kana": "なんにち",
+      "kanji": "何日",
+      "vi": "ngày mấy, ngày bao nhiêu, mấy ngày, bao nhiêu ngày"
+    },
+    { "g": "kh", "kana": "いつ", "kanji": "", "vi": "bao giờ, khi nào" },
+    { "g": "kh", "kana": "たんじょうび", "kanji": "誕生日", "vi": "sinh nhật" },
+    { "g": "hc", "kana": "そうですね", "kanji": "", "vi": "Ừ, nhỉ." },
+    { "g": "hc", "kana": "[どうも] ありがとう ございました", "kanji": "", "vi": "Xin cám ơn anh/chị rất nhiều." },
+    { "g": "hc", "kana": "どう いたしまして", "kanji": "", "vi": "Không có gì đâu (anh/chị đừng bận tâm)." },
+    { "g": "hc", "kana": "～ばんせん", "kanji": "～番線", "vi": "sân ga số ～" },
+    { "g": "hc", "kana": "つぎの", "kanji": "次の", "vi": "tiếp theo" },
+    { "g": "hc", "kana": "ふつう", "kanji": "普通", "vi": "tàu thường (dừng cả ở các ga lẻ)" },
+    { "g": "hc", "kana": "きゅうこう", "kanji": "急行", "vi": "tàu tốc hành" },
+    { "g": "hc", "kana": "とっきゅう", "kanji": "特急", "vi": "tàu tốc hành đặc biệt" },
+    { "g": "dd", "kana": "こうしえん", "kanji": "甲子園", "vi": "tên một khu phố ở gần Osaka" },
+    {
+      "g": "dd",
+      "kana": "おおさかじょう",
+      "kanji": "大阪城",
+      "vi": "Lâu đài Osaka, một lâu đài nổi tiếng ở Osaka"
+    },
+    { "g": "sj", "kana": "がんじつ", "kanji": "元日", "vi": "Ngày mồng 1 Tết (1/1)" },
+    {
+      "g": "sj",
+      "kana": "せいじんのひ",
+      "kanji": "成人の日",
+      "vi": "Ngày Trưởng thành, Lễ thành nhân (thứ hai của tuần thứ hai tháng 1)"
+    },
+    {
+      "g": "sj",
+      "kana": "けんこくきねんのひ",
+      "kanji": "建国記念の日",
+      "vi": "Ngày Quốc khánh (kỷ niệm kiến quốc) (11/2)"
+    },
+    {
+      "g": "sj",
+      "kana": "しゅんぶんのひ",
+      "kanji": "春分の日",
+      "vi": "Ngày Xuân phân (khoảng 20/3, thay đổi theo năm)"
+    },
+    { "g": "sj", "kana": "しょうわのひ", "kanji": "昭和の日", "vi": "Ngày Kỷ niệm Thiên Hoàng Showa (29/4)" },
+    { "g": "sj", "kana": "けんぽうきねんび", "kanji": "憲法記念日", "vi": "Ngày Kỷ niệm Hiến pháp (3/5)" },
+    { "g": "sj", "kana": "みどりのひ", "kanji": "みどりの日", "vi": "Ngày Màu xanh (4/5)" },
+    { "g": "sj", "kana": "こどものひ", "kanji": "こどもの日", "vi": "Ngày Trẻ em (5/5)" },
+    {
+      "g": "sj",
+      "kana": "うみのひ",
+      "kanji": "海の日",
+      "vi": "Ngày Biển (thứ hai của tuần thứ ba tháng 7)"
+    },
+    {
+      "g": "sj",
+      "kana": "けいろうのひ",
+      "kanji": "敬老の日",
+      "vi": "Ngày Kính lão (thứ hai của tuần thứ ba tháng 9)"
+    },
+    {
+      "g": "sj",
+      "kana": "しゅうぶんのひ",
+      "kanji": "秋分の日",
+      "vi": "Ngày Thu phân (khoảng 23/9, thay đổi theo năm)"
+    },
+    {
+      "g": "sj",
+      "kana": "たいいくのひ",
+      "kanji": "体育の日",
+      "vi": "Ngày Thể thao (thứ hai của tuần thứ hai tháng 10)"
+    },
+    { "g": "sj", "kana": "ぶんかのひ", "kanji": "文化の日", "vi": "Ngày Văn hóa (3/11)" },
+    { "g": "sj", "kana": "きんろうかんしゃのひ", "kanji": "勤労感謝の日", "vi": "Ngày Cảm tạ lao động (23/11)" },
+    { "g": "sj", "kana": "てんのうたんじょうび", "kanji": "天皇誕生日", "vi": "Sinh nhật của Thiên hoàng (23/12)" }
+  ]
+}

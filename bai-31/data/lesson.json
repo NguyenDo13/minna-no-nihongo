@@ -1,0 +1,11 @@
+{
+  "n": 31,
+  "total": 50,
+  "series": "Minna no Nihongo Sơ cấp",
+  "title": "第31課",
+  "sub": "Thể ý định, 〜と 思って います, 〜つもりです, 〜予定です và まだ 〜て いません",
+  "video": { "youtube": "https://www.youtube.com/watch?v=x2Fcv1NnUPY" },
+  "extra": [
+    { "id": "cn", "label": "Chuyên ngành học", "file": "extra-cn.html" }
+  ]
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "q": "エレベーターは ( )ですか。(hỏi lịch sự về chỗ/phương hướng)",
+    "choices": ["どこ", "どれ", "どちら", "どなた"],
+    "answer": 2,
+    "why": "どちら là cách hỏi lịch sự hơn どこ, hỏi về phương hướng hoặc địa điểm."
+  },
+  {
+    "q": "Chỗ người nói đang ở: ( )、chỗ người nghe đang ở: そこ、chỗ xa cả hai: あそこ。",
+    "choices": ["ここ", "そこ", "あそこ", "どこ"],
+    "answer": 0,
+    "why": "ここ chỉ vị trí người nói đang ở."
+  },
+  {
+    "q": "電話は 2階( )。(Điện thoại ở tầng hai.)",
+    "choices": ["ですか", "を", "の", "です"],
+    "answer": 3,
+    "why": "N は [địa điểm] です: diễn đạt vật/người/việc ở đâu."
+  },
+  {
+    "q": "これは ( )の コンピューターですか。……日本の コンピューターです。",
+    "choices": ["だれ", "どこ", "いくら", "なん"],
+    "answer": 1,
+    "why": "Hỏi nước/hãng sản phẩm dùng どこの."
+  },
+  {
+    "q": "[お]国は ( )ですか。(Anh/Chị là người nước nào?)",
+    "choices": ["どちら", "どれ", "どなた", "いくら"],
+    "answer": 0,
+    "why": "Hỏi tên nước (quốc gia) dùng どこ hoặc どちら (lịch sự hơn), không dùng なん."
+  },
+  {
+    "q": "ワイン売り場は ( )ですか。……地下1階です。",
+    "choices": ["だれ", "いくら", "なん", "どこ"],
+    "answer": 3,
+    "why": "Hỏi địa điểm dùng どこ (hoặc どちら)."
+  }
+]

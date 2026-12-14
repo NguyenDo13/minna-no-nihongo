@@ -1,0 +1,62 @@
+{
+  "tabs": [
+    {
+      "id": "bunkei",
+      "label": "Mẫu câu",
+      "title": "文型",
+      "audio": "audio/bunkei.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "{写真|しゃしん}を {撮|と}っても いいですか。", "vi": "Tôi chụp ảnh có được không?" },
+        {
+          "who": "2",
+          "jp": "サントスさんは {電子辞書|でんしじしょ}を {持|も}って います。",
+          "vi": "Anh Santos có một cái kim từ điển (từ điển điện tử)."
+        }
+      ]
+    },
+    {
+      "id": "reibun",
+      "label": "Ví dụ",
+      "title": "例文",
+      "audio": "audio/reibun.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "この カタログを もらっても いいですか。",
+          "vi": "Tôi lấy cuốn ca-ta-lô này có được không?"
+        },
+        { "who": "↳", "jp": "ええ、いいですよ。どうぞ。", "vi": "Vâng, được chứ. Xin mời." },
+        {
+          "who": "2",
+          "jp": "この {辞書|じしょ}を {借|か}りても いいですか。",
+          "vi": "Tôi mượn cuốn từ điển này có được không?"
+        },
+        {
+          "who": "↳",
+          "jp": "すみません、ちょっと……。{今|いま} {使|つか}って います。",
+          "vi": "Xin lỗi, hơi khó ạ... Bây giờ tôi đang dùng."
+        },
+        { "who": "3", "jp": "ここで {遊|あそ}んでは いけません。", "vi": "Không được chơi ở đây." },
+        { "who": "↳", "jp": "はい。", "vi": "Vâng." },
+        {
+          "who": "4",
+          "jp": "{市役所|しやくしょ}の {電話番号|でんわばんごう}を {知|し}って いますか。",
+          "vi": "Anh/chị có biết số điện thoại của tòa thị chính không?"
+        },
+        { "who": "↳", "jp": "いいえ、{知|し}りません。", "vi": "Không, tôi không biết." },
+        { "who": "5", "jp": "マリアさんは どこに {住|す}んで いますか。", "vi": "Chị Maria sống ở đâu?" },
+        { "who": "↳", "jp": "{大阪|おおさか}に {住|す}んで います。", "vi": "Chị ấy sống ở Osaka." },
+        { "who": "6", "jp": "ワンさんは {結婚|けっこん}して いますか。", "vi": "Anh Wang đã lập gia đình chưa?" },
+        { "who": "↳", "jp": "いいえ、{独身|どくしん}です。", "vi": "Chưa, anh ấy còn độc thân." },
+        { "who": "7", "jp": "お{仕事|しごと}は {何|なん}ですか。", "vi": "Công việc của anh/chị là gì?" },
+        {
+          "who": "↳",
+          "jp": "{教師|きょうし}です。{高校|こうこう}で {教|おし}えて います。",
+          "vi": "Tôi là giáo viên. Tôi dạy ở trường cấp 3."
+        }
+      ]
+    }
+  ]
+}

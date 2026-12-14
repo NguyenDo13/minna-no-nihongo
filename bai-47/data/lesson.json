@@ -1,0 +1,11 @@
+{
+  "n": 47,
+  "total": 50,
+  "series": "Minna no Nihongo Sơ cấp",
+  "title": "第47課",
+  "sub": "Truyền đạt thông tin nghe được bằng 〜そうです, suy đoán từ tình huống bằng 〜ようです, và nói về cảm nhận bằng 〜が します.",
+  "video": { "youtube": "https://www.youtube.com/watch?v=F0-97_LpojU" },
+  "extra": [
+    { "id": "tt", "label": "Từ tượng thanh & hình", "file": "extra-tt.html" }
+  ]
+}

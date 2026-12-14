@@ -1,0 +1,202 @@
+{
+  "tabs": [
+    {
+      "id": "kaiwa",
+      "label": "Hội thoại",
+      "title": "休ませて いただけませんか (Anh cho phép tôi nghỉ được không ạ?)",
+      "audio": "audio/kaiwa.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "ミラー",
+          "jp": "{課長|かちょう}、{今|いま} お{忙|いそが}しいですか。",
+          "vi": "Thưa tổ trưởng, bây giờ anh có bận không ạ?"
+        },
+        { "who": "中村課長", "jp": "いいえ、どうぞ。", "vi": "Không, mời anh." },
+        { "who": "ミラー", "jp": "ちょっと お{願|ねが}いが あるんですが……。", "vi": "Tôi có chút việc muốn nhờ…" },
+        { "who": "中村課長", "jp": "{何|なん}ですか。", "vi": "Việc gì vậy?" },
+        {
+          "who": "ミラー",
+          "jp": "あのう、{来月|らいげつ} 7{日|なのか}から 10{日|とおか}ほど {休|やす}みを {取|と}らせて いただけませんか。",
+          "vi": "Xin lỗi, từ ngày 7 tháng sau tôi xin phép nghỉ khoảng 10 ngày có được không ạ?"
+        },
+        { "who": "中村課長", "jp": "10{日間|とおかかん}ですか。", "vi": "10 ngày à?" },
+        {
+          "who": "ミラー",
+          "jp": "{実|じつ}は アメリカの {友達|ともだち}が {結婚|けっこん}するんです。",
+          "vi": "Thật ra bạn tôi ở Mỹ sắp cưới."
+        },
+        {
+          "who": "中村課長",
+          "jp": "そうですか。 えーと、{来月|らいげつ}は 20{日|はつか}に {営業会議|えいぎょうかいぎ}が ありますが、それまでに {帰|かえ}れますね。",
+          "vi": "Vậy à. Ừm, tháng sau ngày 20 có họp kinh doanh, trước đó anh về kịp chứ?"
+        },
+        { "who": "ミラー", "jp": "はい。", "vi": "Vâng." },
+        {
+          "who": "中村課長",
+          "jp": "じゃ、かまいませんよ。 {楽|たの}しんで {来|き}て ください。",
+          "vi": "Vậy thì không sao. Anh đi chơi vui vẻ nhé."
+        },
+        { "who": "ミラー", "jp": "ありがとう ございます。", "vi": "Xin cảm ơn." }
+      ]
+    },
+    {
+      "id": "bunkei",
+      "label": "Mẫu câu",
+      "title": "文型 (Mẫu câu)",
+      "audio": "audio/bunkei.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "{息子|むすこ}を イギリスへ {留学|りゅうがく}させます。",
+          "vi": "Tôi cho con trai đi du học Anh."
+        },
+        { "who": "2", "jp": "{娘|むすめ}に ピアノを {習|なら}わせます。", "vi": "Tôi cho con gái học đàn piano." }
+      ]
+    },
+    {
+      "id": "reibun",
+      "label": "Ví dụ",
+      "title": "例文 (Ví dụ)",
+      "audio": "audio/reibun.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "この サッカー{教室|きょうしつ}は {練習|れんしゅう}が {厳|きび}しいそうですね。……ええ、{毎日|まいにち} {子|こ}どもたちを 1キロ {走|はし}らせて います。",
+          "vi": "Nghe nói lớp bóng đá này luyện tập nghiêm khắc nhỉ. …Vâng, ngày nào chúng tôi cũng bắt bọn trẻ chạy 1 km."
+        },
+        {
+          "who": "2",
+          "jp": "そろそろ {失礼|しつれい}します。……あ、ちょっと {待|ま}って ください。 {息子|むすこ}に {駅|えき}まで {送|おく}らせますから。",
+          "vi": "Cũng sắp đến lúc tôi xin phép về. …A, xin chờ một chút. Tôi sẽ bảo con trai tiễn anh ra ga."
+        },
+        {
+          "who": "3",
+          "jp": "ハンス{君|くん}は {学校|がっこう}の {勉強|べんきょう}の ほかに、{何|なに}か {習|なら}って いますか。……ええ、{柔道|じゅうどう}を したいと {言|い}ったので、{柔道|じゅうどう}{教室|きょうしつ}に {行|い}かせて います。",
+          "vi": "Ngoài việc học ở trường, Hans có học thêm gì không? …Có, cháu nói muốn học judo nên tôi cho cháu đi lớp judo."
+        },
+        {
+          "who": "4",
+          "jp": "{伊藤先生|いとうせんせい}は どんな {先生|せんせい}ですか。……いい {先生|せんせい}ですよ。 {生徒|せいと}に {好|す}きな {本|ほん}を {読|よ}ませて、{自由|じゆう}に {意見|いけん}を {言|い}わせるんです。",
+          "vi": "Thầy Ito là giáo viên như thế nào? …Là thầy giáo tốt đấy. Thầy cho học sinh đọc sách mình thích rồi cho tự do phát biểu ý kiến."
+        },
+        {
+          "who": "5",
+          "jp": "すみません。 しばらく ここに {車|くるま}を {止|と}めさせて いただけませんか。……いいですよ。",
+          "vi": "Xin lỗi. Cho tôi đỗ xe ở đây một lúc có được không? …Được chứ."
+        }
+      ]
+    },
+    {
+      "id": "a1",
+      "label": "Luyện A1",
+      "title": "練習A 1 (Chia thể sai khiến)",
+      "audio": "audio/a1.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "I-1", "jp": "てつだいます → てつだわせます", "vi": "giúp đỡ → bắt/cho giúp đỡ" },
+        { "who": "I-2", "jp": "かきます → かかせます", "vi": "viết → bắt/cho viết" },
+        { "who": "I-3", "jp": "いそぎます → いそがせます", "vi": "vội → bắt/cho vội" },
+        { "who": "I-4", "jp": "なおします → なおさせます", "vi": "sửa → bắt/cho sửa" },
+        { "who": "I-5", "jp": "もちます → もたせます", "vi": "cầm → bắt/cho cầm" },
+        { "who": "I-6", "jp": "はこびます → はこばせます", "vi": "mang → bắt/cho mang" },
+        { "who": "I-7", "jp": "のみます → のませます", "vi": "uống → bắt/cho uống" },
+        { "who": "I-8", "jp": "つくります → つくらせます", "vi": "làm → bắt/cho làm" },
+        { "who": "II-1", "jp": "たべます → たべさせます", "vi": "ăn → bắt/cho ăn" },
+        { "who": "II-2", "jp": "しらべます → しらべさせます", "vi": "tra cứu → bắt/cho tra cứu" },
+        { "who": "II-3", "jp": "います → いさせます", "vi": "ở → bắt/cho ở" },
+        { "who": "III-1", "jp": "きます → こさせます", "vi": "đến → bắt/cho đến" },
+        { "who": "III-2", "jp": "します → させます", "vi": "làm → bắt/cho làm" }
+      ]
+    },
+    {
+      "id": "a2",
+      "label": "Luyện A2",
+      "title": "練習A 2 (N を + V sai khiến)",
+      "audio": "audio/a2.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "{部長|ぶちょう}は ミラーさんを アメリカへ しゅっちょうさせました。",
+          "vi": "Trưởng phòng cho anh Miller đi công tác ở Mỹ."
+        },
+        {
+          "who": "2",
+          "jp": "{部長|ぶちょう}は さとうさんを かいぎに しゅっせきさせました。",
+          "vi": "Trưởng phòng bắt anh Sato đi dự cuộc họp."
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "label": "Luyện A3",
+      "title": "練習A 3 (N に N を + V sai khiến)",
+      "audio": "audio/a3.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "わたしは こどもに ほんを よませます。", "vi": "Tôi bắt con đọc sách." },
+        {
+          "who": "2",
+          "jp": "わたしは おとうとに {自分|じぶん}の {部屋|へや}を そうじさせます。",
+          "vi": "Tôi bắt em trai dọn phòng của nó."
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "label": "Luyện A4",
+      "title": "練習A 4 (cho phép / sắp xếp)",
+      "audio": "audio/a4.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "わたしは むすこを {好|す}きな {人|ひと}と けっこんさせました。",
+          "vi": "Tôi đã cho con trai cưới người nó thích."
+        },
+        {
+          "who": "2",
+          "jp": "わたしは むすめを {行|い}きたい {大学|だいがく}に いかせました。",
+          "vi": "Tôi đã cho con gái vào trường đại học nó muốn."
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "label": "Luyện A5",
+      "title": "練習A 5 (cho phép làm điều thích)",
+      "audio": "audio/a5.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "わたしは こどもに すきな しごとを させます。",
+          "vi": "Tôi cho con làm công việc nó thích."
+        },
+        { "who": "2", "jp": "わたしは むすこに ほしい ものを かわせます。", "vi": "Tôi cho con trai mua thứ nó muốn." }
+      ]
+    },
+    {
+      "id": "a6",
+      "label": "Luyện A6",
+      "title": "練習A 6 (〜させて いただけませんか)",
+      "audio": "audio/a6.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "すみませんが、あした やすませて いただけませんか。",
+          "vi": "Xin lỗi, ngày mai cho tôi nghỉ được không ạ?"
+        },
+        {
+          "who": "2",
+          "jp": "すみませんが、この {資料|しりょう}を コピーさせて いただけませんか。",
+          "vi": "Xin lỗi, cho tôi photo tài liệu này được không ạ?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "tabs": [
+    {
+      "id": "kaiwa",
+      "label": "Hội thoại",
+      "title": "どうやって 行きますか",
+      "audio": "audio/kaiwa.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "図書館の人", "jp": "はい、みどり{図書館|としょかん}です。", "vi": "Vâng, thư viện Midori xin nghe." },
+        {
+          "who": "カリナ",
+          "jp": "あのう、そちらまで どうやって {行|い}きますか。",
+          "vi": "Dạ, đến chỗ anh thì đi như thế nào ạ?"
+        },
+        {
+          "who": "図書館の人",
+          "jp": "{本田駅|ほんだえき}から 12{番|ばん}の バスに {乗|の}って、{図書館前|としょかんまえ}で {降|お}りて ください。{3つ目|みっつめ}です。",
+          "vi": "Chị lên xe buýt số 12 từ ga Honda rồi xuống ở trạm Toshokan-mae. Là trạm thứ ba."
+        },
+        { "who": "カリナ", "jp": "{3つ目|みっつめ}ですね。", "vi": "Trạm thứ ba nhỉ." },
+        {
+          "who": "図書館の人",
+          "jp": "ええ。{降|お}りると、{前|まえ}に {公園|こうえん}が あります。{図書館|としょかん}は {公園|こうえん}の {中|なか}の {白|しろ}い {建物|たてもの}です。",
+          "vi": "Vâng. Xuống xe thì phía trước có công viên. Thư viện là tòa nhà màu trắng ở trong công viên."
+        },
+        {
+          "who": "カリナ",
+          "jp": "わかりました。それから {本|ほん}を {借|か}りる とき、{何|なに}か {要|い}りますか。",
+          "vi": "Tôi hiểu rồi. Còn nữa, khi mượn sách thì cần gì ạ?"
+        },
+        {
+          "who": "図書館の人",
+          "jp": "お{名前|なまえ}と ご{住所|じゅうしょ}が わかる {物|もの}を {持|も}って {来|き}て ください。",
+          "vi": "Chị hãy mang theo thứ gì cho biết tên và địa chỉ của chị."
+        },
+        { "who": "カリナ", "jp": "はい。どうも ありがとう ございました。", "vi": "Vâng. Cảm ơn anh rất nhiều." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "tabs": [
+    {
+      "id": "kaiwa",
+      "label": "Hội thoại",
+      "title": "いっしょに 行きませんか",
+      "audio": "audio/kaiwa.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "佐藤", "jp": "ミラーさん。", "vi": "Anh Miller." },
+        { "who": "ミラー", "jp": "{何|なん}ですか。", "vi": "Có gì vậy ạ?" },
+        {
+          "who": "佐藤",
+          "jp": "あした {友達|ともだち}と お{花見|はなみ}を します。ミラーさんも いっしょに {行|い}きませんか。",
+          "vi": "Ngày mai tôi đi ngắm hoa anh đào với bạn. Anh Miller cũng cùng đi với chúng tôi không?"
+        },
+        { "who": "ミラー", "jp": "いいですね。どこへ {行|い}きますか。", "vi": "Hay quá. Mình đi đâu vậy?" },
+        { "who": "佐藤", "jp": "{大阪城|おおさかじょう}です。", "vi": "Lâu đài Osaka." },
+        { "who": "ミラー", "jp": "{何時|なんじ}に {行|い}きますか。", "vi": "Mình đi lúc mấy giờ?" },
+        {
+          "who": "佐藤",
+          "jp": "10{時|じ}に {大阪駅|おおさかえき}で {会|あ}いましょう。",
+          "vi": "10 giờ mình gặp nhau ở ga Osaka nhé."
+        },
+        { "who": "ミラー", "jp": "わかりました。", "vi": "Tôi hiểu rồi." },
+        { "who": "佐藤", "jp": "じゃ、また あした。", "vi": "Vậy hẹn gặp lại ngày mai." }
+      ]
+    }
+  ]
+}

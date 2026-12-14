@@ -64,7 +64,25 @@ Ví dụ dùng đúng khối `ex` như các ví dụ có sẵn trong thẻ (ché
 }
 ```
 
-Có `choices` thì là trắc nghiệm (`answer` là số từ 0). Không có `choices` thì người học gõ lại (`answer` là chuỗi hoặc mảng các cách viết đúng). `script` là lời thoại, được giấu trong mục xổ xuống. Gợi ý đặt tên mp3: `b1…`, `c1…` cho renshuu B, C; `m1…` cho mondai.
+Có `choices` thì là trắc nghiệm (`answer` là số từ 0). Không có `choices` thì người học gõ lại (`answer` là chuỗi hoặc mảng các cách viết đúng). `script` là lời thoại, được giấu trong mục xổ xuống. Thêm `"passage"` vào section để hiện bài đọc đi kèm. Câu hỏi tự luận dùng `"open": true` (kèm `"sample"` là đáp án mẫu), được viết rồi xem đáp án mẫu và không tính điểm. Trong `instruction` và `passage` có thể dùng furigana `{漢字|かな}` và xuống dòng bằng `\n`. Gợi ý đặt tên mp3: `b1…`, `c1…` cho renshuu B, C; `m1…` cho mondai.
+
+## Romaji khi rê chuột
+
+Rê chuột vào chữ tiếng Nhật (hoặc chạm một lần trên điện thoại) thì hiện tooltip romaji để bạn kiểm tra lại cách đọc. Không có dữ liệu romaji nào được lưu: trang tự chuyển đổi từ nội dung có sẵn. Nút "Romaji khi rê chuột" ở đầu trang dùng để bật/tắt và nhớ lựa chọn trên máy.
+
+Áp dụng cho: ô từ vựng, flashcard (kể cả mặt trước chỉ có chữ Hán), dòng hội thoại/shadowing, ví dụ ngữ pháp và tab Mondai. Khi đang bật "Ẩn tiếng Nhật" thì tooltip không hiện, để không lộ đáp án.
+
+Cách đọc chữ Hán lấy theo thứ tự: furigana có sẵn (`{漢字|かな}` hoặc `<ruby>`), cột kana của từ vựng, rồi từ điển `assets/dict.json`. Chữ nào không có nguồn nào thì hiện nguyên chữ Hán trong ‹ › (không đoán, để không đọc sai).
+
+Quy ước romaji: viết đủ nguyên âm để kiểm tra chính tả kana (`toukyou`, `ookii`, `miraa`), `ん` trước nguyên âm/y là `n'` (`hon'ya`), trợ từ を tách riêng (`hon o yomimasu`). Trợ từ は/へ chỉ nhận ra khi đứng cuối một cụm có dấu cách theo sau (`watashiwa gakusei...`); nếu câu viết liền không dấu cách thì は giữa câu sẽ ra `ha`. Số (3, 30) giữ nguyên và không đổi cách đọc theo lượng từ.
+
+Để ví dụ ngữ pháp (vốn không có furigana) có romaji, tạo từ điển từ từ vựng của mọi bài:
+
+```
+node tools/build-dict.js
+```
+
+Lệnh này ghi `assets/dict.json` và in báo cáo bao nhiêu chữ Hán trong ví dụ ngữ pháp đã có cách đọc, kèm danh sách chữ còn thiếu. Chạy lại mỗi khi thêm bài hoặc sửa từ vựng, rồi commit file `dict.json`. Chữ còn thiếu thì thêm furigana vào ví dụ (`<ruby>熱<rt>ねつ</rt></ruby>`) hoặc thêm từ đó vào từ vựng.
 
 ## Công cụ
 
@@ -73,6 +91,7 @@ node tools/check.js            kiểm tra mọi bài, in bảng tình trạng (m
 node tools/migrate.js 28 32    chuyển bài cũ (data.js) sang định dạng mới, tự đối chiếu 100%
 node tools/migrate.js --all    chuyển mọi bài còn dùng data.js
 node tools/migrate.js --all --remove-old   như trên và xóa data.js cũ nếu khớp
+node tools/build-dict.js       tạo assets/dict.json cho romaji và báo cáo độ phủ
 ```
 
 Lưu ý: `migrate` ghi đè mọi file trong `bai-N/data/` của bài được chuyển. Chỉ chạy cho bài còn dùng `data.js`, đừng chạy lại cho bài bạn đã ghi chú.

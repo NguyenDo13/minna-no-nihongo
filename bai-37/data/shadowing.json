@@ -1,0 +1,211 @@
+{
+  "tabs": [
+    {
+      "id": "kaiwa",
+      "label": "Hội thoại",
+      "title": "金閣寺は 14世紀に 建てられました (Chùa Kinkakuji được xây vào thế kỷ 14)",
+      "audio": "audio/kaiwa.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "ガイド",
+          "jp": "{皆様|みなさま}、あちらが {有名|ゆうめい}な {金閣寺|きんかくじ}です。 {金閣寺|きんかくじ}は 14{世紀|せいき}に {建|た}てられました。 1950{年|ねん}に {一度|いちど} {焼|や}けて しまいましたが、その{後|ご} {新|あたら}しい {建物|たてもの}が {建|た}てられて、1994{年|ねん}に {世界遺産|せかいいさん}に なりました。 {京都|きょうと}で {人気|にんき}が ある お{寺|てら}の {一|ひと}つです。",
+          "vi": "Thưa quý vị, kia là chùa Kinkakuji nổi tiếng. Kinkakuji được xây vào thế kỷ 14. Năm 1950 chùa từng bị cháy, sau đó một tòa nhà mới được xây lên và năm 1994 trở thành di sản thế giới. Đây là một trong những ngôi chùa được yêu thích ở Kyoto."
+        },
+        {
+          "who": "カリナ",
+          "jp": "きれいですね。 {壁|かべ}が {金色|きんいろ}ですが、{本物|ほんもの}の {金|きん}ですか。",
+          "vi": "Đẹp quá nhỉ. Tường màu vàng, đó là vàng thật à?"
+        },
+        {
+          "who": "ガイド",
+          "jp": "はい。 {金|きん}が 20キロぐらい {使|つか}われました。",
+          "vi": "Vâng. Người ta đã dùng khoảng 20 ký vàng."
+        },
+        {
+          "who": "カリナ",
+          "jp": "そうですか。 あの {中|なか}に {入|はい}れますか。",
+          "vi": "Vậy à. Chúng ta vào bên trong đó được không?"
+        },
+        {
+          "who": "ガイド",
+          "jp": "{中|なか}には {入|はい}れないんです。 {池|いけ}の {周|まわ}りを {歩|ある}きながら {見|み}て ください。",
+          "vi": "Không vào bên trong được. Xin hãy vừa đi bộ quanh ao vừa ngắm."
+        },
+        { "who": "カリナ", "jp": "{紅葉|もみじ}が きれいですね。", "vi": "Lá đỏ đẹp quá nhỉ." },
+        {
+          "who": "ガイド",
+          "jp": "ええ。 {金閣寺|きんかくじ}は {紅葉|もみじ}と {雪|ゆき}の {季節|きせつ}が {特|とく}に {美|うつく}しいと {言|い}われて います。",
+          "vi": "Vâng. Người ta nói Kinkakuji đẹp nhất vào mùa lá đỏ và mùa tuyết."
+        }
+      ]
+    },
+    {
+      "id": "bunkei",
+      "label": "Mẫu câu",
+      "title": "文型 (Mẫu câu)",
+      "audio": "audio/bunkei.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "{子|こ}どもの とき、よく {母|はは}に しかられました。",
+          "vi": "Hồi nhỏ tôi thường bị mẹ mắng."
+        },
+        {
+          "who": "2",
+          "jp": "ラッシュの {電車|でんしゃ}で {足|あし}を {踏|ふ}まれました。",
+          "vi": "Tôi bị dẫm vào chân trên chuyến tàu giờ cao điểm."
+        },
+        {
+          "who": "3",
+          "jp": "{法隆寺|ほうりゅうじ}は 607{年|ねん}に {建|た}てられました。",
+          "vi": "Chùa Horyuji được xây vào năm 607."
+        }
+      ]
+    },
+    {
+      "id": "reibun",
+      "label": "Ví dụ",
+      "title": "例文 (Ví dụ)",
+      "audio": "audio/reibun.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "けさ {部長|ぶちょう}に {呼|よ}ばれました。……{何|なに}か あったんですか。 {出張|しゅっちょう}の レポートの {書|か}き{方|かた}に ついて {注意|ちゅうい}されました。",
+          "vi": "Sáng nay tôi bị trưởng phòng gọi. …Có chuyện gì vậy? Tôi bị nhắc nhở về cách viết báo cáo công tác."
+        },
+        {
+          "who": "2",
+          "jp": "どう したんですか。……だれかに {傘|かさ}を まちがえられたんです。",
+          "vi": "Sao thế? …Có ai đó đã lấy nhầm ô của tôi."
+        },
+        {
+          "who": "3",
+          "jp": "また {新|あたら}しい {星|ほし}が {発見|はっけん}されましたよ。……そうですか。",
+          "vi": "Lại có một ngôi sao mới được phát hiện đấy. …Vậy à."
+        },
+        {
+          "who": "4",
+          "jp": "ことしの {世界子|せかいこ}ども{会議|かいぎ}は どこで {開|ひら}かれますか。……{広島|ひろしま}で {開|ひら}かれます。",
+          "vi": "Hội nghị trẻ em thế giới năm nay được tổ chức ở đâu? …Được tổ chức ở Hiroshima."
+        },
+        {
+          "who": "5",
+          "jp": "ビールは {麦|むぎ}から {造|つく}られます。 これが {原料|げんりょう}の {麦|むぎ}です。……これが ビールに なるんですね。",
+          "vi": "Bia được làm từ lúa mạch. Đây là lúa mạch nguyên liệu. …Cái này trở thành bia nhỉ."
+        },
+        {
+          "who": "6",
+          "jp": "ブラジルでは {何語|なにご}が {使|つか}われて いますか。……ポルトガル{語|ご}が {使|つか}われて います。",
+          "vi": "Ở Brazil người ta dùng tiếng gì? …Dùng tiếng Bồ Đào Nha."
+        }
+      ]
+    },
+    {
+      "id": "a1",
+      "label": "Luyện A1",
+      "title": "練習A 1 (ます形 → 受身)",
+      "audio": "audio/a1.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "I", "jp": "いいます → いわれます", "vi": "nói" },
+        { "who": "I", "jp": "ききます → きかれます", "vi": "nghe, hỏi" },
+        { "who": "I", "jp": "おします → おされます", "vi": "ấn, đẩy" },
+        { "who": "I", "jp": "まちます → またれます", "vi": "đợi" },
+        { "who": "I", "jp": "よびます → よばれます", "vi": "gọi" },
+        { "who": "I", "jp": "ふみます → ふまれます", "vi": "dẫm" },
+        { "who": "I", "jp": "とります → とられます", "vi": "lấy" },
+        { "who": "II", "jp": "ほめます → ほめられます", "vi": "khen" },
+        { "who": "II", "jp": "しらべます → しらべられます", "vi": "tra, kiểm tra" },
+        { "who": "II", "jp": "みます → みられます", "vi": "xem" },
+        { "who": "III", "jp": "きます → こられます", "vi": "đến" },
+        { "who": "III", "jp": "します → されます", "vi": "làm" }
+      ]
+    },
+    {
+      "id": "a2",
+      "label": "Luyện A2",
+      "title": "練習A 2 (人に 〜られました)",
+      "audio": "audio/a2.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "わたしは {部長|ぶちょう}に ほめられました。", "vi": "Tôi được trưởng phòng khen." },
+        {
+          "who": "2",
+          "jp": "わたしは {部長|ぶちょう}に {仕事|しごと}を たのまれました。",
+          "vi": "Tôi được trưởng phòng nhờ làm việc."
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "label": "Luyện A3",
+      "title": "練習A 3 (人に 物を 〜られました)",
+      "audio": "audio/a3.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "わたしは だれかに じてんしゃを とられました。", "vi": "Tôi bị ai đó lấy mất xe đạp." },
+        {
+          "who": "2",
+          "jp": "わたしは ははに マンガの ほんを すてられました。",
+          "vi": "Tôi bị mẹ vứt mất cuốn truyện tranh."
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "label": "Luyện A4",
+      "title": "練習A 4 (大阪で 〜が 開かれます)",
+      "audio": "audio/a4.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "1", "jp": "{大阪|おおさか}で てんらんかいが ひらかれます。", "vi": "Triển lãm được tổ chức ở Osaka." },
+        {
+          "who": "2",
+          "jp": "{大阪|おおさか}で こくさいかいぎが おこなわれます。",
+          "vi": "Hội nghị quốc tế được tổ chức ở Osaka."
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "label": "Luyện A5",
+      "title": "練習A 5 (物が 〜られます)",
+      "audio": "audio/a5.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "この {美術館|びじゅつかん}は {来月|らいげつ} こわされます。",
+          "vi": "Bảo tàng mỹ thuật này sẽ bị phá vào tháng sau."
+        },
+        {
+          "who": "2",
+          "jp": "この {美術館|びじゅつかん}は 100{年|ねん}まえに、たてられました。",
+          "vi": "Bảo tàng mỹ thuật này được xây cách đây 100 năm."
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "label": "Luyện A6",
+      "title": "練習A 6 (〜られて います)",
+      "audio": "audio/a6.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "にほんの くるまは いろいろな {国|くに}へ ゆしゅつされて います。",
+          "vi": "Ô tô của Nhật được xuất khẩu sang nhiều nước."
+        },
+        {
+          "who": "2",
+          "jp": "この ほんは {世界中|せかいじゅう}で よまれて います。",
+          "vi": "Quyển sách này được đọc trên toàn thế giới."
+        }
+      ]
+    }
+  ]
+}

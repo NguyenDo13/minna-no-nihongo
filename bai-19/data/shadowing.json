@@ -1,0 +1,42 @@
+{
+  "tabs": [
+    {
+      "id": "kaiwa",
+      "label": "Hội thoại",
+      "title": "ダイエットは あしたから します",
+      "audio": "audio/kaiwa.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "皆", "jp": "{乾杯|かんぱい}。", "vi": "Cạn chén!" },
+        { "who": "松本良子", "jp": "マリアさん、あまり {食|た}べませんね。", "vi": "Maria này, cô ăn ít nhỉ." },
+        {
+          "who": "マリア",
+          "jp": "ええ。きのうから ダイエットを して います。",
+          "vi": "Vâng. Từ hôm qua tôi đang ăn kiêng."
+        },
+        {
+          "who": "松本良子",
+          "jp": "そうですか。わたしも ダイエットを した ことが あります。",
+          "vi": "Vậy à. Tôi cũng từng ăn kiêng rồi."
+        },
+        { "who": "マリア", "jp": "どんな ダイエットですか。", "vi": "Ăn kiêng kiểu gì vậy ạ?" },
+        {
+          "who": "松本良子",
+          "jp": "{毎日|まいにち} りんごだけ {食|た}べたり、{水|みず}を たくさん {飲|の}んだり しました。でも、{無理|むり}な ダイエットは {体|からだ}に よくないですね。",
+          "vi": "Tôi đã ngày nào cũng chỉ ăn táo, uống thật nhiều nước, v.v. Nhưng ăn kiêng quá sức thì không tốt cho sức khỏe nhỉ."
+        },
+        { "who": "マリア", "jp": "そうですね。", "vi": "Vâng, đúng vậy." },
+        {
+          "who": "松本良子",
+          "jp": "マリアさん、この アイスクリーム、おいしいですよ。",
+          "vi": "Maria này, kem này ngon lắm đấy."
+        },
+        {
+          "who": "マリア",
+          "jp": "そうですか。……。ダイエットは また あしたから します。",
+          "vi": "Vậy à... Việc ăn kiêng thì ngày mai tôi lại làm tiếp."
+        }
+      ]
+    }
+  ]
+}

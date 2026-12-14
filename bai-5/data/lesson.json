@@ -1,0 +1,11 @@
+{
+  "n": 5,
+  "total": 50,
+  "series": "Minna no Nihongo Sơ cấp",
+  "title": "第5課",
+  "sub": "Di chuyển: 〜へ, 〜で (phương tiện), 〜と, いつ, 〜よ, 〜ね và ngày tháng",
+  "video": { "youtube": "https://www.youtube.com/watch?v=bNfsfokfcfY" },
+  "extra": [
+    { "id": "sj", "label": "Ngày nghỉ quốc gia", "file": "extra-sj.html" }
+  ]
+}

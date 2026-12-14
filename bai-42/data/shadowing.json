@@ -1,0 +1,179 @@
+{
+  "tabs": [
+    {
+      "id": "kaiwa",
+      "label": "Hội thoại",
+      "title": "ボーナスは 何に 使いますか (Anh/chị dùng tiền thưởng vào việc gì?)",
+      "audio": "audio/kaiwa.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "鈴木",
+          "jp": "{林|はやし}さん、ボーナスは いつ {出|で}るんですか。",
+          "vi": "Chị Hayashi, khi nào có thưởng vậy?"
+        },
+        {
+          "who": "林",
+          "jp": "{来週|らいしゅう}です。 {鈴木|すずき}さんの {会社|かいしゃ}は？",
+          "vi": "Tuần sau. Công ty anh Suzuki thì sao?"
+        },
+        { "who": "鈴木", "jp": "あしたです。 {楽|たの}しみですね。", "vi": "Ngày mai. Mong quá nhỉ." },
+        {
+          "who": "林",
+          "jp": "ええ。 {鈴木|すずき}さんは {何|なに}に {使|つか}いますか。",
+          "vi": "Vâng. Anh Suzuki định dùng vào việc gì?"
+        },
+        {
+          "who": "鈴木",
+          "jp": "まず {新|あたら}しい {自転車|じてんしゃ}を {買|か}って、それから {旅行|りょこう}に {行|い}って……。",
+          "vi": "Trước hết tôi mua xe đạp mới, rồi đi du lịch…"
+        },
+        { "who": "小川", "jp": "{貯金|ちょきん}は しないんですか。", "vi": "Anh không tiết kiệm sao?" },
+        {
+          "who": "鈴木",
+          "jp": "{僕|ぼく}は あまり {考|かんが}えた こと、ありませんね。",
+          "vi": "Tôi chưa nghĩ nhiều đến chuyện đó."
+        },
+        {
+          "who": "林",
+          "jp": "わたしは {半分|はんぶん}は {貯金|ちょきん}する つもりです。",
+          "vi": "Tôi định tiết kiệm ít nhất một nửa."
+        },
+        { "who": "鈴木", "jp": "えっ、{半分|はんぶん}も {貯金|ちょきん}するんですか。", "vi": "Ơ, tiết kiệm tới một nửa á?" },
+        {
+          "who": "林",
+          "jp": "ええ、いつか イギリスへ {留学|りゅうがく}しようと {思|おも}って いるんです。",
+          "vi": "Vâng, một ngày nào đó tôi định đi du học Anh."
+        },
+        {
+          "who": "小川",
+          "jp": "へえ、{独身|どくしん}の {人|ひと}は いいですね。 {全部|ぜんぶ} {自分|じぶん}の ために {使|つか}えて。 わたしは {家|いえ}の ローンを {払|はら}って、{子|こ}どもの {教育|きょういく}の ために、{貯金|ちょきん}したら、ほとんど {残|のこ}りませんよ。",
+          "vi": "Ồ, người độc thân thích nhỉ, dùng được hết cho bản thân. Còn tôi trả khoản vay nhà, rồi tiết kiệm cho việc học của con thì hầu như chẳng còn lại gì."
+        }
+      ]
+    },
+    {
+      "id": "bunkei",
+      "label": "Mẫu câu",
+      "title": "文型 (Mẫu câu)",
+      "audio": "audio/bunkei.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "{将来|しょうらい} {自分|じぶん}の {店|みせ}を {持|も}つ ために、{貯金|ちょきん}して います。",
+          "vi": "Để sau này có cửa hàng riêng, tôi đang tiết kiệm tiền."
+        },
+        {
+          "who": "2",
+          "jp": "この {靴|くつ}は {山|やま}を {歩|ある}くのに いいです。",
+          "vi": "Đôi giày này tốt để đi bộ đường núi."
+        }
+      ]
+    },
+    {
+      "id": "reibun",
+      "label": "Ví dụ",
+      "title": "例文 (Ví dụ)",
+      "audio": "audio/reibun.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "{盆踊|ぼんおど}りに {参加|さんか}する ために、{毎日|まいにち} {練習|れんしゅう}して います。……そうですか。 {楽|たの}しみですね。",
+          "vi": "Để tham gia múa Bon, tôi luyện tập mỗi ngày. …Vậy à. Mong chờ nhỉ."
+        },
+        {
+          "who": "2",
+          "jp": "なぜ {一人|ひとり}で {山|やま}に {登|のぼ}るんですか。……{一人|ひとり}に なって {考|かんが}える ために、{山|やま}に {行|い}くんです。",
+          "vi": "Sao anh leo núi một mình? …Để ở một mình suy nghĩ nên tôi đi núi."
+        },
+        {
+          "who": "3",
+          "jp": "{健康|けんこう}の ために、{何|なに}か して いますか。……いいえ。 でも、{来週|らいしゅう}から {毎朝|まいあさ} {走|はし}ろうと {思|おも}って います。",
+          "vi": "Anh có làm gì vì sức khỏe không? …Không. Nhưng từ tuần sau tôi định chạy mỗi sáng."
+        },
+        {
+          "who": "4",
+          "jp": "きれいな {曲|きょく}ですね。……「エリーゼの ために」ですよ。 ベートーベンが ある {女|おんな}の {人|ひと}の ために、{作|つく}った {曲|きょく}です。",
+          "vi": "Bản nhạc hay nhỉ. …Là “Dành cho Elise” đấy. Beethoven sáng tác cho một người phụ nữ."
+        },
+        {
+          "who": "5",
+          "jp": "これは {何|なん}に {使|つか}うんですか。……ワインを {開|あ}けるのに {使|つか}います。",
+          "vi": "Cái này dùng để làm gì? …Dùng để mở rượu vang."
+        },
+        {
+          "who": "6",
+          "jp": "2、3{日|にち}の {出張|しゅっちょう}に いい かばんが ありますか。……こちらは いかがですか。 パソコンも {入|はい}って、{便利|べんり}ですよ。",
+          "vi": "Có túi nào hợp đi công tác 2–3 ngày không? …Cái này thì sao? Đựng được cả laptop, tiện lắm."
+        },
+        {
+          "who": "7",
+          "jp": "この {橋|はし}を {造|つく}るのに {何年|なんねん} かかりましたか。……12{年|ねん} かかりました。",
+          "vi": "Xây cây cầu này mất mấy năm? …Mất 12 năm."
+        }
+      ]
+    },
+    {
+      "id": "a1",
+      "label": "Luyện A1",
+      "title": "練習A 1 (〜ために)",
+      "audio": "audio/a1.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "{家|いえ}を かう ために、{一生懸命|いっしょうけんめい} {働|はたら}きます。",
+          "vi": "Tôi làm việc hết sức để mua nhà."
+        },
+        {
+          "who": "2",
+          "jp": "{会社|かいしゃ}を つくる ために、{一生懸命|いっしょうけんめい} {働|はたら}きます。",
+          "vi": "Tôi làm việc hết sức để lập công ty."
+        },
+        {
+          "who": "3",
+          "jp": "しょうらいの かぞくの ために、{一生懸命|いっしょうけんめい} {働|はたら}きます。",
+          "vi": "Tôi làm việc hết sức vì gia đình tương lai."
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "label": "Luyện A2",
+      "title": "練習A 2 (〜のに)",
+      "audio": "audio/a2.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "この かばんは {絵|え}を はこぶのに {使|つか}います。",
+          "vi": "Cái túi này dùng để mang tranh."
+        },
+        {
+          "who": "2",
+          "jp": "この かばんは {出張|しゅっちょう}に {使|つか}います。",
+          "vi": "Cái túi này dùng để đi công tác."
+        },
+        { "who": "3", "jp": "この かばんは パソコンを いれるのに いいです。", "vi": "Cái túi này tốt để đựng laptop." },
+        { "who": "4", "jp": "この かばんは {旅行|りょこう}に いいです。", "vi": "Cái túi này tốt cho du lịch." }
+      ]
+    },
+    {
+      "id": "a3",
+      "label": "Luyện A3",
+      "title": "練習A 3 (〜のに かかります)",
+      "audio": "audio/a3.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "{家|いえ}を たてるのに 2,000{万円|まんえん} かかります。",
+          "vi": "Xây nhà tốn 20 triệu yên."
+        },
+        { "who": "2", "jp": "ひっこしに {二日|ふつか} かかります。", "vi": "Chuyển nhà mất 2 ngày." }
+      ]
+    }
+  ]
+}

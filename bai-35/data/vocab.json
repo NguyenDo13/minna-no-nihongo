@@ -1,0 +1,91 @@
+{
+  "groups": {
+    "dt": { "name": "Động từ", "hue": 215 },
+    "kh": { "name": "Danh từ & từ khác", "hue": 40 },
+    "dd": { "name": "Địa danh & tên riêng", "hue": 330 },
+    "hc": { "name": "Hội thoại", "hue": 290 },
+    "dh": { "name": "Đọc hiểu", "hue": 25 }
+  },
+  "words": [
+    { "g": "dt", "kana": "さきます", "kanji": "咲きます", "vi": "nở [hoa]: はなが さきます (I)" },
+    { "g": "dt", "kana": "かわります", "kanji": "変わります", "vi": "đổi, thay đổi [màu]: いろが かわります (I)" },
+    { "g": "dt", "kana": "こまります", "kanji": "困ります", "vi": "khó khăn (I)" },
+    { "g": "dt", "kana": "つけます", "kanji": "付けます", "vi": "đánh [dấu tròn]: まるを つけます (II)" },
+    {
+      "g": "dt",
+      "kana": "なおります",
+      "kanji": "治ります、直ります",
+      "vi": "khỏi [bệnh]: びょうきが なおります; được sửa xong [hỏng hóc]: こしょうが なおります (I)"
+    },
+    { "g": "dt", "kana": "クリックします", "kanji": "", "vi": "click chuột (III)" },
+    { "g": "dt", "kana": "にゅうりょくします", "kanji": "入力します", "vi": "nhập vào (III)" },
+    { "g": "kh", "kana": "ただしい", "kanji": "正しい", "vi": "đúng" },
+    { "g": "kh", "kana": "むこう", "kanji": "向こう", "vi": "đằng ấy, phía đối diện" },
+    { "g": "kh", "kana": "しま", "kanji": "島", "vi": "đảo" },
+    { "g": "kh", "kana": "みなと", "kanji": "港", "vi": "cảng" },
+    { "g": "kh", "kana": "きんじょ", "kanji": "近所", "vi": "hàng xóm" },
+    { "g": "kh", "kana": "おくじょう", "kanji": "屋上", "vi": "tầng thượng" },
+    { "g": "kh", "kana": "かいがい", "kanji": "海外", "vi": "nước ngoài" },
+    { "g": "kh", "kana": "やまのぼり", "kanji": "山登り", "vi": "leo núi" },
+    { "g": "kh", "kana": "れきし", "kanji": "歴史", "vi": "lịch sử" },
+    { "g": "kh", "kana": "きかい", "kanji": "機会", "vi": "cơ hội" },
+    { "g": "kh", "kana": "きょか", "kanji": "許可", "vi": "sự cho phép" },
+    { "g": "kh", "kana": "まる", "kanji": "丸", "vi": "dấu tròn" },
+    {
+      "g": "kh",
+      "kana": "ふりがな",
+      "kanji": "",
+      "vi": "Furigana (chữ Kana biểu thị cách đọc của chữ Hán)"
+    },
+    { "g": "kh", "kana": "せつび", "kanji": "設備", "vi": "thiết bị" },
+    { "g": "kh", "kana": "レバー", "kanji": "", "vi": "cần, cần gạt" },
+    { "g": "kh", "kana": "キー", "kanji": "", "vi": "phím" },
+    { "g": "kh", "kana": "カーテン", "kanji": "", "vi": "rèm cửa" },
+    { "g": "kh", "kana": "ひも", "kanji": "", "vi": "sợi dây" },
+    { "g": "kh", "kana": "すいはんき", "kanji": "炊飯器", "vi": "nồi cơm điện" },
+    { "g": "kh", "kana": "は", "kanji": "葉", "vi": "lá" },
+    { "g": "kh", "kana": "むかし", "kanji": "昔", "vi": "ngày xưa" },
+    { "g": "kh", "kana": "もっと", "kanji": "", "vi": "hơn nữa" },
+    { "g": "kh", "kana": "これで おわりましょう。", "kanji": "これで 終わりましょう。", "vi": "Chúng ta dừng ở đây nhé." },
+    { "g": "dd", "kana": "はこね", "kanji": "箱根", "vi": "khu nghỉ dưỡng, tham quan ở tỉnh Kanagawa" },
+    { "g": "dd", "kana": "にっこう", "kanji": "日光", "vi": "địa điểm tham quan ở tỉnh Tochigi" },
+    { "g": "dd", "kana": "アフリカ", "kanji": "", "vi": "châu Phi" },
+    { "g": "dd", "kana": "マンガミュージアム", "kanji": "", "vi": "Bảo tàng truyện tranh quốc tế Kyoto" },
+    { "g": "dd", "kana": "みんなの がっこう", "kanji": "みんなの 学校", "vi": "tên trường tiếng Nhật giả định" },
+    { "g": "dd", "kana": "だいこくずし", "kanji": "大黒ずし", "vi": "tên quán sushi giả định" },
+    {
+      "g": "dd",
+      "kana": "IMCパソコンきょうしつ",
+      "kanji": "IMCパソコン教室",
+      "vi": "tên trường đào tạo chuyên môn máy tính giả định"
+    },
+    { "g": "dd", "kana": "ははの あじ", "kanji": "母の 味", "vi": "tiêu đề của cuốn sách giả định" },
+    { "g": "dd", "kana": "はる", "kanji": "", "vi": "hiệu làm đẹp giả định" },
+    { "g": "dd", "kana": "さとうしか", "kanji": "佐藤歯科", "vi": "phòng nha giả định" },
+    { "g": "dd", "kana": "まいにちクッキング", "kanji": "毎日クッキング", "vi": "trường dạy nấu ăn giả định" },
+    { "g": "dd", "kana": "くさつ", "kanji": "草津", "vi": "khu nghỉ dưỡng ở tỉnh Gunma" },
+    {
+      "g": "dd",
+      "kana": "しがこうげん",
+      "kanji": "志賀高原",
+      "vi": "cao nguyên nằm trong công viên quốc gia thuộc tỉnh Nagano"
+    },
+    { "g": "hc", "kana": "それなら", "kanji": "", "vi": "nếu thế thì, nếu vậy thì" },
+    { "g": "hc", "kana": "やこうバス", "kanji": "夜行バス", "vi": "xe buýt đêm" },
+    {
+      "g": "hc",
+      "kana": "さあ",
+      "kanji": "",
+      "vi": "ờ, à (dùng ở đầu câu nói khi không nắm rõ một việc gì)"
+    },
+    { "g": "hc", "kana": "りょこうしゃ", "kanji": "旅行社", "vi": "công ty du lịch" },
+    { "g": "hc", "kana": "くわしい", "kanji": "詳しい", "vi": "cụ thể, chi tiết" },
+    { "g": "hc", "kana": "スキーじょう", "kanji": "スキー場", "vi": "khu trượt tuyết" },
+    { "g": "dh", "kana": "しゅ", "kanji": "朱", "vi": "màu đỏ tươi" },
+    { "g": "dh", "kana": "まじわります", "kanji": "交わります", "vi": "chơi với, quen với (I)" },
+    { "g": "dh", "kana": "ことわざ", "kanji": "", "vi": "thành ngữ, tục ngữ" },
+    { "g": "dh", "kana": "かんけい", "kanji": "関係", "vi": "quan hệ" },
+    { "g": "dh", "kana": "なかよく します", "kanji": "仲よく します", "vi": "chơi thân với (III)" },
+    { "g": "dh", "kana": "ひつよう[な]", "kanji": "必要[な]", "vi": "cần thiết" }
+  ]
+}

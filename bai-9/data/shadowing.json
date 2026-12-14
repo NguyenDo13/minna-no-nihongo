@@ -1,0 +1,40 @@
+{
+  "tabs": [
+    {
+      "id": "kaiwa",
+      "label": "Hội thoại",
+      "title": "残念ですが",
+      "audio": "audio/kaiwa.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "木村", "jp": "はい。", "vi": "Vâng." },
+        { "who": "ミラー", "jp": "{木村|きむら}さんですか。ミラーです。", "vi": "Anh Kimura phải không? Miller đây." },
+        {
+          "who": "木村",
+          "jp": "ああ、ミラーさん、こんばんは。お{元気|げんき}ですか。",
+          "vi": "À, anh Miller, chào buổi tối. Anh khỏe không?"
+        },
+        {
+          "who": "ミラー",
+          "jp": "ええ、{元気|げんき}です。あのう、{木村|きむら}さん、クラシックの コンサート、いっしょに いかがですか。",
+          "vi": "Vâng, tôi khỏe. À này anh Kimura, anh cùng đi buổi hòa nhạc cổ điển với tôi không?"
+        },
+        { "who": "木村", "jp": "いいですね。いつですか。", "vi": "Hay quá. Khi nào vậy?" },
+        { "who": "ミラー", "jp": "{来週|らいしゅう}の {金曜日|きんようび}の {晩|ばん}です。", "vi": "Tối thứ Sáu tuần sau." },
+        {
+          "who": "木村",
+          "jp": "{金曜日|きんようび}ですか。{金曜日|きんようび}の {晩|ばん}は ちょっと……。",
+          "vi": "Thứ Sáu à? Tối thứ Sáu thì hơi..."
+        },
+        { "who": "ミラー", "jp": "だめですか。", "vi": "Không được à?" },
+        {
+          "who": "木村",
+          "jp": "ええ、{残念|ざんねん}ですが、{友達|ともだち}と {約束|やくそく}が ありますから、……。",
+          "vi": "Vâng, tiếc quá, nhưng tôi có hẹn với bạn nên..."
+        },
+        { "who": "ミラー", "jp": "そうですか。", "vi": "Vậy à." },
+        { "who": "木村", "jp": "ええ。また {今度|こんど} お{願|ねが}いします。", "vi": "Vâng. Lần sau nhờ anh nhé." }
+      ]
+    }
+  ]
+}

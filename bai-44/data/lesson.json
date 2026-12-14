@@ -1,0 +1,11 @@
+{
+  "n": 44,
+  "total": 50,
+  "series": "Minna no Nihongo Sơ cấp",
+  "title": "第44課",
+  "sub": "Nói quá mức bằng 〜すぎます, dễ/khó bằng 〜やすい／にくい, làm biến đổi đối tượng bằng 〜く／〜に します và lựa chọn bằng 〜に します.",
+  "video": { "youtube": "https://www.youtube.com/watch?v=YhHTAwn5QnM" },
+  "extra": [
+    { "id": "ls", "label": "Hiệu làm tóc", "file": "extra-ls.html" }
+  ]
+}

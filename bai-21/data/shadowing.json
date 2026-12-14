@@ -1,0 +1,47 @@
+{
+  "tabs": [
+    {
+      "id": "kaiwa",
+      "label": "Hội thoại",
+      "title": "わたしも そう 思います",
+      "audio": "audio/kaiwa.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "松本",
+          "jp": "あ、サントスさん、{久|ひさ}しぶりですね。",
+          "vi": "A, anh Santos, lâu quá không gặp nhỉ."
+        },
+        {
+          "who": "サントス",
+          "jp": "あ、{松本|まつもと}さん、お{元気|げんき}ですか。",
+          "vi": "A, anh Matsumoto, anh khỏe không?"
+        },
+        { "who": "松本", "jp": "ええ。ちょっと ビールでも {飲|の}みませんか。", "vi": "Vâng. Anh uống chút bia nhé?" },
+        { "who": "サントス", "jp": "いいですね。", "vi": "Hay đấy." },
+        {
+          "who": "サントス",
+          "jp": "{今晩|こんばん} 10{時|じ}から {日本|にほん}と ブラジルの サッカーの {試合|しあい}が ありますね。",
+          "vi": "Tối nay từ 10 giờ có trận bóng đá Nhật Bản - Braxin nhỉ."
+        },
+        {
+          "who": "松本",
+          "jp": "ああ、そうですね。サントスさんは どちらが {勝|か}つと {思|おも}いますか。",
+          "vi": "À, đúng rồi nhỉ. Anh Santos nghĩ bên nào sẽ thắng?"
+        },
+        { "who": "サントス", "jp": "もちろん ブラジルですよ。", "vi": "Tất nhiên là Braxin rồi." },
+        {
+          "who": "松本",
+          "jp": "そうですね。でも、{最近|さいきん} {日本|にほん}も {強|つよ}く なりましたよ。",
+          "vi": "Đúng vậy. Nhưng gần đây Nhật Bản cũng mạnh lên rồi đấy."
+        },
+        {
+          "who": "サントス",
+          "jp": "ええ、わたしも そう {思|おも}いますが、……。あ、もう {帰|かえ}らないと……。",
+          "vi": "Vâng, tôi cũng nghĩ thế, nhưng mà.... A, tôi phải về bây giờ không thì...."
+        },
+        { "who": "松本", "jp": "ええ、{帰|かえ}りましょう。", "vi": "Vâng, ta về thôi." }
+      ]
+    }
+  ]
+}

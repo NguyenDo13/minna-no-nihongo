@@ -1,0 +1,11 @@
+{
+  "n": 48,
+  "total": 50,
+  "series": "Minna no Nihongo Sơ cấp",
+  "title": "第48課",
+  "sub": "Học thể sai khiến để nói việc bắt buộc hoặc cho phép người khác làm, và xin phép lịch sự bằng 〜させて いただけませんか.",
+  "video": { "youtube": "https://www.youtube.com/watch?v=TMGEUNjcT1A" },
+  "extra": [
+    { "id": "dg", "label": "Dạy bảo & rèn giũa", "file": "extra-dg.html" }
+  ]
+}

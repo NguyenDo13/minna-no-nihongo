@@ -1,0 +1,44 @@
+{
+  "tabs": [
+    {
+      "id": "kaiwa",
+      "label": "Hội thoại",
+      "title": "手伝いに 行きましょうか",
+      "audio": "audio/kaiwa.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "カリナ",
+          "jp": "ワンさん、{日曜日|にちようび} {引|ひ}っ{越|こ}しですね。{手伝|てつだ}いに {行|い}きましょうか。",
+          "vi": "Anh Wang, chủ nhật anh chuyển nhà nhỉ. Tôi đến giúp anh nhé?"
+        },
+        {
+          "who": "ワン",
+          "jp": "ありがとう ございます。じゃ、すみませんが、9{時|じ}ごろ お{願|ねが}いします。",
+          "vi": "Cảm ơn chị. Vậy xin lỗi, nhờ chị khoảng 9 giờ."
+        },
+        {
+          "who": "カリナ",
+          "jp": "ほかに だれが {手伝|てつだ}いに {行|い}きますか。",
+          "vi": "Ngoài ra còn ai đến giúp nữa?"
+        },
+        {
+          "who": "ワン",
+          "jp": "{山田|やまだ}さんと ミラーさんが {来|き}て くれます。",
+          "vi": "Anh Yamada và anh Miller sẽ đến giúp tôi."
+        },
+        { "who": "カリナ", "jp": "{車|くるま}は？", "vi": "Còn xe thì sao?" },
+        { "who": "ワン", "jp": "{山田|やまだ}さんに {貸|か}して もらいます。", "vi": "Tôi sẽ nhờ anh Yamada cho mượn." },
+        { "who": "カリナ", "jp": "{昼|ひる}ごはんは どう しますか。", "vi": "Bữa trưa anh tính sao?" },
+        { "who": "ワン", "jp": "えーと……。", "vi": "Ừm...." },
+        {
+          "who": "カリナ",
+          "jp": "わたしが お{弁当|べんとう}を {持|も}って {行|い}きましょうか。",
+          "vi": "Tôi mang cơm hộp đến nhé?"
+        },
+        { "who": "ワン", "jp": "すみません。お{願|ねが}いします。", "vi": "Xin lỗi chị. Nhờ chị nhé." },
+        { "who": "カリナ", "jp": "じゃ、{日曜日|にちようび}に。", "vi": "Vậy hẹn chủ nhật nhé." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "tabs": [
+    {
+      "id": "kaiwa",
+      "label": "Hội thoại",
+      "title": "コースを まちがえた 場合は、どう したら いいですか (Nếu chạy nhầm đường thì phải làm thế nào?)",
+      "audio": "audio/kaiwa.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "係員",
+          "jp": "{皆|みな}さん、この マラソンは {健康|けんこう}マラソンですから、{無理|むり}を しないで ください。 もし {気分|きぶん}が {悪|わる}く なったら、{係員|かかりいん}に {言|い}って ください。",
+          "vi": "Thưa mọi người, vì đây là cuộc chạy ma-ra-tông vì sức khỏe nên xin đừng gắng sức. Nếu thấy khó chịu thì hãy nói với nhân viên phụ trách."
+        },
+        { "who": "参加者全員", "jp": "はい。", "vi": "Vâng." },
+        {
+          "who": "参加者1",
+          "jp": "すみません。 コースを まちがえた {場合|ばあい}は、どう したら いいですか。",
+          "vi": "Xin lỗi. Nếu chạy nhầm đường thì phải làm thế nào ạ?"
+        },
+        {
+          "who": "係員",
+          "jp": "{元|もと}の {所|ところ}に {戻|もど}って、{続|つづ}けて ください。",
+          "vi": "Hãy quay lại chỗ cũ rồi chạy tiếp."
+        },
+        {
+          "who": "参加者2",
+          "jp": "あのう、{途中|とちゅう}で やめたい {場合|ばあい}は？",
+          "vi": "Ừm, nếu muốn bỏ cuộc giữa chừng thì sao ạ?"
+        },
+        {
+          "who": "係員",
+          "jp": "その {場合|ばあい}は、{近|ちか}くの {係員|かかりいん}に {名前|なまえ}を {言|い}って、{帰|かえ}って ください。 では、スタートの {時間|じかん}です。",
+          "vi": "Trường hợp đó, hãy nói tên với nhân viên ở gần rồi ra về. Nào, đến giờ xuất phát rồi."
+        },
+        {
+          "who": "鈴木",
+          "jp": "ミラーさん、マラソンは どうでしたか。",
+          "vi": "Anh Miller, cuộc chạy ma-ra-tông thế nào?"
+        },
+        { "who": "ミラー", "jp": "2{位|い}でした。", "vi": "Tôi về nhì." },
+        { "who": "鈴木", "jp": "2{位|い}だったんですか。 すごいですね。", "vi": "Hạng nhì cơ à? Giỏi quá." },
+        {
+          "who": "ミラー",
+          "jp": "いいえ、{一生懸命|いっしょうけんめい} {練習|れんしゅう}したのに、{優勝|ゆうしょう}できなくて、{残念|ざんねん}です。",
+          "vi": "Không đâu, tôi đã luyện tập hết sức mà không thắng được, tiếc quá."
+        },
+        { "who": "鈴木", "jp": "また {来年|らいねん}が ありますよ。", "vi": "Sang năm vẫn còn cơ hội mà." }
+      ]
+    },
+    {
+      "id": "bunkei",
+      "label": "Mẫu câu",
+      "title": "文型 (Mẫu câu)",
+      "audio": "audio/bunkei.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "カードを なくした {場合|ばあい}は、すぐ カード{会社|かいしゃ}に {連絡|れんらく}して ください。",
+          "vi": "Nếu làm mất thẻ thì hãy liên lạc ngay với công ty thẻ."
+        },
+        {
+          "who": "2",
+          "jp": "{約束|やくそく}を したのに、{彼女|かのじょ}は {来|き}ませんでした。",
+          "vi": "Tôi đã hẹn với cô ấy, thế mà cô ấy không đến."
+        }
+      ]
+    },
+    {
+      "id": "reibun",
+      "label": "Ví dụ",
+      "title": "例文 (Ví dụ)",
+      "audio": "audio/reibun.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "{地震|じしん}で {電車|でんしゃ}が {止|と}まった {場合|ばあい}は、{無理|むり}に {帰|かえ}らないで、{会社|かいしゃ}に {泊|と}まって ください。……はい、わかりました。",
+          "vi": "Nếu tàu điện dừng vì động đất thì đừng cố về, hãy ngủ lại công ty. …Vâng, tôi hiểu rồi."
+        },
+        {
+          "who": "2",
+          "jp": "これが この コンピューターの {保証書|ほしょうしょ}です。 {調子|ちょうし}が {悪|わる}い {場合|ばあい}は、この {番号|ばんごう}に {連絡|れんらく}して ください。……はい、わかりました。",
+          "vi": "Đây là phiếu bảo hành của máy tính này. Nếu máy trục trặc, hãy liên lạc theo số này. …Vâng, tôi hiểu rồi."
+        },
+        {
+          "who": "3",
+          "jp": "あのう、この {図書館|としょかん}では コピーの {領収書|りょうしゅうしょ}が もらえますか。……ええ。 {必要|ひつよう}な {場合|ばあい}は、{言|い}って ください。",
+          "vi": "Xin lỗi, thư viện này có đưa hóa đơn tiền photo không ạ? …Có. Nếu cần thì cứ nói."
+        },
+        {
+          "who": "4",
+          "jp": "{火事|かじ}や {地震|じしん}の {場合|ばあい}は、{絶対|ぜったい}に エレベーターを {使|つか}わないで ください。……はい、わかりました。",
+          "vi": "Khi có hỏa hoạn hay động đất, tuyệt đối không dùng thang máy. …Vâng, tôi hiểu rồi."
+        },
+        {
+          "who": "5",
+          "jp": "スピーチは うまく いきましたか。……いいえ。 {一生懸命|いっしょうけんめい} {練習|れんしゅう}して {覚|おぼ}えたのに、{途中|とちゅう}で {忘|わす}れて しまいました。",
+          "vi": "Bài phát biểu có suôn sẻ không? …Không. Tôi đã luyện tập và học thuộc hết sức, vậy mà giữa chừng lại quên mất."
+        },
+        {
+          "who": "6",
+          "jp": "{冬|ふゆ}なのに、{桜|さくら}が {咲|さ}いて いますね。……えっ、あれは {桜|さくら}じゃ ありません。 {梅|うめ}ですよ。",
+          "vi": "Mùa đông mà hoa anh đào đã nở nhỉ. …Ơ, đó không phải anh đào đâu. Là hoa mơ đấy."
+        }
+      ]
+    },
+    {
+      "id": "a1",
+      "label": "Luyện A1",
+      "title": "練習A 1 (〜場合は)",
+      "audio": "audio/a1.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "{会社|かいしゃ}に おくれる {場合|ばあい}は、{連絡|れんらく}して ください。",
+          "vi": "Nếu bị muộn giờ làm thì hãy liên lạc."
+        },
+        {
+          "who": "2",
+          "jp": "{荷物|にもつ}が つかない {場合|ばあい}は、{連絡|れんらく}して ください。",
+          "vi": "Nếu hành lý không đến thì hãy liên lạc."
+        },
+        {
+          "who": "3",
+          "jp": "{交通事故|こうつうじこ}に あった {場合|ばあい}は、{連絡|れんらく}して ください。",
+          "vi": "Nếu gặp tai nạn giao thông thì hãy liên lạc."
+        },
+        {
+          "who": "4",
+          "jp": "コピー{機|き}の {調子|ちょうし}が わるい {場合|ばあい}は、{連絡|れんらく}して ください。",
+          "vi": "Nếu máy photocopy trục trặc thì hãy liên lạc."
+        },
+        {
+          "who": "5",
+          "jp": "{資料|しりょう}が ひつような {場合|ばあい}は、{連絡|れんらく}して ください。",
+          "vi": "Nếu cần tài liệu thì hãy liên lạc."
+        },
+        {
+          "who": "6",
+          "jp": "エレベーターが こしょうの {場合|ばあい}は、{連絡|れんらく}して ください。",
+          "vi": "Nếu thang máy hỏng thì hãy liên lạc."
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "label": "Luyện A2",
+      "title": "練習A 2 (〜のに)",
+      "audio": "audio/a2.mp3",
+      "segments": [],
+      "lines": [
+        {
+          "who": "1",
+          "jp": "{一生懸命|いっしょうけんめい} べんきょうしたのに、{試験|しけん}の {点|てん}が {悪|わる}かったです。",
+          "vi": "Tôi đã học hết sức mà điểm thi lại thấp."
+        },
+        {
+          "who": "2",
+          "jp": "30{分|ぷん}も まって いるのに、タクシーが {来|き}ません。",
+          "vi": "Đã đợi tới 30 phút rồi mà taxi vẫn không đến."
+        },
+        {
+          "who": "3",
+          "jp": "この レストランは おいしくないのに、{値段|ねだん}が {高|たか}いです。",
+          "vi": "Nhà hàng này không ngon mà giá lại cao."
+        },
+        {
+          "who": "4",
+          "jp": "{夫|おっと}は {料理|りょうり}が じょうずなのに、あまり {作|つく}って くれません。",
+          "vi": "Chồng tôi nấu ăn giỏi vậy mà ít khi nấu cho tôi."
+        },
+        {
+          "who": "5",
+          "jp": "きょうは にちようびなのに、{働|はたら}かなければ なりません。",
+          "vi": "Hôm nay là chủ nhật mà tôi phải làm việc."
+        }
+      ]
+    }
+  ]
+}

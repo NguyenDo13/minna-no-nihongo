@@ -1,0 +1,23 @@
+{
+  "tabs": [
+    {
+      "id": "kaiwa",
+      "label": "Hội thoại",
+      "title": "これから お世話に なります",
+      "audio": "audio/kaiwa.mp3",
+      "segments": [],
+      "lines": [
+        { "who": "山田一郎", "jp": "はい。どなたですか。", "vi": "Vâng. Ai đấy ạ?" },
+        { "who": "サントス", "jp": "408の サントスです。", "vi": "Tôi là Santos ở phòng 408." },
+        {
+          "who": "サントス",
+          "jp": "こんにちは。サントスです。これから お{世話|せわ}に なります。どうぞ よろしく お{願|ねが}いします。",
+          "vi": "Xin chào. Tôi là Santos. Từ nay mong anh giúp đỡ. Rất mong được anh giúp đỡ."
+        },
+        { "who": "山田一郎", "jp": "こちらこそ よろしく お{願|ねが}いします。", "vi": "Chính tôi mới mong anh giúp đỡ." },
+        { "who": "サントス", "jp": "あのう、これ、コーヒーです。どうぞ。", "vi": "À, đây là cà phê. Xin mời anh." },
+        { "who": "山田一郎", "jp": "どうも ありがとう ございます。", "vi": "Xin cảm ơn anh nhiều." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "groups": {
+    "dt": { "name": "Động từ", "hue": 215 },
+    "kh": { "name": "Danh từ & từ khác", "hue": 40 },
+    "hc": { "name": "Hội thoại", "hue": 290 },
+    "dh": { "name": "Đọc hiểu", "hue": 25 }
+  },
+  "words": [
+    { "g": "dt", "kana": "あいます", "kanji": "", "vi": "gặp [tai nạn]: じこに あいます (I)" },
+    { "g": "dt", "kana": "ちょきんします", "kanji": "貯金します", "vi": "tiết kiệm tiền (III)" },
+    { "g": "dt", "kana": "すぎます", "kanji": "過ぎます", "vi": "quá [7 giờ]: 7じを すぎます (II)" },
+    { "g": "dt", "kana": "なれます", "kanji": "慣れます", "vi": "quen với [công việc]: しごとに なれます (II)" },
+    {
+      "g": "dt",
+      "kana": "くさります",
+      "kanji": "腐ります",
+      "vi": "bị hỏng, bị thiu, bị ôi, bị nát [thức ăn]: たべものが くさります (I)"
+    },
+    {
+      "g": "kh",
+      "kana": "けんどう",
+      "kanji": "剣道",
+      "vi": "kiếm đạo (môn đấu kiếm truyền thống kiểu Nhật)"
+    },
+    { "g": "kh", "kana": "じゅうどう", "kanji": "柔道", "vi": "Judo" },
+    { "g": "kh", "kana": "ラッシュ", "kanji": "", "vi": "tắc đường" },
+    { "g": "kh", "kana": "うちゅう", "kanji": "宇宙", "vi": "vũ trụ" },
+    { "g": "kh", "kana": "きょく", "kanji": "曲", "vi": "ca khúc, bản nhạc" },
+    { "g": "kh", "kana": "まいしゅう", "kanji": "毎週", "vi": "hàng tuần" },
+    { "g": "kh", "kana": "まいつき", "kanji": "毎月", "vi": "hàng tháng" },
+    { "g": "kh", "kana": "まいとし(まいねん)", "kanji": "毎年", "vi": "hàng năm" },
+    { "g": "kh", "kana": "このごろ", "kanji": "", "vi": "dạo này" },
+    { "g": "kh", "kana": "やっと", "kanji": "", "vi": "cuối cùng thì cũng" },
+    { "g": "kh", "kana": "かなり", "kanji": "", "vi": "khá" },
+    { "g": "kh", "kana": "かならず", "kanji": "必ず", "vi": "nhất định" },
+    { "g": "kh", "kana": "ぜったいに", "kanji": "絶対に", "vi": "tuyệt đối" },
+    { "g": "kh", "kana": "じょうずに", "kanji": "上手に", "vi": "giỏi" },
+    { "g": "kh", "kana": "できるだけ", "kanji": "", "vi": "trong khả năng có thể" },
+    {
+      "g": "kh",
+      "kana": "ほとんど",
+      "kanji": "",
+      "vi": "hầu hết, phần lớn (trong câu khẳng định), gần như hoàn toàn (trong câu phủ định)"
+    },
+    {
+      "g": "kh",
+      "kana": "ショパン",
+      "kanji": "",
+      "vi": "Chopin, nhà soạn nhạc người Ba Lan (1810 - 49)"
+    },
+    { "g": "hc", "kana": "おきゃくさま", "kanji": "お客様", "vi": "quý khách (kính ngữ của おきゃくさん)" },
+    { "g": "hc", "kana": "とくべつ[な]", "kanji": "特別[な]", "vi": "đặc biệt" },
+    { "g": "hc", "kana": "していらっしゃいます", "kanji": "", "vi": "đang làm (kính ngữ của しています)" },
+    { "g": "hc", "kana": "すいえい", "kanji": "水泳", "vi": "bơi" },
+    { "g": "hc", "kana": "ちがいます", "kanji": "違います", "vi": "khác nhau (I)" },
+    {
+      "g": "hc",
+      "kana": "つかっていらっしゃるんですね。",
+      "kanji": "使って いらっしゃるんですね。",
+      "vi": "đang dùng (kính ngữ của つかっているんですね)"
+    },
+    { "g": "hc", "kana": "チャレンジします", "kanji": "", "vi": "thử sức, thử làm (III)" },
+    { "g": "hc", "kana": "きもち", "kanji": "気持ち", "vi": "tâm thế" },
+    { "g": "dh", "kana": "のりもの", "kanji": "乗り物", "vi": "phương tiện đi lại" },
+    { "g": "dh", "kana": "〜せいき", "kanji": "〜世紀", "vi": "thế kỷ 〜" },
+    { "g": "dh", "kana": "とおく", "kanji": "遠く", "vi": "nơi xa" },
+    { "g": "dh", "kana": "めずらしい", "kanji": "珍しい", "vi": "hiếm" },
+    { "g": "dh", "kana": "きしゃ", "kanji": "汽車", "vi": "tàu lửa chạy bằng hơi nước" },
+    { "g": "dh", "kana": "きせん", "kanji": "汽船", "vi": "tàu thủy chạy bằng hơi nước" },
+    { "g": "dh", "kana": "おおぜいの 〜", "kanji": "大勢の 〜", "vi": "nhiều 〜 (dùng cho người)" },
+    { "g": "dh", "kana": "はこびます", "kanji": "運びます", "vi": "vận chuyển (I)" },
+    { "g": "dh", "kana": "りようします", "kanji": "利用します", "vi": "sử dụng (III)" },
+    { "g": "dh", "kana": "じゆうに", "kanji": "自由に", "vi": "thoải mái" }
+  ]
+}

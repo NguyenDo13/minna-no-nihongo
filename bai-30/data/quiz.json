@@ -1,0 +1,38 @@
+[
+  {
+    "q": "机の 上に メモが 置いて ( )。(Trên bàn có để tờ giấy ghi chú.)",
+    "choices": ["います", "おきます", "あります", "しまいます"],
+    "answer": 2,
+    "why": "Ngoại động từ (置きます) + て あります diễn tả trạng thái là kết quả của hành động có chủ ý."
+  },
+  {
+    "q": "旅行の 前に、切符を 買って ( )。(Trước chuyến đi tôi mua sẵn vé.)",
+    "choices": ["おきます", "あります", "います", "しまいます"],
+    "answer": 0,
+    "why": "〜て おきます: làm sẵn việc cần thiết trước một thời điểm nhất định."
+  },
+  {
+    "q": "窓が ( ) あります。(Cửa sổ đang được ai đó đóng sẵn.)",
+    "choices": ["閉まって", "閉まり", "閉める", "閉めて"],
+    "answer": 3,
+    "why": "〜て あります đi với ngoại động từ: 閉めて あります. Nội động từ 閉まります đi với 〜て います (閉まって います)."
+  },
+  {
+    "q": "どんな スポーツを して いますか。……テニス( ) 水泳( )……。",
+    "choices": ["や / や", "とか / とか", "も / も", "か / か"],
+    "answer": 1,
+    "why": "とか có thể đặt sau danh từ liệt kê cuối cùng (テニスとか 水泳とか), や thì không."
+  },
+  {
+    "q": "ほか( ) いろいろ あります。(Ngoài ra còn có nhiều thứ khác.)",
+    "choices": ["がも", "をも", "にも", "はも"],
+    "answer": 2,
+    "why": "も đi sau が, を thì が, を bị lược bỏ. Với に, で… thì giữ lại và thêm も: ほかにも."
+  },
+  {
+    "q": "道具を 片づけましょうか。……まだ 使って いますから、そのままに して ( ) ください。",
+    "choices": ["おきて", "おいて", "おけて", "おって"],
+    "answer": 1,
+    "why": "〜て おきます ở thể て là 〜て おいて. Câu này dùng nghĩa giữ nguyên trạng thái."
+  }
+]

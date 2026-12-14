@@ -1,0 +1,11 @@
+{
+  "n": 27,
+  "total": 50,
+  "series": "Minna no Nihongo Sơ cấp",
+  "title": "第27課",
+  "sub": "Học động từ khả năng, 見えます／聞こえます, できます, 〜しか + phủ định, và は đối sánh.",
+  "video": { "youtube": "https://www.youtube.com/watch?v=liZ6SLCEbb4" },
+  "extra": [
+    { "id": "ch", "label": "Cửa hàng gần nhà", "file": "extra-ch.html" }
+  ]
+}
