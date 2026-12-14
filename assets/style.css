@@ -44,13 +44,14 @@ tr.done{opacity:.5}
 .card h3{margin:0 0 8px;font-size:1.05rem;color:var(--blue)}
 #gram .card.grammar-collapsed>:not(h3):not(.grammar-summary):not(.grammar-expand){display:none}
 #gram .grammar-expand{margin-top:8px}
+#gram .card .note{display:list-item !important;list-style:disc !important;margin-left:1.2em !important;font-size:.92rem !important;color:var(--ink) !important;font-weight:400 !important;opacity:.8 !important}
 .fm{background:var(--sky);border-radius:8px;padding:10px 14px;font-size:1.05rem;margin:6px 0 12px;overflow-x:auto}
 .ex{border-left:4px solid var(--sun);padding:2px 0 2px 12px;margin:8px 0}
 .ex .jp{font-size:1.1rem}
 .ex span{display:block;color:var(--ink);font-size:.72rem;font-style: italic;opacity: .8;}
 .ex span::before{content:"(";}
 .ex span::after{content:")";}
-.note{display:list-item;list-style:disc;margin-left:1.2em;font-size:.92rem;color:var(--ink);font-weight:400;opacity:.8}
+.note{font-size:.92rem;color:var(--mut)}
 .note.italic{font-style: italic;}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
 .wx{background:var(--sf);border:1px solid var(--ln);border-radius:12px;padding:12px;text-align:center}
