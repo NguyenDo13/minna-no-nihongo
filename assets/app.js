@@ -55,9 +55,15 @@ var fail=function(){$("#qpd").open=true;m.textContent="Không sao chép tự đ�
 try{navigator.clipboard.writeText(p).then(done,fail)}catch(x){fail()}};
 $("#qgo").onclick=function(){var er=$("#qerr");try{var l=qparse($("#qin").value);er.hidden=true;qload(l,"Đề từ AI ("+l.length+" câu).");$("#qs").scrollIntoView()}catch(x){er.hidden=false;er.textContent="Không đọc được đề. Hãy nhờ AI “chỉ trả về mảng JSON thuần” rồi dán lại."}};
 $("#qdef").onclick=function(){$("#qerr").hidden=true;qdef()};
-document.querySelector("nav").onclick=function(e){var t=e.target.dataset.t;if(!t)return;
+/* Chuyển tab và ghi id tab vào #hash của URL, để tải lại trang vẫn ở đúng tab (replaceState: không làm đầy lịch sử, không cuộn trang) */
+function showTab(t,keepScroll){var btn=[].filter.call(document.querySelectorAll("nav button"),function(b){return b.dataset.t==t})[0];if(!btn)return false;
 document.querySelectorAll("nav button").forEach(function(b){b.setAttribute("aria-selected",b.dataset.t==t)});
-document.querySelectorAll("main section").forEach(function(s){s.hidden=s.id!=t});window.scrollTo(0,0)};
+document.querySelectorAll("main section").forEach(function(s){s.hidden=s.id!=t});
+if(!keepScroll)window.scrollTo(0,0);
+try{history.replaceState(null,"",location.pathname+location.search+"#"+t)}catch(e){}return true}
+function tabFromHash(){var h="";try{h=decodeURIComponent(location.hash.slice(1))}catch(e){}if(h)showTab(h,true)}
+document.querySelector("nav").onclick=function(e){var b=e.target.closest("button[data-t]");if(b)showTab(b.dataset.t)};
+window.addEventListener("hashchange",tabFromHash);
 var FB={};try{FB=JSON.parse(localStorage.getItem("mnn"+LESSON.n+"fc")||"{}")}catch(e){}
 function fsave(){try{localStorage.setItem("mnn"+LESSON.n+"fc",JSON.stringify(FB))}catch(e){}}
 var F={q:[],set:[],m:"idle",flip:0,wr:{},first:0,res:null,hint:0,val:""};
@@ -117,7 +123,7 @@ $("#ks").onclick=function(e){var x=e.target.closest(".ex");if(x)x.classList.togg
 
 fcInit();
 kr(KT[0][0]);
-chips();rows();qdef();mondaiInit();
+chips();rows();qdef();mondaiInit();tabFromHash();
 
 save();try{localStorage.setItem("mnnlast",LESSON.n)}catch(e){}
 
