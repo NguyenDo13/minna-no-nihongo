@@ -66,11 +66,13 @@ Ví dụ dùng đúng khối `ex` như các ví dụ có sẵn trong thẻ (ché
 
 Có `choices` thì là trắc nghiệm (`answer` là số từ 0). Không có `choices` thì người học gõ lại (`answer` là chuỗi hoặc mảng các cách viết đúng). `script` là lời thoại, được giấu trong mục xổ xuống. Thêm `"passage"` vào section để hiện bài đọc đi kèm. Câu hỏi tự luận dùng `"open": true` (kèm `"sample"` là đáp án mẫu), được viết rồi xem đáp án mẫu và không tính điểm. Trong `instruction` và `passage` có thể dùng furigana `{漢字|かな}` và xuống dòng bằng `\n`. Gợi ý đặt tên mp3: `b1…`, `c1…` cho renshuu B, C; `m1…` cho mondai.
 
-## Romaji khi rê chuột
+## Romaji khi rê chuột hoặc chạm
 
-Rê chuột vào chữ tiếng Nhật (hoặc chạm một lần trên điện thoại) thì hiện tooltip romaji để bạn kiểm tra lại cách đọc. Không có dữ liệu romaji nào được lưu: trang tự chuyển đổi từ nội dung có sẵn. Nút "Romaji khi rê chuột" ở đầu trang dùng để bật/tắt và nhớ lựa chọn trên máy.
+Rê chuột vào chữ tiếng Nhật (hoặc chạm một lần trên điện thoại) thì hiện tooltip romaji để bạn kiểm tra lại cách đọc. Không có dữ liệu romaji nào được lưu: trang tự chuyển đổi từ nội dung có sẵn. Nút "Romaji khi rê / chạm" ở đầu trang dùng để bật/tắt và nhớ lựa chọn trên máy.
 
 Áp dụng cho: ô từ vựng, flashcard (kể cả mặt trước chỉ có chữ Hán), dòng hội thoại/shadowing, ví dụ ngữ pháp và tab Mondai. Khi đang bật "Ẩn tiếng Nhật" thì tooltip không hiện, để không lộ đáp án.
+
+Giao diện tooltip là kính mờ kiểu Liquid Glass của iOS (làm mờ nền phía sau, viền sáng, tự đổi theo giao diện sáng/tối). Nếu hệ điều hành bật "Giảm độ trong suốt" hoặc "Tăng độ tương phản", tooltip tự chuyển sang nền đặc để dễ đọc. Muốn chỉnh độ mờ hoặc độ trong, đổi các biến `--rt-blur`, `--rt-fill-top`, `--rt-fill-bot` ở khối `#rtip` trong `assets/style.css`.
 
 Cách đọc chữ Hán lấy theo thứ tự: furigana có sẵn (`{漢字|かな}` hoặc `<ruby>`), cột kana của từ vựng, rồi từ điển `assets/dict.json`. Chữ nào không có nguồn nào thì hiện nguyên chữ Hán trong ‹ › (không đoán, để không đọc sai).
 

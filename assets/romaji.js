@@ -176,7 +176,7 @@
   var cap = document.querySelector("header .cap");       // nút bật/tắt, nhớ lựa chọn trên máy
   if (cap) {
     var b = document.createElement("button");
-    b.className = "chip"; b.style.marginLeft = "10px"; b.textContent = "Romaji khi rê chuột";
+    b.className = "chip"; b.style.marginLeft = "10px"; b.textContent = "Romaji khi rê / chạm";
     b.setAttribute("aria-pressed", on());
     b.onclick = function () { var v = !on(); try { localStorage.setItem(KEY, v ? "on" : "off"); } catch (e) {} b.setAttribute("aria-pressed", v); if (!v) hide(); };
     cap.appendChild(b);

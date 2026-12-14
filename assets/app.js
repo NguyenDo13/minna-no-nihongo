@@ -6,14 +6,6 @@ var h='<header><div class="wrap"><a class="back" href="../index.html">‹ Tất 
 h+='<nav><div class="wrap" role="tablist">'+tabs.map(function(t,i){return '<button role="tab" data-t="'+t[0]+'" aria-selected="'+(i==0)+'">'+t[1].replace("&","&amp;")+'</button>'}).join("")+'</div></nav><main class="wrap">';
 h+=SEC.vocab+SEC.fc+'<section id="gram" hidden>'+(L.video?'<div class="vbar">'+(L.video.drive?'<button class="chip" id="vbtn" aria-pressed="false">Video lớp</button>':'')+(L.video.youtube?'<a class="chip" href="'+L.video.youtube+'" target="_blank" rel="noopener">YouTube</a>':'')+'</div><div id="vbox" hidden></div>':'')+L.gram+'</section>'+SEC.kw+ex.map(function(e){return '<section id="'+e.id+'" hidden>'+e.html+'</section>'}).join("")+(hasMd?'<section id="md" hidden></section>':'')+SEC.quiz+'</main>';
 document.title="Minna no Nihongo – Bài "+L.n;document.getElementById("app").innerHTML=h;
-var gram=document.getElementById("gram");
-[].forEach.call(gram.querySelectorAll(".card"),function(c){
-var summary=c.querySelector(".fm");if(summary)summary.classList.add("grammar-summary");
-var button=document.createElement("button");button.type="button";button.className="chip grammar-expand";button.textContent="Mở ra";button.hidden=true;c.appendChild(button)
-});
-function collapseGrammarCard(c,collapsed){c.classList.toggle("grammar-collapsed",collapsed);c.querySelector(".grammar-expand").hidden=!collapsed}
-gram.addEventListener("dblclick",function(e){var c=e.target.closest(".card");if(c&&!e.target.closest(".grammar-expand"))collapseGrammarCard(c,!c.classList.contains("grammar-collapsed"))});
-gram.addEventListener("click",function(e){var b=e.target.closest(".grammar-expand");if(b)collapseGrammarCard(b.closest(".card"),false)});
 var vb=document.getElementById("vbtn");if(vb)vb.onclick=function(){var on=this.getAttribute("aria-pressed")!="true",id=encodeURIComponent(L.video.drive),b=document.getElementById("vbox");this.setAttribute("aria-pressed",on);b.hidden=!on;b.innerHTML=on?'<iframe class="vframe" src="https://drive.google.com/file/d/'+id+'/preview" allow="autoplay; fullscreen" allowfullscreen title="Video lớp"></iframe><p class="note"><a href="https://drive.google.com/file/d/'+id+'/view" target="_blank" rel="noopener">Mở trong Drive</a> nếu video không phát.</p>':""}})();
 var $=function(s){return document.querySelector(s)};
 var st={};try{st=JSON.parse(localStorage.getItem("mnn"+LESSON.n)||"{}")}catch(e){}
