@@ -34,6 +34,7 @@ for (const dir of dirs) {
   if (M) (M.sections || []).forEach(s => (s.questions || []).forEach((q, i) => { if (q.choices && !(q.answer >= 0 && q.answer < q.choices.length)) err.push("mondai " + s.title + " câu " + (i + 1) + ": đáp án ngoài phạm vi"); }));
 
   if (M) (M.sections || []).forEach(s => { if (s.audio && !fs.existsSync(path.join(dir, s.audio))) console.log("⚠ " + name + ": mondai '" + s.title + "' thiếu file " + s.audio); });
+  if (L.kotoba && !fs.existsSync(path.join(dir, L.kotoba))) console.log("⚠ " + name + ": lesson.json bật nút kotoba nhưng thiếu file " + L.kotoba);
   const audio = Object.values(c.AU || {}), mp3 = audio.filter(a => fs.existsSync(path.join(dir, a))).length;
   const sg = Object.keys(c.KS || {}).filter(k => ((c.SG || {})[k] || []).length).length;
   rows.push({

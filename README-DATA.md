@@ -86,6 +86,31 @@ node tools/build-dict.js
 
 Lệnh này ghi `assets/dict.json` và in báo cáo bao nhiêu chữ Hán trong ví dụ ngữ pháp đã có cách đọc, kèm danh sách chữ còn thiếu. Chạy lại mỗi khi thêm bài hoặc sửa từ vựng, rồi commit file `dict.json`. Chữ còn thiếu thì thêm furigana vào ví dụ (`<ruby>熱<rt>ねつ</rt></ruby>`) hoặc thêm từ đó vào từ vựng.
 
+## Nút nghe từ vựng (kotoba.mp3)
+
+Đặt file đọc toàn bộ từ vựng của bài vào `bai-N/audio/kotoba.mp3` (tên đúng từng chữ, viết thường: GitHub Pages phân biệt hoa/thường). Rồi chạy:
+
+```
+node tools/add-kotoba.js          quét mọi bài: có file thì bật nút, không có thì gỡ
+node tools/add-kotoba.js 32 40    chỉ các bài này
+node tools/add-kotoba.js --dry    chỉ báo cáo, không ghi gì
+```
+
+Công cụ thêm dòng `"kotoba": "audio/kotoba.mp3"` vào `data/lesson.json` (hoặc gỡ dòng đó), phần còn lại của file giữ nguyên. Bài có dòng này sẽ hiện thẻ nghe ở đầu tab Từ vựng: nút phát/tạm dừng, thanh tua, thời gian và tốc độ 0.75x đến 1.15x. Bài còn dùng `data.js` cần `migrate` trước (hoặc tự thêm `"kotoba":"audio/kotoba.mp3"` vào `LESSON`). Khi một âm thanh bắt đầu phát, các âm thanh khác trên trang (shadowing, mondai, từ vựng) tự tạm dừng.
+
+### Chép kotoba.mp3 từ thư mục giáo trình trên Google Drive
+
+```
+node tools/copy-kotoba.js              chép mọi bài tìm thấy ở nguồn
+node tools/copy-kotoba.js 26 27        chỉ các bài này
+node tools/copy-kotoba.js --dry        xem trước, không chép gì
+node tools/copy-kotoba.js --force      ghi đè khi file đích đã có nhưng khác nội dung
+node tools/copy-kotoba.js --enable     chép xong thì chạy luôn add-kotoba.js để bật nút nghe
+node tools/copy-kotoba.js --src "<thư mục nguồn>" --dest "<thư mục dự án>"
+```
+
+Nguồn mặc định là thư mục `Audio Sách Honsatsu (Kotoba, Kaiwa, Renshu, Mondai)` trên ổ G: (hằng `DEFAULT_SRC` ở đầu file, sửa tại đó nếu đường dẫn đổi), đích mặc định là thư mục dự án chứa `tools/`. File được nhận theo số bài trong `第N課` và từ `ことば/Kotoba`, nên không phụ thuộc số thứ tự đầu tên (01, 06, 11...) hay số toàn chiều rộng (２６). Mỗi file chép thành `bai-N/audio/kotoba.mp3`. Công cụ không tự tạo thư mục `bai-N` mới, bỏ qua bài có nhiều file khớp (báo để bạn chọn), không ghi đè file khác nội dung nếu không có `--force`, và chép qua file tạm rồi đổi tên để không để lại file dở khi bị ngắt. Nếu Google Drive đang để file ở chế độ chỉ-trực-tuyến thì lần chép đầu có thể chậm vì Drive phải tải file về.
+
 ## Công cụ
 
 ```
@@ -94,6 +119,8 @@ node tools/migrate.js 28 32    chuyển bài cũ (data.js) sang định dạng m
 node tools/migrate.js --all    chuyển mọi bài còn dùng data.js
 node tools/migrate.js --all --remove-old   như trên và xóa data.js cũ nếu khớp
 node tools/build-dict.js       tạo assets/dict.json cho romaji và báo cáo độ phủ
+node tools/add-kotoba.js       bật/gỡ nút nghe từ vựng (kotoba.mp3) cho từng bài
+node tools/copy-kotoba.js      chép kotoba.mp3 từ thư mục Google Drive về từng bài
 ```
 
 Lưu ý: `migrate` ghi đè mọi file trong `bai-N/data/` của bài được chuyển. Chỉ chạy cho bài còn dùng `data.js`, đừng chạy lại cho bài bạn đã ghi chú.

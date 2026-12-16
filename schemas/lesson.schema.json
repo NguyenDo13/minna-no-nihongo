@@ -60,6 +60,10 @@
           }
         }
       }
+    },
+    "kotoba": {
+      "type": "string",
+      "description": "File nghe toàn bộ từ vựng, thường là audio/kotoba.mp3. Có trường này thì tab Từ vựng hiện nút nghe. Bật/gỡ hàng loạt bằng tools/add-kotoba.js"
     }
   }
 }

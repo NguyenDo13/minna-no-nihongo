@@ -2,7 +2,7 @@
 var SEC={"vocab": "<section id=\"vocab\">\n<h2>Từ vựng</h2>\n<p class=\"sub\">Bấm vào ô nghĩa để xem khi đang ở chế độ ẩn. Đánh dấu ô vuông khi đã thuộc. Bấm 🔊 để nghe phát âm (dùng giọng đọc của thiết bị).</p>\n<div class=\"tools\"><div class=\"chips\" id=\"chips\"></div></div>\n<div class=\"tools\"><label><input type=\"checkbox\" id=\"hideM\"> Ẩn nghĩa để tự kiểm tra</label><span class=\"note\" id=\"cnt\"></span></div>\n<div class=\"tbl\" style=\"margin-top:10px\"><table id=\"vt\"><tbody></tbody></table></div>\n</section>", "fc": "<section id=\"fc\" hidden>\n<h2>Flashcard và gõ lại từ</h2>\n<p class=\"sub\">Mặc định học flashcard toàn bộ từ vựng, đổi bộ lọc để học nhóm khác. Bấm Test để gõ lại từ tiếng Nhật dựa trên nghĩa, trong bộ đang chọn. Cần bàn phím tiếng Nhật trên thiết bị. Nút nghe dùng giọng đọc của thiết bị.</p>\n<div class=\"tools\"><select id=\"fcg\" aria-label=\"Bộ từ\"></select><button class=\"go\" id=\"fcn\">Test</button></div>\n<div id=\"fcv\" style=\"margin-top:14px\"></div>\n</section>", "kw": "<section id=\"kw\" hidden>\n<h2>Hội thoại và shadowing</h2>\n<p class=\"sub\">Nghe rồi nhại theo ngay sau người nói. Bắt đầu ở tốc độ chậm, tăng dần. Bấm vào dòng đang ẩn để xem.</p>\n<div class=\"chips\" id=\"kt\"></div>\n<div class=\"card\">\n<audio id=\"au\" controls preload=\"auto\" style=\"width:100%\"></audio>\n<div class=\"chips\" style=\"margin-bottom:0\">\n<select id=\"ksp\" aria-label=\"Tốc độ\"><option value=\"0.7\">Tốc độ 0.7x</option><option value=\"0.85\">0.85x</option><option value=\"1\" selected>1x</option><option value=\"1.15\">1.15x</option></select>\n<button class=\"chip\" id=\"kp\">◀ Đoạn trước</button><button class=\"chip\" id=\"kn\">Đoạn sau ▶</button>\n<button class=\"chip\" id=\"kl\" aria-pressed=\"false\">Lặp đoạn</button><button class=\"chip\" id=\"ka\" aria-pressed=\"false\">Lặp cả bài</button>\n</div>\n<p class=\"note\" id=\"kinfo\" style=\"margin:8px 0 0\"></p>\n</div>\n<div class=\"tools\"><label><input type=\"checkbox\" id=\"kf\" checked> Furigana</label><label><input type=\"checkbox\" id=\"kj\"> Ẩn tiếng Nhật</label><label><input type=\"checkbox\" id=\"kv\"> Ẩn tiếng Việt</label></div>\n<div id=\"ks\" style=\"margin-top:12px\"></div>\n<p class=\"note\">Các đoạn được chia tự động theo quãng nghỉ trong âm thanh, nên có thể không trùng hẳn với từng câu. Bản dịch tiếng Việt do tôi soạn, bạn đối chiếu với giáo trình nhé.</p>\n</section>", "quiz": "<section id=\"quiz\" hidden>\n<h2>AI ra đề</h2>\n<p class=\"sub\">Chọn loại đề, mở AI để nó soạn đề từ nội dung bài này, rồi dán kết quả về đây để làm và chấm ngay. Không cần khóa API.</p>\n<div class=\"card\">\n<div class=\"chips\" style=\"margin-top:0\">\n<select id=\"qt\" aria-label=\"Loại đề\"><option value=\"mc\">Trắc nghiệm</option><option value=\"fill\">Điền chỗ trống (gõ)</option><option value=\"tr\">Dịch Việt → Nhật (gõ)</option></select>\n<select id=\"qsc\" aria-label=\"Phạm vi\"><option value=\"g\">Ngữ pháp</option><option value=\"v\">Từ vựng</option><option value=\"gv\">Cả hai</option></select>\n<select id=\"qn\" aria-label=\"Số câu\"><option value=\"5\">5 câu</option><option value=\"8\" selected>8 câu</option><option value=\"10\">10 câu</option></select>\n</div>\n<div class=\"chips\" id=\"qpl\"><button class=\"chip\" data-p=\"chatgpt\">Mở ChatGPT</button><button class=\"chip\" data-p=\"claude\">Mở Claude</button><button class=\"chip\" data-p=\"gemini\">Mở Gemini</button><button class=\"chip\" data-p=\"perplexity\">Mở Perplexity</button><button class=\"chip\" data-p=\"copy\">Chỉ sao chép prompt</button></div>\n<p class=\"note\" id=\"qmsg\" style=\"margin:0\" role=\"status\"></p>\n<details id=\"qpd\" style=\"margin-top:8px\"><summary class=\"note\">Xem prompt</summary><textarea id=\"qpr\" readonly rows=\"6\" style=\"margin-top:8px\"></textarea></details>\n</div>\n<div class=\"card\"><h3>Dán kết quả của AI</h3>\n<textarea id=\"qin\" rows=\"5\" placeholder=\"Dán mảng JSON mà AI trả về vào đây\" spellcheck=\"false\"></textarea>\n<div class=\"row\" style=\"justify-content:flex-start\"><button class=\"go\" id=\"qgo\">Tạo đề</button><button class=\"go alt\" id=\"qdef\">Dùng đề mẫu</button></div>\n<p class=\"msg no\" id=\"qerr\" hidden></p></div>\n<p class=\"sub\" id=\"score\"></p>\n<div id=\"qs\"></div>\n</section>"};
 (function(){var L=window.LESSON,tabs=[["vocab","Từ vựng"],["fc","Flashcard"],["gram","Ngữ pháp"],["kw","Hội thoại & Shadowing"]],ex=L.extra||[];
 ex.forEach(function(e){tabs.push([e.id,e.label])});var MD=window.MONDAI,hasMd=!!(MD&&MD.sections&&MD.sections.length);if(hasMd)tabs.push(["md",MD.label||"Mondai"]);tabs.push(["quiz","AI ra đề"]);
-var h='<header><div class="wrap"><a class="back" href="../index.html">‹ Tất cả bài</a><h1 class="jp">'+L.title+'</h1><p>'+L.sub+'</p><div class="bar" role="img" aria-label="Tiến độ '+L.n+' trên '+L.total+' bài"><i style="width:'+Math.round(L.n/L.total*100)+'%"></i></div><div class="cap">'+L.series+': bài '+L.n+' / '+L.total+'</div></div></header>';
+var h='<header><div class="wrap"><a class="back" href="../index.html">‹ Tất cả bài</a><div class="lnav" id="lnav"></div><h1 class="jp">'+L.title+'</h1><p>'+L.sub+'</p><div class="bar" role="img" aria-label="Tiến độ '+L.n+' trên '+L.total+' bài"><i style="width:'+Math.round(L.n/L.total*100)+'%"></i></div><div class="cap">'+L.series+': bài '+L.n+' / '+L.total+'</div></div></header>';
 h+='<nav><div class="wrap" role="tablist">'+tabs.map(function(t,i){return '<button role="tab" data-t="'+t[0]+'" aria-selected="'+(i==0)+'">'+t[1].replace("&","&amp;")+'</button>'}).join("")+'</div></nav><main class="wrap">';
 h+=SEC.vocab+SEC.fc+'<section id="gram" hidden>'+(L.video?'<div class="vbar">'+(L.video.drive?'<button class="chip" id="vbtn" aria-pressed="false">Video lớp</button>':'')+(L.video.youtube?'<a class="chip" href="'+L.video.youtube+'" target="_blank" rel="noopener">YouTube</a>':'')+'</div><div id="vbox" hidden></div>':'')+L.gram+'</section>'+SEC.kw+ex.map(function(e){return '<section id="'+e.id+'" hidden>'+e.html+'</section>'}).join("")+(hasMd?'<section id="md" hidden></section>':'')+SEC.quiz+'</main>';
 document.title="Minna no Nihongo – Bài "+L.n;document.getElementById("app").innerHTML=h;
@@ -60,8 +60,8 @@ function showTab(t,keepScroll){var btn=[].filter.call(document.querySelectorAll(
 document.querySelectorAll("nav button").forEach(function(b){b.setAttribute("aria-selected",b.dataset.t==t)});
 document.querySelectorAll("main section").forEach(function(s){s.hidden=s.id!=t});
 if(!keepScroll)window.scrollTo(0,0);
-try{history.replaceState(null,"",location.pathname+location.search+"#"+t)}catch(e){}return true}
-function tabFromHash(){var h="";try{h=decodeURIComponent(location.hash.slice(1))}catch(e){}if(h)showTab(h,true)}
+try{history.replaceState(null,"",location.pathname+location.search+"#"+t)}catch(e){}if(window.updLessonNav)window.updLessonNav();return true}
+function tabFromHash(){var h="";try{h=decodeURIComponent(location.hash.slice(1))}catch(e){}if(h&&!showTab(h,true)){try{history.replaceState(null,"",location.pathname+location.search)}catch(e){}}}
 document.querySelector("nav").onclick=function(e){var b=e.target.closest("button[data-t]");if(b)showTab(b.dataset.t)};
 window.addEventListener("hashchange",tabFromHash);
 var FB={};try{FB=JSON.parse(localStorage.getItem("mnn"+LESSON.n+"fc")||"{}")}catch(e){}
@@ -123,7 +123,7 @@ $("#ks").onclick=function(e){var x=e.target.closest(".ex");if(x)x.classList.togg
 
 fcInit();
 kr(KT[0][0]);
-chips();rows();qdef();mondaiInit();tabFromHash();
+chips();rows();qdef();mondaiInit();kotobaInit();syncNavH();tabFromHash();lessonNav();
 
 save();try{localStorage.setItem("mnnlast",LESSON.n)}catch(e){}
 
@@ -148,3 +148,47 @@ if(e.target.closest("[data-show]")){c.dataset.done=1;var w=c.querySelector(".why
 if(b&&q.choices){var j=+b.dataset.j,a=+q.answer;c.querySelectorAll(".opt").forEach(function(o,k){if(k==a)o.classList.add("ok")});if(j!=a)b.classList.add("no");fin(c,j==a,q.why);return}
 if(e.target.closest("[data-chk]")){var i=c.querySelector("input"),v=nj(i.value);if(!v)return;var acc=[].concat(q.answer),ok=acc.some(function(t){return nj(t)==v});i.disabled=true;fin(c,ok,(ok?"":"Đáp án: "+acc[0]+". ")+(q.why||""))}};
 s.onkeydown=function(e){if(e.key=="Enter"&&!e.isComposing&&e.target.tagName=="INPUT"){var b=e.target.closest(".mq").querySelector("[data-chk]");if(b)b.click()}}}
+
+/* ---- Nút nghe toàn bộ từ vựng (audio/kotoba.mp3): hiện khi lesson.json có "kotoba". Bật/gỡ hàng loạt bằng tools/add-kotoba.js ---- */
+function kotobaInit(){var f=LESSON.kotoba,s=document.querySelector("#vocab .sub");if(!f||!s)return;
+s.insertAdjacentHTML("afterend",'<div class="card kp"><button class="go" id="kotb" type="button">▶ Nghe từ vựng</button><input type="range" id="kotr" min="0" max="1000" value="0" step="1" aria-label="Tua" disabled><span class="note kt" id="kott">0:00</span><select id="kots" aria-label="Tốc độ"><option value="0.75">0.75x</option><option value="0.9">0.9x</option><option value="1" selected>1x</option><option value="1.15">1.15x</option></select><audio id="kota" preload="metadata" src="'+esc(f)+'"></audio><p class="note" id="kotm" style="flex-basis:100%;margin:0" hidden></p></div>');
+var a=$("#kota"),b=$("#kotb"),r=$("#kotr"),t=$("#kott"),m=$("#kotm");
+function tf(x){if(!isFinite(x))return "0:00";x=Math.floor(x);return Math.floor(x/60)+":"+("0"+x%60).slice(-2)}
+function ui(){b.textContent=a.paused?"▶ Nghe từ vựng":"⏸ Tạm dừng"}
+a.onloadedmetadata=function(){r.disabled=false;a.playbackRate=+$("#kots").value;t.textContent="0:00 / "+tf(a.duration)};
+a.ontimeupdate=function(){if(a.duration)r.value=Math.round(a.currentTime/a.duration*1000);t.textContent=tf(a.currentTime)+" / "+tf(a.duration)};
+a.onplay=a.onpause=a.onended=ui;
+a.onerror=function(){b.disabled=true;r.disabled=true;m.hidden=false;m.textContent="Không tải được "+f+". Hãy kiểm tra file đã nằm trong thư mục audio của bài và đã được commit."};
+b.onclick=function(){if(a.paused){var p=a.play();if(p&&p.catch)p.catch(function(){})}else a.pause()};
+r.oninput=function(){if(a.duration)a.currentTime=r.value/1000*a.duration};
+$("#kots").onchange=function(){a.playbackRate=+this.value}}
+/* Một âm thanh phát thì các âm thanh khác (shadowing, mondai, từ vựng) tự tạm dừng */
+document.addEventListener("play",function(e){document.querySelectorAll("audio").forEach(function(x){if(x!==e.target)x.pause()})},true);
+
+/* Đo chiều cao thanh tab để card phát mp3 (tab Hội thoại & Shadowing) dính ngay dưới thanh tab khi cuộn */
+function syncNavH(){var n=document.querySelector("nav");if(!n)return;
+function set(){document.documentElement.style.setProperty("--navh",n.offsetHeight+"px")}
+set();window.addEventListener("resize",set);window.addEventListener("load",set);
+if(window.ResizeObserver)new ResizeObserver(set).observe(n)}
+
+/* ---- Chuyển bài: Bài trước / Bài sau / nhập số bài. Chỉ đổi số bài trong đường dẫn, giữ nguyên tab (#hash) và phần còn lại ---- */
+function lessonNav(){var box=document.getElementById("lnav");if(!box)return;var cur=+LESSON.n,total=+LESSON.total||50,list=null;
+function hrefFor(m){var p=location.pathname,re=/\/bai-\d+(?=\/|$)/,q=re.test(p)?p.replace(re,"/bai-"+m):new URL("../bai-"+m+"/",document.baseURI).pathname;return q+location.search+location.hash}
+function ttl(m){var L=window.LESSONS;return "Bài "+m+(L&&L[m]?": "+L[m]:"")}
+function step(dir){if(list){var c=list.filter(function(x){return dir<0?x<cur:x>cur});return c.length?(dir<0?c[c.length-1]:c[0]):0}var m=cur+dir;return m>=1&&m<=total?m:0}
+function draw(){var pr=step(-1),nx=step(1),old=document.getElementById("lin"),v=old?old.value:"";
+function lk(m,id,txt){return m?'<a class="chip" id="'+id+'" data-n="'+m+'" href="'+hrefFor(m)+'" title="'+esc(ttl(m))+'">'+txt.replace("#",m)+'</a>':'<span class="chip off" aria-disabled="true">'+txt.replace("#",id=="lprev"?"trước":"sau")+'</span>'}
+box.innerHTML=lk(pr,"lprev","‹ Bài #")+'<label class="lgo"><span class="note">Đến bài</span><input id="lin" type="number" inputmode="numeric" min="1" max="'+total+'" placeholder="'+cur+'" aria-label="Số bài muốn mở"><button class="chip" id="lgo" type="button">Đi</button></label>'+lk(nx,"lnext","Bài # ›")+'<span class="note" id="lmsg" role="status"></span>';
+document.getElementById("lin").value=v;
+document.getElementById("lin").onkeydown=function(e){if(e.key=="Enter"&&!e.isComposing)go()};document.getElementById("lgo").onclick=go}
+function go(){var m=parseInt(document.getElementById("lin").value,10),msg=document.getElementById("lmsg");
+if(!(m>=1)){msg.textContent="Nhập số bài, ví dụ "+(step(1)||step(-1)||cur)+".";return}
+if(m===cur){msg.textContent="Bạn đang ở bài "+cur+".";return}
+if(list?list.indexOf(m)<0:m>total){msg.textContent="Chưa có bài "+m+(list&&list.length?" (hiện có bài "+list[0]+" đến "+list[list.length-1]+").":".");return}
+location.assign(hrefFor(m))}
+window.updLessonNav=function(){["lprev","lnext"].forEach(function(id){var a=document.getElementById(id);if(a)a.href=hrefFor(a.dataset.n)})};
+draw();
+var sc=document.createElement("script");sc.src="../lessons.js";   /* danh sách bài đang có (cùng file trang "Tất cả bài" dùng) */
+sc.onload=function(){var L=window.LESSONS;if(L&&typeof L==="object"){list=Object.keys(L).map(Number).filter(function(x){return x>=1}).sort(function(a,b){return a-b});draw()}};
+document.body.appendChild(sc)}
+

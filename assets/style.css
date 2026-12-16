@@ -152,4 +152,24 @@ animation:rtin .18s cubic-bezier(.2,.9,.25,1.15)}
 @media (prefers-reduced-transparency:reduce){#rtip{-webkit-backdrop-filter:none;backdrop-filter:none;background:var(--sf);color:var(--ink);--rt-sub:var(--mut)}#rtip::before{display:none}}
 @media (prefers-contrast:more){#rtip{-webkit-backdrop-filter:none;backdrop-filter:none;background:var(--sf);color:var(--ink);box-shadow:0 0 0 2px var(--ink);--rt-sub:var(--mut)}#rtip::before,#rtip::after{display:none}}
 @media (prefers-reduced-motion:reduce){#rtip{animation:none}}
+.kp{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 16px;margin-bottom:12px}
+.kp input[type=range]{flex:1 1 160px;min-width:120px;accent-color:var(--blue)}
+.kp .kt{font-variant-numeric:tabular-nums;min-width:5.5em;text-align:right}
+.kp .go:disabled{opacity:.5;cursor:not-allowed}
+/* Card phát mp3 của tab Hội thoại & Shadowing luôn nằm trong tầm nhìn khi cuộn (chỉ khi màn hình đủ cao) */
+@media (min-height:600px){
+#kw>.card{position:sticky;top:calc(env(safe-area-inset-top,0px) + var(--navh,56px) + 8px);z-index:9;padding:10px 14px;box-shadow:0 6px 18px rgba(0,0,0,.14)}
+#kw>.card .chips{margin:8px 0 0}
+}
+@media (min-height:600px) and (max-width:600px){
+#kw>.card .chips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:2px;-webkit-overflow-scrolling:touch}
+#kw>.card .chips>*{flex:none}
+}
+.lnav{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 12px}
+.lnav .chip.off{opacity:.45;cursor:not-allowed}
+.lnav .lgo{display:inline-flex;align-items:center;gap:6px}
+.lnav input{width:4.6em;font:inherit;font-size:.9rem;padding:5px 8px;border:1px solid var(--ln);border-radius:16px;background:var(--sf);color:var(--ink);text-align:center;-moz-appearance:textfield}
+.lnav input::-webkit-outer-spin-button,.lnav input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.lnav #lmsg{flex-basis:auto;max-width:100%;margin:0;padding:3px 12px;border-radius:12px;background:var(--sf);color:var(--ink)}
+.lnav #lmsg:empty{display:none}
 
