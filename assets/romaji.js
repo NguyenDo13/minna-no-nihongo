@@ -173,12 +173,20 @@
   });
   window.addEventListener("scroll", hide, true);
 
-  var cap = document.querySelector("header .cap");       // nút bật/tắt, nhớ lựa chọn trên máy
-  if (cap) {
-    var b = document.createElement("button");
-    b.className = "chip"; b.style.marginLeft = "10px"; b.textContent = "Romaji khi rê / chạm";
-    b.setAttribute("aria-pressed", on());
-    b.onclick = function () { var v = !on(); try { localStorage.setItem(KEY, v ? "on" : "off"); } catch (e) {} b.setAttribute("aria-pressed", v); if (!v) hide(); };
-    cap.appendChild(b);
+  if ((root.LESSON || document.querySelector("header .bar")) && document.body) {    // nút neo bật/tắt gọn nhẹ ở góc dưới phải, nhớ lựa chọn trên máy
+    var lb = document.createElement("label"), cb = document.createElement("input"), tx = document.createElement("span");
+    lb.className = "rtog";
+    lb.title = "Bật/tắt hiện Romaji khi rê chuột hoặc chạm vào chữ tiếng Nhật";
+    cb.type = "checkbox";
+    cb.checked = on();
+    cb.setAttribute("aria-label", "Hiện Romaji khi rê chuột hoặc chạm");
+    tx.textContent = "Romaji";
+    cb.onchange = function () {
+      var v = cb.checked;
+      try { localStorage.setItem(KEY, v ? "on" : "off"); } catch (e) {}
+      if (!v) hide();
+    };
+    lb.appendChild(cb); lb.appendChild(tx);
+    document.body.appendChild(lb);
   }
 })(typeof window !== "undefined" ? window : this);
