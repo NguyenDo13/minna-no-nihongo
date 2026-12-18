@@ -130,9 +130,25 @@ $("#ks").onclick=function(e){var x=e.target.closest(".ex");if(x)x.classList.togg
 
 fcInit();
 kr(KT[0][0]);
-chips();rows();qdef();mondaiInit();kotobaInit();syncNavH();tabFromHash();lessonNav();
+chips();rows();qdef();gramInit();mondaiInit();kotobaInit();fabInit();syncNavH();tabFromHash();lessonNav();
 
 save();try{localStorage.setItem("mnnlast",LESSON.n)}catch(e){}
+
+/* ---- Ẩn bớt / xem thêm cho các card ngữ pháp ---- */
+function gramInit(){var g=document.getElementById("gram");if(!g)return;var cards=[].slice.call(g.querySelectorAll(".card"));if(!cards.length)return;
+var sub=g.querySelector(".sub"),all=document.createElement("button");
+all.className="tbtn";all.type="button";all.id="gfold";
+var ico='<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+function syncAll(){var any=cards.some(function(c){return !c.classList.contains("fold")});all.textContent=any?"Ẩn tất cả":"Xem tất cả"}
+function setCard(c,fold){c.classList.toggle("fold",fold);var b=c.querySelector(".gtog"),lbl=fold?"Xem thêm":"Ẩn bớt";if(b){b.setAttribute("aria-expanded",!fold);b.setAttribute("aria-label",lbl);b.title=lbl}}
+cards.forEach(function(c){var h=c.querySelector("h3");if(!h)return;var hd=document.createElement("div");hd.className="ghead";
+var b=document.createElement("button");b.className="gtog";b.type="button";b.innerHTML=ico;b.setAttribute("aria-expanded","true");b.setAttribute("aria-label","Ẩn bớt");b.title="Ẩn bớt";
+c.insertBefore(hd,h);hd.appendChild(h);hd.appendChild(b);
+hd.onclick=function(e){if(e.target.closest("a"))return;setCard(c,!c.classList.contains("fold"));syncAll()}});
+if(sub){var row=document.createElement("div");row.className="tools gbar";sub.parentNode.insertBefore(row,sub);row.appendChild(sub);row.appendChild(all)}
+else g.insertBefore(all,cards[0]);
+all.onclick=function(){var fold=cards.some(function(c){return !c.classList.contains("fold")});cards.forEach(function(c){setCard(c,fold)});syncAll()};
+syncAll()}
 
 /* ---- Mondai theo giáo trình (data/mondai.json) ---- */
 function mondaiInit(){var M=window.MONDAI,s=document.getElementById("md");if(!s||!M)return;var tot=0,okc=0,dn=0;
@@ -184,7 +200,7 @@ function hrefFor(m){var p=location.pathname,re=/\/bai-\d+(?=\/|$)/,q=re.test(p)?
 function ttl(m){var L=window.LESSONS;return "Bài "+m+(L&&L[m]?": "+L[m]:"")}
 function step(dir){if(list){var c=list.filter(function(x){return dir<0?x<cur:x>cur});return c.length?(dir<0?c[c.length-1]:c[0]):0}var m=cur+dir;return m>=1&&m<=total?m:0}
 function draw(){var pr=step(-1),nx=step(1),old=document.getElementById("lin"),v=old?old.value:"";
-function lk(m,id,txt){return m?'<a class="chip" id="'+id+'" data-n="'+m+'" href="'+hrefFor(m)+'" title="'+esc(ttl(m))+'">'+txt.replace("#",m)+'</a>':'<span class="chip off" aria-disabled="true">'+txt.replace("#",id=="lprev"?"trước":"sau")+'</span>'}
+function lk(m,id,txt){return m?'<a class="llk" id="'+id+'" data-n="'+m+'" href="'+hrefFor(m)+'" title="'+esc(ttl(m))+'">'+txt.replace("#",m)+'</a>':'<span class="llk off" aria-disabled="true">'+txt.replace("#",id=="lprev"?"trước":"sau")+'</span>'}
 box.innerHTML=lk(pr,"lprev","‹ Bài #")+'<input id="lin" type="number" inputmode="numeric" enterkeyhint="go" min="1" max="'+total+'" placeholder="Đến bài…" title="Nhập số bài rồi nhấn Enter" aria-label="Số bài muốn mở">'+lk(nx,"lnext","Bài # ›")+'<span class="note" id="lmsg" role="status"></span>';
 document.getElementById("lin").value=v;
 document.getElementById("lin").onkeydown=function(e){if(e.key=="Enter"&&!e.isComposing)go()}}
@@ -198,4 +214,36 @@ draw();
 var sc=document.createElement("script");sc.src="../lessons.js";   /* danh sách bài đang có (cùng file trang "Tất cả bài" dùng) */
 sc.onload=function(){var L=window.LESSONS;if(L&&typeof L==="object"){list=Object.keys(L).map(Number).filter(function(x){return x>=1}).sort(function(a,b){return a-b});draw()}};
 document.body.appendChild(sc)}
+
+/* ---- Floating Action Button: tài liệu N5 & N4 (kiểm tra bản cục bộ ../n5-docs, ../n4-docs, không khả dụng thì dùng Google Drive) ---- */
+function fabInit(){var docs={
+n5:[
+["N5 - Từ vựng & Ngữ pháp","../n5-docs/Minna%20no%20Nihongo%201_%20T%E1%BB%AB%20v%E1%BB%B1ng%20v%C3%A0%20gi%E1%BA%A3i%20th%C3%ADch%20ng%E1%BB%AF%20ph%C3%A1p.pdf","https://drive.google.com/file/d/1TbnXOFV6etFzjhIY_jJlhmsiuhcT6z-s/view?usp=drive_link"],
+["N5 - Honsatsu","../n5-docs/Minna%20no%20Nihongo%201%20(Gi%C3%A1o%20tr%C3%ACnh%20Honsatsu).pdf","https://drive.google.com/file/d/1fGeST6ESviAVC01PD6G9GzpZxureUHc-/view?usp=drive_link"],
+["N5 - Kanji","../n5-docs/Gi%C3%A1o%20tr%C3%ACnh%20Kanji%20Master%20N5.pdf","https://drive.google.com/file/d/1A6byD-DieMoQs1fQgfID1TF03xnywSfL/view?usp=drive_link"],
+["N5 - SBT","../n5-docs/Minna%20no%20Nihongo%201_S%C3%A1ch%20b%C3%A0i%20t%E1%BA%ADp%20Hyojunmondaishu.pdf","https://drive.google.com/file/d/1hiVWfBEfxXw6KVOQOjcV5xRCDQTk1vHD/view?usp=drive_link"]
+],
+n4:[
+["N4 - Từ vựng & Ngữ pháp","../n4-docs/T%E1%BB%AB%20v%E1%BB%B1ng%20v%C3%A0%20ng%E1%BB%AF%20ph%C3%A1p.pdf","https://drive.google.com/file/d/1UIY97IqRzxvF9tm1CM-Z0Zj4Kx33B0U_/view?usp=drive_link"],
+["N4 - Honsatsu","../n4-docs/Honsatsu.pdf","https://drive.google.com/file/d/1P1wwJ7oSGeC1bS1bLcwHAXj8hL3NKc9p/view?usp=drive_link"],
+["N4 - Kanji","../n4-docs/Kanji%20Master%20N4.pdf","https://drive.google.com/file/d/12L2NN8Rmu2UCB8T416Kfe7flkW6FFTFH/view?usp=drive_link"],
+["N4 - SBT","../n4-docs/Hyoujun%20Mondaishu.pdf","https://drive.google.com/file/d/1CnLj2Y-53bHesxtzpedIN7acTS5WqavR/view?usp=drive_link"],
+["N4 - Topic","../n4-docs/%C4%90%E1%BB%8Dc%20hi%E1%BB%83u%20Topic.pdf","https://drive.google.com/file/d/1eFpheqz7CGOhN4sMSL3qjDkRA4UQo0-J/view?usp=drive_link"]
+]};
+var lv=+LESSON.n<=25?"n5":"n4",wrap=document.createElement("div");wrap.className="fab";
+var menu=document.createElement("div");menu.className="fab-menu";menu.id="fabm";menu.setAttribute("role","menu");menu.hidden=true;
+var tabs='<div class="fab-tabs" role="tablist"><button class="fab-tab" type="button" role="tab" data-l="n5" aria-selected="'+(lv==="n5")+'">N5</button><button class="fab-tab" type="button" role="tab" data-l="n4" aria-selected="'+(lv==="n4")+'">N4</button></div>';
+var lists=["n5","n4"].map(function(k){return '<div class="fab-list" data-l="'+k+'"'+(k!==lv?' hidden':'')+'>'+docs[k].map(function(d){return '<a class="fab-link" role="menuitem" data-loc="'+esc(d[1])+'" href="'+esc(d[2])+'" target="_blank" rel="noopener" title="Mở trên Google Drive">'+esc(d[0])+'</a>'}).join("")+'</div>'}).join("");
+menu.innerHTML=tabs+lists;
+var links=[].slice.call(menu.querySelectorAll("a.fab-link"));
+if(typeof fetch==="function"&&location.protocol!=="file:")links.forEach(function(a){var loc=a.getAttribute("data-loc");fetch(loc,{method:"HEAD",cache:"no-store"}).then(function(r){var ct=r.headers&&r.headers.get("content-type")||"";if(r.ok&&!/html/i.test(ct)){a.href=loc;a.title="Mở file trên máy"}}).catch(function(){})});
+var btn=document.createElement("button");btn.className="fab-btn";btn.type="button";btn.setAttribute("aria-expanded","false");btn.setAttribute("aria-controls","fabm");btn.setAttribute("aria-label","Tài liệu N5 / N4");btn.title="Tài liệu N5 / N4";
+btn.innerHTML='<span class="fab-ic">'+lv.toUpperCase()+'</span><span class="fab-x" aria-hidden="true">✕</span>';
+function setLv(k){lv=k;[].slice.call(menu.querySelectorAll(".fab-tab")).forEach(function(t){t.setAttribute("aria-selected",t.dataset.l===k)});[].slice.call(menu.querySelectorAll(".fab-list")).forEach(function(l){l.hidden=l.dataset.l!==k});btn.querySelector(".fab-ic").textContent=k.toUpperCase()}
+function open(v){menu.hidden=!v;btn.setAttribute("aria-expanded",v);wrap.classList.toggle("open",v)}
+btn.onclick=function(e){e.stopPropagation();open(menu.hidden)};
+menu.onclick=function(e){var t=e.target.closest(".fab-tab");if(t){e.stopPropagation();setLv(t.dataset.l);return}if(e.target.closest("a"))setTimeout(function(){open(false)},0)};
+document.addEventListener("click",function(e){if(!menu.hidden&&!wrap.contains(e.target))open(false)});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!menu.hidden){open(false);btn.focus()}});
+wrap.appendChild(menu);wrap.appendChild(btn);document.body.appendChild(wrap)}
 
