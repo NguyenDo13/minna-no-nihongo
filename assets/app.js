@@ -177,7 +177,7 @@ function kotobaInit(){var f=LESSON.kotoba,s=document.querySelector("#vocab .sub"
 s.insertAdjacentHTML("afterend",'<div class="card kp"><button class="go" id="kotb" type="button">▶ Từ vựng</button><input type="range" id="kotr" min="0" max="1000" value="0" step="1" aria-label="Tua" disabled><span class="note kt" id="kott">0:00</span><select id="kots" aria-label="Tốc độ"><option value="0.75">0.75x</option><option value="0.9">0.9x</option><option value="1" selected>1x</option><option value="1.15">1.15x</option></select><audio id="kota" preload="metadata" src="'+esc(f)+'"></audio><p class="note" id="kotm" style="flex-basis:100%;margin:0" hidden></p></div>');
 var a=$("#kota"),b=$("#kotb"),r=$("#kotr"),t=$("#kott"),m=$("#kotm");
 function tf(x){if(!isFinite(x))return "0:00";x=Math.floor(x);return Math.floor(x/60)+":"+("0"+x%60).slice(-2)}
-function ui(){b.textContent=a.paused?"▶ Nghe từ vựng":"⏸ Tạm dừng"}
+function ui(){b.textContent=a.paused?"▶ Từ vựng":"⏸ Tạm dừng"}
 a.onloadedmetadata=function(){r.disabled=false;a.playbackRate=+$("#kots").value;t.textContent="0:00 / "+tf(a.duration)};
 a.ontimeupdate=function(){if(a.duration)r.value=Math.round(a.currentTime/a.duration*1000);t.textContent=tf(a.currentTime)+" / "+tf(a.duration)};
 a.onplay=a.onpause=a.onended=ui;
