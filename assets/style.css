@@ -42,7 +42,9 @@ tr.done{opacity:.5}
 :root[data-theme="dark"] .tag{color:hsl(var(--h) 70% 72%)}
 .card{background:var(--sf);border:1px solid var(--ln);border-radius:12px;padding:16px 18px;margin-bottom:14px}
 .card h3{margin:0 0 8px;font-size:1.05rem}
-.fm{background:var(--sky);border-radius:8px;padding:10px 14px;font-size:1.05rem;margin:6px 0 12px;overflow-x:auto}
+.fm{background:var(--sky);border-radius:8px;padding:10px 14px;font-size:.98rem;margin:6px 0 12px;overflow-x:auto}
+.fm.jp{font-family: Arial, Helvetica, sans-serif !important}
+.fm.jp p{margin:0;padding:0}
 .ex{border-left:4px solid var(--sun);padding:2px 0 2px 12px;margin:8px 0}
 .ex .jp{font-size:1.1rem}
 .ex span{display:block;color:var(--mut);font-size:.92rem}
