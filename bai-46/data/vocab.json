@@ -7,73 +7,92 @@
     "kt": { "name": "Katakana gốc ngoại", "hue": 170 }
   },
   "words": [
-    { "g": "dt", "kana": "わたします", "kanji": "渡します", "vi": "đưa, trao (I)" },
-    { "g": "dt", "kana": "かえって きます", "kanji": "帰って 来ます", "vi": "trở về (III)" },
+    { "g": "dt", "kana": "わたします", "kanji": "渡します", "vi": "đưa, trao (I)", "hv": "ĐỘ" },
+    { "g": "dt", "kana": "かえって きます", "kanji": "帰って 来ます", "vi": "trở về (III)", "hv": "QUY-LAI" },
     {
       "g": "dt",
       "kana": "でます",
       "kanji": "出ます",
-      "vi": "xuất phát, rời bến [xe buýt ~]: バスが でます (II)"
+      "vi": "xuất phát, rời bến [xe buýt ~]: バスが でます (II)",
+      "hv": "XUẤT"
     },
-    { "g": "dt", "kana": "とどきます", "kanji": "届きます", "vi": "đến [hành lý ~]: 荷物が とどきます (I)" },
+    {
+      "g": "dt",
+      "kana": "とどきます",
+      "kanji": "届きます",
+      "vi": "đến [hành lý ~]: 荷物が とどきます (I)",
+      "hv": "GIỚI"
+    },
     {
       "g": "dt",
       "kana": "にゅうがくします",
       "kanji": "入学します",
-      "vi": "nhập học [đại học]: 大学に にゅうがくします (III)"
+      "vi": "nhập học [đại học]: 大学に にゅうがくします (III)",
+      "hv": "NHẬP-HỌC"
     },
     {
       "g": "dt",
       "kana": "そつぎょうします",
       "kanji": "卒業します",
-      "vi": "tốt nghiệp [đại học]: 大学を そつぎょうします (III)"
+      "vi": "tốt nghiệp [đại học]: 大学を そつぎょうします (III)",
+      "hv": "TỐT-NGHIỆP"
     },
-    { "g": "dt", "kana": "やきます", "kanji": "焼きます", "vi": "nướng (I)" },
-    { "g": "dt", "kana": "やけます", "kanji": "焼けます", "vi": "nướng chín [bánh mì ~, thịt ~] (II)" },
-    { "g": "dt", "kana": "むかいます", "kanji": "向かいます", "vi": "đi đến đấy (I)" },
+    { "g": "dt", "kana": "やきます", "kanji": "焼きます", "vi": "nướng (I)", "hv": "THIÊU" },
+    {
+      "g": "dt",
+      "kana": "やけます",
+      "kanji": "焼けます",
+      "vi": "nướng chín [bánh mì ~, thịt ~] (II)",
+      "hv": "THIÊU"
+    },
+    { "g": "dt", "kana": "むかいます", "kanji": "向かいます", "vi": "đi đến đấy (I)", "hv": "HƯỚNG" },
     { "g": "dt", "kana": "ついて います", "kanji": "", "vi": "may (II)" },
-    { "g": "dt", "kana": "ころびます", "kanji": "転びます", "vi": "ngã (I)" },
-    { "g": "dt", "kana": "なります", "kanji": "鳴ります", "vi": "reng, kêu (I)" },
-    { "g": "kh", "kana": "るす", "kanji": "留守", "vi": "vắng nhà, đi vắng" },
+    { "g": "dt", "kana": "ころびます", "kanji": "転びます", "vi": "ngã (I)", "hv": "CHUYỂN" },
+    { "g": "dt", "kana": "なります", "kanji": "鳴ります", "vi": "reng, kêu (I)", "hv": "MINH" },
+    { "g": "kh", "kana": "るす", "kanji": "留守", "vi": "vắng nhà, đi vắng", "hv": "LƯU-THỦ" },
     {
       "g": "kh",
       "kana": "たくはいびん",
       "kanji": "宅配便",
-      "vi": "hàng được chuyển phát tận nhà, dịch vụ chuyển phát tận nhà"
+      "vi": "hàng được chuyển phát tận nhà, dịch vụ chuyển phát tận nhà",
+      "hv": "TRẠCH-PHỐI-TIỆN"
     },
-    { "g": "kh", "kana": "げんいん", "kanji": "原因", "vi": "nguyên nhân" },
+    { "g": "kh", "kana": "げんいん", "kanji": "原因", "vi": "nguyên nhân", "hv": "NGUYÊN-NHÂN" },
     { "g": "kh", "kana": "こちら", "kanji": "", "vi": "phía tôi, tôi" },
-    { "g": "kh", "kana": "〜の ところ", "kanji": "〜の 所", "vi": "chỗ 〜" },
-    { "g": "kh", "kana": "はんとし", "kanji": "半年", "vi": "nửa năm" },
+    { "g": "kh", "kana": "〜の ところ", "kanji": "〜の 所", "vi": "chỗ 〜", "hv": "SỞ" },
+    { "g": "kh", "kana": "はんとし", "kanji": "半年", "vi": "nửa năm", "hv": "BÁN-NIÊN" },
     { "g": "kh", "kana": "ちょうど", "kanji": "", "vi": "vừa đúng, đúng" },
     {
       "g": "kh",
       "kana": "たったいま",
       "kanji": "たった今",
-      "vi": "vừa mới (dùng với thể quá khứ, biểu thị sự hoàn thành)"
+      "vi": "vừa mới (dùng với thể quá khứ, biểu thị sự hoàn thành)",
+      "hv": "KIM"
     },
     {
       "g": "kh",
       "kana": "いま いいですか。",
       "kanji": "今 いいですか。",
-      "vi": "Bây giờ có nói chuyện được không?"
+      "vi": "Bây giờ có nói chuyện được không?",
+      "hv": "KIM"
     },
     { "g": "hc", "kana": "ガスサービスセンター", "kanji": "", "vi": "trung tâm dịch vụ cung ứng ga" },
     { "g": "hc", "kana": "ガスレンジ", "kanji": "", "vi": "bếp ga" },
-    { "g": "hc", "kana": "ぐあい", "kanji": "具合", "vi": "tình trạng, trạng thái" },
-    { "g": "hc", "kana": "もうしわけありません。", "kanji": "申し訳ありません。", "vi": "Xin lỗi." },
-    { "g": "hc", "kana": "どちらさまでしょうか。", "kanji": "どちら様でしょうか。", "vi": "Ai đấy ạ?" },
+    { "g": "hc", "kana": "ぐあい", "kanji": "具合", "vi": "tình trạng, trạng thái", "hv": "CỤ-HỢP" },
+    { "g": "hc", "kana": "もうしわけありません。", "kanji": "申し訳ありません。", "vi": "Xin lỗi.", "hv": "THÂN-DỊCH" },
+    { "g": "hc", "kana": "どちらさまでしょうか。", "kanji": "どちら様でしょうか。", "vi": "Ai đấy ạ?", "hv": "DẠNG" },
     {
       "g": "hc",
       "kana": "おまたせしました。",
       "kanji": "お待たせしました。",
-      "vi": "Xin lỗi đã bắt anh/chị chờ lâu."
+      "vi": "Xin lỗi đã bắt anh/chị chờ lâu.",
+      "hv": "ĐÃI"
     },
-    { "g": "dh", "kana": "ゆか", "kanji": "床", "vi": "sàn" },
+    { "g": "dh", "kana": "ゆか", "kanji": "床", "vi": "sàn", "hv": "SÀNG" },
     { "g": "dh", "kana": "ベル", "kanji": "", "vi": "chuông cửa" },
-    { "g": "dh", "kana": "あわてて", "kanji": "慌てて", "vi": "vội vàng" },
-    { "g": "dh", "kana": "じゅんばんに", "kanji": "順番に", "vi": "theo thứ tự" },
-    { "g": "dh", "kana": "できごと", "kanji": "出来事", "vi": "sự việc" },
+    { "g": "dh", "kana": "あわてて", "kanji": "慌てて", "vi": "vội vàng", "hv": "HOẢNG" },
+    { "g": "dh", "kana": "じゅんばんに", "kanji": "順番に", "vi": "theo thứ tự", "hv": "THUẬN-PHIÊN" },
+    { "g": "dh", "kana": "できごと", "kanji": "出来事", "vi": "sự việc", "hv": "XUẤT-LAI-SỰ" },
     { "g": "kt", "kana": "ジャム", "kanji": "", "vi": "mứt, mứt dẻo (jam) [Anh]" },
     { "g": "kt", "kana": "ハム", "kanji": "", "vi": "giăm-bông, giò [Anh]" },
     { "g": "kt", "kana": "クッキー", "kanji": "", "vi": "bánh bích-quy [Anh]" },

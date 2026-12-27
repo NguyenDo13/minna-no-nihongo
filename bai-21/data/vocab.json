@@ -9,23 +9,29 @@
     "tk": { "name": "Chức danh", "hue": 170 }
   },
   "words": [
-    { "g": "dt", "kana": "おもいます", "kanji": "思います", "vi": "nghĩ (I)" },
-    { "g": "dt", "kana": "いいます", "kanji": "言います", "vi": "nói (I)" },
-    { "g": "dt", "kana": "かちます", "kanji": "勝ちます", "vi": "thắng (I)" },
-    { "g": "dt", "kana": "まけます", "kanji": "負けます", "vi": "thua (II)" },
+    { "g": "dt", "kana": "おもいます", "kanji": "思います", "vi": "nghĩ (I)", "hv": "TƯ" },
+    { "g": "dt", "kana": "いいます", "kanji": "言います", "vi": "nói (I)", "hv": "NGÔN" },
+    { "g": "dt", "kana": "かちます", "kanji": "勝ちます", "vi": "thắng (I)", "hv": "THẮNG" },
+    { "g": "dt", "kana": "まけます", "kanji": "負けます", "vi": "thua (II)", "hv": "PHỤ" },
     {
       "g": "dt",
       "kana": "あります",
       "kanji": "",
       "vi": "[lễ hội] được tổ chức, diễn ra: おまつりが あります (I)"
     },
-    { "g": "dt", "kana": "やくに たちます", "kanji": "役に 立ちます", "vi": "hữu ích, giúp ích (I)" },
-    { "g": "dt", "kana": "うごきます", "kanji": "動きます", "vi": "chuyển động, chạy (I)" },
+    {
+      "g": "dt",
+      "kana": "やくに たちます",
+      "kanji": "役に 立ちます",
+      "vi": "hữu ích, giúp ích (I)",
+      "hv": "DỊCH-LẬP"
+    },
+    { "g": "dt", "kana": "うごきます", "kanji": "動きます", "vi": "chuyển động, chạy (I)", "hv": "ĐỘNG" },
     { "g": "dt", "kana": "やめます", "kanji": "", "vi": "bỏ, thôi [việc công ty]: かいしゃを やめます (II)" },
-    { "g": "dt", "kana": "きを つけます", "kanji": "気を つけます", "vi": "chú ý, bảo trọng (II)" },
-    { "g": "dt", "kana": "りゅうがくします", "kanji": "留学します", "vi": "du học (III)" },
+    { "g": "dt", "kana": "きを つけます", "kanji": "気を つけます", "vi": "chú ý, bảo trọng (II)", "hv": "KHÍ" },
+    { "g": "dt", "kana": "りゅうがくします", "kanji": "留学します", "vi": "du học (III)", "hv": "LƯU-HỌC" },
     { "g": "tn", "kana": "むだ[な]", "kanji": "", "vi": "lãng phí, vô ích" },
-    { "g": "tn", "kana": "ふべん[な]", "kanji": "不便[な]", "vi": "bất tiện" },
+    { "g": "tn", "kana": "ふべん[な]", "kanji": "不便[な]", "vi": "bất tiện", "hv": "BẤT-TIỆN" },
     {
       "g": "ti",
       "kana": "すごい",
@@ -34,40 +40,60 @@
     },
     { "g": "kh", "kana": "ほんとう", "kanji": "", "vi": "sự thật" },
     { "g": "kh", "kana": "うそ", "kanji": "", "vi": "sự giả dối, giả dối" },
-    { "g": "kh", "kana": "じどうしゃ", "kanji": "自動車", "vi": "ô tô, xe hơi" },
-    { "g": "kh", "kana": "こうつう", "kanji": "交通", "vi": "giao thông, đi lại" },
-    { "g": "kh", "kana": "ぶっか", "kanji": "物価", "vi": "giá cả, mức giá, vật giá" },
-    { "g": "kh", "kana": "ほうそう", "kanji": "放送", "vi": "phát, phát thanh" },
+    { "g": "kh", "kana": "じどうしゃ", "kanji": "自動車", "vi": "ô tô, xe hơi", "hv": "TỰ-ĐỘNG-XA" },
+    { "g": "kh", "kana": "こうつう", "kanji": "交通", "vi": "giao thông, đi lại", "hv": "GIAO-THÔNG" },
+    { "g": "kh", "kana": "ぶっか", "kanji": "物価", "vi": "giá cả, mức giá, vật giá", "hv": "VẬT-GIÁ" },
+    { "g": "kh", "kana": "ほうそう", "kanji": "放送", "vi": "phát, phát thanh", "hv": "PHÓNG-TỐNG" },
     { "g": "kh", "kana": "ニュース", "kanji": "", "vi": "tin tức, bản tin" },
     { "g": "kh", "kana": "アニメ", "kanji": "", "vi": "phim hoạt hình (Nhật Bản)" },
     { "g": "kh", "kana": "マンガ", "kanji": "", "vi": "truyện tranh" },
     { "g": "kh", "kana": "デザイン", "kanji": "", "vi": "thiết kế" },
-    { "g": "kh", "kana": "ゆめ", "kanji": "夢", "vi": "giấc mơ" },
-    { "g": "kh", "kana": "てんさい", "kanji": "天才", "vi": "thiên tài" },
-    { "g": "kh", "kana": "しあい", "kanji": "試合", "vi": "trận đấu (～を します: có trận đấu)" },
-    { "g": "kh", "kana": "いけん", "kanji": "意見", "vi": "ý kiến" },
+    { "g": "kh", "kana": "ゆめ", "kanji": "夢", "vi": "giấc mơ", "hv": "MỘNG" },
+    { "g": "kh", "kana": "てんさい", "kanji": "天才", "vi": "thiên tài", "hv": "THIÊN-TÀI" },
+    {
+      "g": "kh",
+      "kana": "しあい",
+      "kanji": "試合",
+      "vi": "trận đấu (～を します: có trận đấu)",
+      "hv": "THÍ-HỢP"
+    },
+    { "g": "kh", "kana": "いけん", "kanji": "意見", "vi": "ý kiến", "hv": "Ý-KIẾN" },
     {
       "g": "kh",
       "kana": "はなし",
       "kanji": "話",
-      "vi": "câu chuyện, bài nói chuyện (～を します: nói chuyện)"
+      "vi": "câu chuyện, bài nói chuyện (～を します: nói chuyện)",
+      "hv": "THOẠI"
     },
-    { "g": "kh", "kana": "ちきゅう", "kanji": "地球", "vi": "trái đất" },
-    { "g": "kh", "kana": "つき", "kanji": "月", "vi": "mặt trăng, trăng" },
-    { "g": "kh", "kana": "さいきん", "kanji": "最近", "vi": "gần đây" },
+    { "g": "kh", "kana": "ちきゅう", "kanji": "地球", "vi": "trái đất", "hv": "ĐỊA-CẦU" },
+    { "g": "kh", "kana": "つき", "kanji": "月", "vi": "mặt trăng, trăng", "hv": "NGUYỆT" },
+    { "g": "kh", "kana": "さいきん", "kanji": "最近", "vi": "gần đây", "hv": "TỐI-CẬN" },
     { "g": "kh", "kana": "たぶん", "kanji": "", "vi": "chắc, có thể" },
     { "g": "kh", "kana": "きっと", "kanji": "", "vi": "chắc chắn, nhất định" },
     { "g": "kh", "kana": "ほんとうに", "kanji": "", "vi": "thật sự" },
     { "g": "kh", "kana": "そんなに", "kanji": "", "vi": "(không) ～ lắm" },
     { "g": "kh", "kana": "～に ついて", "kanji": "", "vi": "về ～" },
     { "g": "kh", "kana": "もちろん", "kanji": "", "vi": "tất nhiên, dĩ nhiên" },
-    { "g": "hc", "kana": "ひさしぶりですね。", "kanji": "久しぶりですね。", "vi": "Đã lâu không gặp anh/chị." },
-    { "g": "hc", "kana": "～でも のみませんか。", "kanji": "～でも 飲みませんか。", "vi": "Anh/Chị uống ～ nhé?" },
+    {
+      "g": "hc",
+      "kana": "ひさしぶりですね。",
+      "kanji": "久しぶりですね。",
+      "vi": "Đã lâu không gặp anh/chị.",
+      "hv": "CỬU"
+    },
+    {
+      "g": "hc",
+      "kana": "～でも のみませんか。",
+      "kanji": "～でも 飲みませんか。",
+      "vi": "Anh/Chị uống ～ nhé?",
+      "hv": "ẨM"
+    },
     {
       "g": "hc",
       "kana": "もう かえらないと……。",
       "kanji": "もう 帰らないと……。",
-      "vi": "Tôi phải về bây giờ không thì...."
+      "vi": "Tôi phải về bây giờ không thì....",
+      "hv": "QUY"
     },
     { "g": "dd", "kana": "アインシュタイン", "kanji": "", "vi": "Albert Einstein (1879-1955)" },
     { "g": "dd", "kana": "ガガーリン", "kanji": "", "vi": "Yuri Alekseyevich Gagarin (1934-1968)" },
@@ -76,17 +102,31 @@
       "g": "dd",
       "kana": "キングぼくし",
       "kanji": "キング牧師",
-      "vi": "mục sư Martin Luther King, Jr. (1929-1968)"
+      "vi": "mục sư Martin Luther King, Jr. (1929-1968)",
+      "hv": "MỤC-SƯ"
     },
     { "g": "dd", "kana": "フランクリン", "kanji": "", "vi": "Benjamin Franklin (1706-1790)" },
     {
       "g": "dd",
       "kana": "かぐやひめ",
       "kanji": "かぐや姫",
-      "vi": "công chúa Kaguya (nữ anh hùng trong truyện cổ tích dân gian “Taketori Monogatari” của Nhật Bản)"
+      "vi": "công chúa Kaguya (nữ anh hùng trong truyện cổ tích dân gian “Taketori Monogatari” của Nhật Bản)",
+      "hv": "CƠ"
     },
-    { "g": "dd", "kana": "てんじんまつり", "kanji": "天神祭", "vi": "Lễ hội Tenjin (một lễ hội ở Osaka)" },
-    { "g": "dd", "kana": "よしのやま", "kanji": "吉野山", "vi": "núi Yoshino (một ngọn núi ở tỉnh Nara)" },
+    {
+      "g": "dd",
+      "kana": "てんじんまつり",
+      "kanji": "天神祭",
+      "vi": "Lễ hội Tenjin (một lễ hội ở Osaka)",
+      "hv": "THIÊN-THẦN-TẾ"
+    },
+    {
+      "g": "dd",
+      "kana": "よしのやま",
+      "kanji": "吉野山",
+      "vi": "núi Yoshino (một ngọn núi ở tỉnh Nara)",
+      "hv": "CÁT-DÃ-SƠN"
+    },
     { "g": "dd", "kana": "カンガルー", "kanji": "", "vi": "con căng-gu-ru" },
     {
       "g": "dd",
@@ -95,40 +135,94 @@
       "vi": "Thuyền trưởng Cook (James Cook 1728-1779)"
     },
     { "g": "dd", "kana": "ヨーネン", "kanji": "", "vi": "tên công ty giả định" },
-    { "g": "tk", "kana": "くに", "kanji": "国", "vi": "nhà nước, chính phủ" },
-    { "g": "tk", "kana": "しゅしょう", "kanji": "首相", "vi": "thủ tướng (内閣総理大臣 ないかくそうりだいじん)" },
-    { "g": "tk", "kana": "とどうふけん", "kanji": "都道府県", "vi": "tỉnh, thành phố" },
-    { "g": "tk", "kana": "ちじ", "kanji": "知事", "vi": "tỉnh trưởng, thị trưởng" },
-    { "g": "tk", "kana": "し", "kanji": "市", "vi": "thành phố (trong tỉnh)" },
-    { "g": "tk", "kana": "しちょう", "kanji": "市長", "vi": "thị trưởng" },
-    { "g": "tk", "kana": "まち", "kanji": "町", "vi": "khu phố" },
-    { "g": "tk", "kana": "ちょうちょう", "kanji": "町長", "vi": "trưởng khu phố" },
-    { "g": "tk", "kana": "むら", "kanji": "村", "vi": "thôn" },
-    { "g": "tk", "kana": "そんちょう", "kanji": "村長", "vi": "trưởng thôn" },
-    { "g": "tk", "kana": "だいがく", "kanji": "大学", "vi": "đại học" },
-    { "g": "tk", "kana": "がくちょう", "kanji": "学長", "vi": "hiệu trưởng, giám đốc" },
-    { "g": "tk", "kana": "こうとうがっこう", "kanji": "高等学校", "vi": "trung học phổ thông" },
-    { "g": "tk", "kana": "ちゅうがっこう", "kanji": "中学校", "vi": "trung học cơ sở" },
-    { "g": "tk", "kana": "しょうがっこう", "kanji": "小学校", "vi": "tiểu học" },
-    { "g": "tk", "kana": "こうちょう", "kanji": "校長", "vi": "hiệu trưởng" },
-    { "g": "tk", "kana": "ようちえん", "kanji": "幼稚園", "vi": "mẫu giáo" },
-    { "g": "tk", "kana": "えんちょう", "kanji": "園長", "vi": "hiệu trưởng" },
-    { "g": "tk", "kana": "かいしゃ", "kanji": "会社", "vi": "công ty" },
-    { "g": "tk", "kana": "かいちょう", "kanji": "会長", "vi": "chủ tịch" },
-    { "g": "tk", "kana": "しゃちょう", "kanji": "社長", "vi": "giám đốc điều hành" },
-    { "g": "tk", "kana": "じゅうやく", "kanji": "重役", "vi": "thành viên ban quản trị" },
-    { "g": "tk", "kana": "ぶちょう[công ty]", "kanji": "部長", "vi": "trưởng phòng" },
-    { "g": "tk", "kana": "かちょう", "kanji": "課長", "vi": "tổ trưởng" },
-    { "g": "tk", "kana": "びょういん", "kanji": "病院", "vi": "bệnh viện" },
-    { "g": "tk", "kana": "いんちょう", "kanji": "院長", "vi": "giám đốc bệnh viện" },
-    { "g": "tk", "kana": "ぶちょう[bệnh viện]", "kanji": "部長", "vi": "trưởng phòng, trưởng khoa" },
-    { "g": "tk", "kana": "かんごしちょう", "kanji": "看護師長", "vi": "y tá trưởng" },
-    { "g": "tk", "kana": "ぎんこう", "kanji": "銀行", "vi": "ngân hàng" },
-    { "g": "tk", "kana": "とうどり", "kanji": "頭取", "vi": "giám đốc" },
-    { "g": "tk", "kana": "してんちょう", "kanji": "支店長", "vi": "trưởng chi nhánh, giám đốc chi nhánh" },
-    { "g": "tk", "kana": "えき", "kanji": "駅", "vi": "nhà ga" },
-    { "g": "tk", "kana": "えきちょう", "kanji": "駅長", "vi": "trưởng ga" },
-    { "g": "tk", "kana": "けいさつ", "kanji": "警察", "vi": "cảnh sát" },
-    { "g": "tk", "kana": "しょちょう", "kanji": "署長", "vi": "cảnh sát trưởng, trưởng đồn" }
+    { "g": "tk", "kana": "くに", "kanji": "国", "vi": "nhà nước, chính phủ", "hv": "QUỐC" },
+    {
+      "g": "tk",
+      "kana": "しゅしょう",
+      "kanji": "首相",
+      "vi": "thủ tướng (内閣総理大臣 ないかくそうりだいじん)",
+      "hv": "THỦ-TƯỚNG"
+    },
+    {
+      "g": "tk",
+      "kana": "とどうふけん",
+      "kanji": "都道府県",
+      "vi": "tỉnh, thành phố",
+      "hv": "ĐÔ-ĐẠO-PHỦ-HUYỆN"
+    },
+    { "g": "tk", "kana": "ちじ", "kanji": "知事", "vi": "tỉnh trưởng, thị trưởng", "hv": "TRI-SỰ" },
+    { "g": "tk", "kana": "し", "kanji": "市", "vi": "thành phố (trong tỉnh)", "hv": "THỊ" },
+    { "g": "tk", "kana": "しちょう", "kanji": "市長", "vi": "thị trưởng", "hv": "THỊ-TRƯỞNG" },
+    { "g": "tk", "kana": "まち", "kanji": "町", "vi": "khu phố", "hv": "ĐINH" },
+    { "g": "tk", "kana": "ちょうちょう", "kanji": "町長", "vi": "trưởng khu phố", "hv": "ĐINH-TRƯỞNG" },
+    { "g": "tk", "kana": "むら", "kanji": "村", "vi": "thôn", "hv": "THÔN" },
+    { "g": "tk", "kana": "そんちょう", "kanji": "村長", "vi": "trưởng thôn", "hv": "THÔN-TRƯỞNG" },
+    { "g": "tk", "kana": "だいがく", "kanji": "大学", "vi": "đại học", "hv": "ĐẠI-HỌC" },
+    { "g": "tk", "kana": "がくちょう", "kanji": "学長", "vi": "hiệu trưởng, giám đốc", "hv": "HỌC-TRƯỞNG" },
+    {
+      "g": "tk",
+      "kana": "こうとうがっこう",
+      "kanji": "高等学校",
+      "vi": "trung học phổ thông",
+      "hv": "CAO-ĐẲNG-HỌC-HIỆU"
+    },
+    {
+      "g": "tk",
+      "kana": "ちゅうがっこう",
+      "kanji": "中学校",
+      "vi": "trung học cơ sở",
+      "hv": "TRUNG-HỌC-HIỆU"
+    },
+    { "g": "tk", "kana": "しょうがっこう", "kanji": "小学校", "vi": "tiểu học", "hv": "TIỂU-HỌC-HIỆU" },
+    { "g": "tk", "kana": "こうちょう", "kanji": "校長", "vi": "hiệu trưởng", "hv": "HIỆU-TRƯỞNG" },
+    { "g": "tk", "kana": "ようちえん", "kanji": "幼稚園", "vi": "mẫu giáo", "hv": "ẤU-TRĨ-VIÊN" },
+    { "g": "tk", "kana": "えんちょう", "kanji": "園長", "vi": "hiệu trưởng", "hv": "VIÊN-TRƯỞNG" },
+    { "g": "tk", "kana": "かいしゃ", "kanji": "会社", "vi": "công ty", "hv": "HỘI-XÃ" },
+    { "g": "tk", "kana": "かいちょう", "kanji": "会長", "vi": "chủ tịch", "hv": "HỘI-TRƯỞNG" },
+    { "g": "tk", "kana": "しゃちょう", "kanji": "社長", "vi": "giám đốc điều hành", "hv": "XÃ-TRƯỞNG" },
+    {
+      "g": "tk",
+      "kana": "じゅうやく",
+      "kanji": "重役",
+      "vi": "thành viên ban quản trị",
+      "hv": "TRỌNG-DỊCH"
+    },
+    { "g": "tk", "kana": "ぶちょう[công ty]", "kanji": "部長", "vi": "trưởng phòng", "hv": "BỘ-TRƯỞNG" },
+    { "g": "tk", "kana": "かちょう", "kanji": "課長", "vi": "tổ trưởng", "hv": "KHÓA-TRƯỞNG" },
+    { "g": "tk", "kana": "びょういん", "kanji": "病院", "vi": "bệnh viện", "hv": "BỆNH-VIỆN" },
+    { "g": "tk", "kana": "いんちょう", "kanji": "院長", "vi": "giám đốc bệnh viện", "hv": "VIỆN-TRƯỞNG" },
+    {
+      "g": "tk",
+      "kana": "ぶちょう[bệnh viện]",
+      "kanji": "部長",
+      "vi": "trưởng phòng, trưởng khoa",
+      "hv": "BỘ-TRƯỞNG"
+    },
+    {
+      "g": "tk",
+      "kana": "かんごしちょう",
+      "kanji": "看護師長",
+      "vi": "y tá trưởng",
+      "hv": "KHÁN-HỘ-SƯ-TRƯỞNG"
+    },
+    { "g": "tk", "kana": "ぎんこう", "kanji": "銀行", "vi": "ngân hàng", "hv": "NGÂN-HÀNG" },
+    { "g": "tk", "kana": "とうどり", "kanji": "頭取", "vi": "giám đốc", "hv": "ĐẦU-THỦ" },
+    {
+      "g": "tk",
+      "kana": "してんちょう",
+      "kanji": "支店長",
+      "vi": "trưởng chi nhánh, giám đốc chi nhánh",
+      "hv": "CHI-ĐIẾM-TRƯỞNG"
+    },
+    { "g": "tk", "kana": "えき", "kanji": "駅", "vi": "nhà ga", "hv": "DỊCH" },
+    { "g": "tk", "kana": "えきちょう", "kanji": "駅長", "vi": "trưởng ga", "hv": "DỊCH-TRƯỞNG" },
+    { "g": "tk", "kana": "けいさつ", "kanji": "警察", "vi": "cảnh sát", "hv": "CẢNH-SÁT" },
+    {
+      "g": "tk",
+      "kana": "しょちょう",
+      "kanji": "署長",
+      "vi": "cảnh sát trưởng, trưởng đồn",
+      "hv": "THỰ-TRƯỞNG"
+    }
   ]
 }

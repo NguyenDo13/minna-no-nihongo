@@ -15,10 +15,11 @@ function vxh(k){var x=VX[k];if(!x)return "";return (x.note?'<span class="mn">'+e
 function chips(){var h='<button class="chip" aria-pressed="'+(flt=="all")+'" data-f="all">Tất cả ('+V.length+')</button>';
 for(var k in G){h+='<button class="chip" aria-pressed="'+(flt==k)+'" data-f="'+k+'">'+G[k][0]+'</button>'}$("#chips").innerHTML=h}
 function rows(){var h="",n=0;V.forEach(function(v){if(st[v[1]])n++;if(flt!="all"&&flt!=v[0])return;
-h+='<tr class="'+(st[v[1]]?"done":"")+'"><td class="k" style="--h:'+G[v[0]][1]+'"><b class="jp">'+v[1]+'</b>'+(v[2]?'<small class="jp">'+v[2]+'</small>':'')+'</td><td class="v">'+v[3]+vxh(v[1])+'<span class="tag">'+G[v[0]][0]+'</span></td><td><button class="spk" data-say="'+v[1]+'" aria-label="Nghe">🔊</button></td><td><input type="checkbox" data-k="'+v[1]+'" aria-label="Đã thuộc"'+(st[v[1]]?" checked":"")+'></td></tr>'});
+var hv=VX[v[1]]&&VX[v[1]].hv;
+h+='<tr class="'+(st[v[1]]?"done":"")+'"><td class="k" style="--h:'+G[v[0]][1]+'"><b class="jp">'+v[1]+'</b>'+(v[2]?'<small><span class="jp">'+v[2]+'</span>'+(hv?'<span class="vhv">: '+esc(hv)+'</span>':'')+'</small>':'')+'</td><td class="v">'+v[3]+vxh(v[1])+'<span class="tag">'+G[v[0]][0]+'</span></td><td><button class="spk" data-say="'+v[1]+'" aria-label="Nghe">🔊</button></td><td><input type="checkbox" data-k="'+v[1]+'" aria-label="Đã thuộc"'+(st[v[1]]?" checked":"")+'></td></tr>'});
 $("#vt tbody").innerHTML=h;$("#cnt").textContent="Thuộc "+n+" / "+V.length}
 $("#chips").onclick=function(e){var f=e.target.dataset.f;if(f){flt=f;chips();rows()}};
-$("#vt").onclick=function(e){var t=e.target;var sp=t.closest("button[data-say]");if(sp){say(sp.dataset.say);return}if(t.dataset.k){st[t.dataset.k]=t.checked;save();rows()}else{var c=t.closest("td.v");if(c)c.classList.toggle("show")}};
+$("#vt").onclick=function(e){var t=e.target;if(t.closest("[data-say]"))return;if(t.dataset.k){st[t.dataset.k]=t.checked;save();rows()}else{var c=t.closest("td.v");if(c)c.classList.toggle("show")}};
 $("#hideM").onchange=function(){$("#vt").classList.toggle("hide",this.checked);rows()};
 if($("#wt")&&window.W)$("#wt").innerHTML=W.map(function(w){return '<tr><td class="k jp" style="--h:205"><b>'+w[0]+'</b></td><td>'+w[1]+'</td></tr>'}).join("");
 if($("#rg")&&window.R)$("#rg").innerHTML=R.map(function(r){return '<div class="wx"><b class="jp">'+r[0]+'</b><small>khu vực '+r[1]+'</small></div>'}).join("");
@@ -69,6 +70,8 @@ function fsave(){try{localStorage.setItem("mnn"+LESSON.n+"fc",JSON.stringify(FB)
 var F={q:[],set:[],m:"idle",flip:0,wr:{},first:0,res:null,hint:0,val:""},fcTm=0;
 function nz(s){return s.replace(/[\s\u3000〜~]/g,"").replace(/\[[^\]]*\]/g,"")}
 function say(t){try{var u=new SpeechSynthesisUtterance(t.replace(/\[[^\]]*\]/g,""));u.lang="ja-JP";speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}}
+document.addEventListener("click",function(e){var sp=e.target.closest&&e.target.closest("[data-say]");if(sp)say(sp.dataset.say)});
+document.addEventListener("keydown",function(e){if((e.key==="Enter"||e.key===" ")&&!e.isComposing){var sp=e.target.closest&&e.target.closest("[data-say]");if(sp&&sp.tagName!=="BUTTON"){e.preventDefault();say(sp.dataset.say)}}});
 function shuf(a){return a.sort(function(){return Math.random()-.5})}
 function fcClearTimer(){if(fcTm){clearTimeout(fcTm);fcTm=0}}
 function fcNext(){fcClearTimer();if(F.m!="type"||!F.res)return;if(F.res.ok)F.q.shift();else F.q.push(F.q.shift());F.res=null;F.hint=0;F.val="";if(!F.q.length)F.m="done";fcv()}

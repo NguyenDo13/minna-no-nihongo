@@ -12,7 +12,7 @@
     for (k in f.vocab.groups) out.G[k] = [f.vocab.groups[k].name, f.vocab.groups[k].hue];
     out.V = f.vocab.words.map(function (w) { return [w.g, w.kana, w.kanji, w.vi]; });
     out.VX = {};
-    f.vocab.words.forEach(function (w) { if (w.note || (w.ex && w.ex.length)) out.VX[w.kana] = { note: w.note || "", ex: w.ex || [] }; });
+    f.vocab.words.forEach(function (w) { if (w.hv || w.note || (w.ex && w.ex.length)) out.VX[w.kana] = { hv: w.hv || "", note: w.note || "", ex: w.ex || [] }; });
     out.Q = (f.quiz || []).map(function (q) { return [q.q, q.choices, q.answer, q.why]; });
     out.AU = {}; out.SG = {}; out.KS = {}; out.KT = [];
     f.shadowing.tabs.forEach(function (t) {

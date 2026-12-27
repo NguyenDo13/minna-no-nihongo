@@ -54,6 +54,10 @@
             "type": "string",
             "description": "Nghĩa tiếng Việt"
           },
+          "hv": {
+            "type": "string",
+            "description": "Âm Hán-Việt của các chữ Hán trong từ (tự động tạo bởi tools/add-hanviet.js)"
+          },
           "note": {
             "type": "string",
             "description": "Ghi chú riêng của bạn cho từ này (hiện dưới nghĩa)"

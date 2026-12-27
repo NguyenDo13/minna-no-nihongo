@@ -61,6 +61,11 @@ tr.done{opacity:.5}
 .wx em{font-style:normal;font-size:2rem;display:block}
 .wx b{display:block;font-size:1.05rem}
 .wx small{color:var(--mut)}
+.wx[data-say]{position:relative;cursor:pointer;transition:border-color .15s}
+.wx[data-say]::after{content:"🔊";position:absolute;top:8px;right:10px;font-size:.82rem;opacity:.55}
+.wx[data-say]:hover{border-color:var(--blue)}
+.wx[data-say]:hover::after,.wx[data-say]:focus-visible::after{opacity:1}
+.wx[data-say]:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
 .q h3{font-size:1.05rem;margin:0 0 10px}
 .opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 14px;border:1px solid var(--ln);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit;cursor:pointer}
 .opt.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 18%,var(--sf))}
@@ -130,6 +135,7 @@ a.chip{text-decoration:none;color:inherit}
 .pn li{padding:6px 0;border-top:1px dashed color-mix(in srgb,var(--c) 35%,var(--ln))}
 .pn li small{display:block;color:var(--mut)}
 .pn .tel{margin-top:8px;font-weight:600;color:var(--c)}
+.vhv{font-size:.78rem;color:var(--mut)}
 .mn{display:block;font-size:.85rem;color:var(--blue)}
 .vx{display:block;font-size:.9rem;border-left:3px solid var(--blue);padding-left:8px;margin-top:4px}
 .vx small{color:var(--mut)}

@@ -9,27 +9,64 @@
     "tk": { "name": "Văn hóa & giải trí", "hue": 170 }
   },
   "words": [
-    { "g": "dt", "kana": "のぼります", "kanji": "登ります", "vi": "leo (núi), lên (I): còn viết 上ります" },
-    { "g": "dt", "kana": "とまります", "kanji": "泊まります", "vi": "trọ [ở khách sạn]: ホテルに とまります (I)" },
-    { "g": "dt", "kana": "そうじします", "kanji": "掃除します", "vi": "dọn vệ sinh (căn phòng) (III)" },
-    { "g": "dt", "kana": "せんたくします", "kanji": "洗濯します", "vi": "giặt (áo quần) (III)" },
+    {
+      "g": "dt",
+      "kana": "のぼります",
+      "kanji": "登ります",
+      "vi": "leo (núi), lên (I): còn viết 上ります",
+      "hv": "ĐĂNG"
+    },
+    {
+      "g": "dt",
+      "kana": "とまります",
+      "kanji": "泊まります",
+      "vi": "trọ [ở khách sạn]: ホテルに とまります (I)",
+      "hv": "BẠC"
+    },
+    {
+      "g": "dt",
+      "kana": "そうじします",
+      "kanji": "掃除します",
+      "vi": "dọn vệ sinh (căn phòng) (III)",
+      "hv": "TẢO-TRỪ"
+    },
+    {
+      "g": "dt",
+      "kana": "せんたくします",
+      "kanji": "洗濯します",
+      "vi": "giặt (áo quần) (III)",
+      "hv": "TẨY-TRẠC"
+    },
     { "g": "dt", "kana": "なります", "kanji": "", "vi": "trở thành, trở nên (I)" },
-    { "g": "ti", "kana": "ねむい", "kanji": "眠い", "vi": "buồn ngủ" },
-    { "g": "ti", "kana": "つよい", "kanji": "強い", "vi": "mạnh" },
-    { "g": "ti", "kana": "よわい", "kanji": "弱い", "vi": "yếu" },
-    { "g": "tn", "kana": "むり[な]", "kanji": "無理[な]", "vi": "không thể, quá sức" },
-    { "g": "kh", "kana": "れんしゅう", "kanji": "練習", "vi": "sự luyện tập (～[を] します: luyện tập)" },
+    { "g": "ti", "kana": "ねむい", "kanji": "眠い", "vi": "buồn ngủ", "hv": "MIÊN" },
+    { "g": "ti", "kana": "つよい", "kanji": "強い", "vi": "mạnh", "hv": "CƯỜNG" },
+    { "g": "ti", "kana": "よわい", "kanji": "弱い", "vi": "yếu", "hv": "NHƯỢC" },
+    { "g": "tn", "kana": "むり[な]", "kanji": "無理[な]", "vi": "không thể, quá sức", "hv": "VÔ-LÝ" },
+    {
+      "g": "kh",
+      "kana": "れんしゅう",
+      "kanji": "練習",
+      "vi": "sự luyện tập (～[を] します: luyện tập)",
+      "hv": "LUYỆN-TẬP"
+    },
     { "g": "kh", "kana": "ゴルフ", "kanji": "", "vi": "gôn (～を します: chơi gôn)" },
-    { "g": "kh", "kana": "すもう", "kanji": "相撲", "vi": "môn vật Sumo (～を します: đấu vật Sumo)" },
-    { "g": "kh", "kana": "おちゃ", "kanji": "お茶", "vi": "trà đạo" },
-    { "g": "kh", "kana": "ひ", "kanji": "日", "vi": "ngày" },
-    { "g": "kh", "kana": "ちょうし", "kanji": "調子", "vi": "tình trạng, trạng thái" },
-    { "g": "kh", "kana": "いちど", "kanji": "一度", "vi": "một lần" },
+    {
+      "g": "kh",
+      "kana": "すもう",
+      "kanji": "相撲",
+      "vi": "môn vật Sumo (～を します: đấu vật Sumo)",
+      "hv": "TƯỚNG-PHÁC"
+    },
+    { "g": "kh", "kana": "おちゃ", "kanji": "お茶", "vi": "trà đạo", "hv": "TRÀ" },
+    { "g": "kh", "kana": "ひ", "kanji": "日", "vi": "ngày", "hv": "NHẬT" },
+    { "g": "kh", "kana": "ちょうし", "kanji": "調子", "vi": "tình trạng, trạng thái", "hv": "ĐIỀU-TỬ" },
+    { "g": "kh", "kana": "いちど", "kanji": "一度", "vi": "một lần", "hv": "NHẤT-ĐỘ" },
     {
       "g": "kh",
       "kana": "いちども",
       "kanji": "一度も",
-      "vi": "chưa lần nào, chưa bao giờ (dùng với thể phủ định)"
+      "vi": "chưa lần nào, chưa bao giờ (dùng với thể phủ định)",
+      "hv": "NHẤT-ĐỘ"
     },
     { "g": "kh", "kana": "だんだん", "kanji": "", "vi": "dần dần" },
     { "g": "kh", "kana": "もうすぐ", "kanji": "", "vi": "sắp, sắp sửa" },
@@ -46,36 +83,38 @@
       "kanji": "",
       "vi": "Cám ơn anh/chị, nhờ anh/chị mà ～. (dùng để bày tỏ sự cám ơn khi nhận được sự giúp đỡ của ai đó)"
     },
-    { "g": "hc", "kana": "かんぱい", "kanji": "乾杯", "vi": "Cạn chén!/Nâng cốc!" },
-    { "g": "hc", "kana": "からだに いい", "kanji": "体に いい", "vi": "tốt cho sức khỏe" },
+    { "g": "hc", "kana": "かんぱい", "kanji": "乾杯", "vi": "Cạn chén!/Nâng cốc!", "hv": "CÀN-BÔI" },
+    { "g": "hc", "kana": "からだに いい", "kanji": "体に いい", "vi": "tốt cho sức khỏe", "hv": "THỂ" },
     {
       "g": "dd",
       "kana": "とうきょうスカイツリー",
       "kanji": "東京スカイツリー",
-      "vi": "Tokyo Sky Tree (tháp truyền hình có đài ngắm cảnh ở Tokyo)"
+      "vi": "Tokyo Sky Tree (tháp truyền hình có đài ngắm cảnh ở Tokyo)",
+      "hv": "ĐÔNG-KINH"
     },
     {
       "g": "dd",
       "kana": "かつしかほくさい",
       "kanji": "葛飾北斎",
-      "vi": "một họa sĩ nổi tiếng thời Edo (1760-1849)"
+      "vi": "một họa sĩ nổi tiếng thời Edo (1760-1849)",
+      "hv": "CÁT-SỨC-BẮC-TRAI"
     },
-    { "g": "tk", "kana": "さどう", "kanji": "茶道", "vi": "Trà đạo (お茶)" },
-    { "g": "tk", "kana": "かどう", "kanji": "華道", "vi": "nghệ thuật Cắm hoa (生け花)" },
-    { "g": "tk", "kana": "しょどう", "kanji": "書道", "vi": "Thư pháp" },
-    { "g": "tk", "kana": "かぶき", "kanji": "歌舞伎", "vi": "kịch Kabuki" },
-    { "g": "tk", "kana": "のう", "kanji": "能", "vi": "kịch Nou" },
-    { "g": "tk", "kana": "ぶんらく", "kanji": "文楽", "vi": "nghệ thuật Bunraku" },
-    { "g": "tk", "kana": "すもう[văn hóa]", "kanji": "相撲", "vi": "vật Sumo" },
-    { "g": "tk", "kana": "じゅうどう", "kanji": "柔道", "vi": "Judo" },
-    { "g": "tk", "kana": "けんどう", "kanji": "剣道", "vi": "Kiếm đạo" },
-    { "g": "tk", "kana": "からて", "kanji": "空手", "vi": "Karate" },
-    { "g": "tk", "kana": "まんざい", "kanji": "漫才", "vi": "hài" },
-    { "g": "tk", "kana": "らくご", "kanji": "落語", "vi": "nghệ thuật kể chuyện" },
-    { "g": "tk", "kana": "いご", "kanji": "囲碁", "vi": "Cờ vây" },
-    { "g": "tk", "kana": "しょうぎ", "kanji": "将棋", "vi": "Cờ tướng" },
+    { "g": "tk", "kana": "さどう", "kanji": "茶道", "vi": "Trà đạo (お茶)", "hv": "TRÀ-ĐẠO" },
+    { "g": "tk", "kana": "かどう", "kanji": "華道", "vi": "nghệ thuật Cắm hoa (生け花)", "hv": "HOA-ĐẠO" },
+    { "g": "tk", "kana": "しょどう", "kanji": "書道", "vi": "Thư pháp", "hv": "THƯ-ĐẠO" },
+    { "g": "tk", "kana": "かぶき", "kanji": "歌舞伎", "vi": "kịch Kabuki", "hv": "CA-VŨ-KỸ" },
+    { "g": "tk", "kana": "のう", "kanji": "能", "vi": "kịch Nou", "hv": "NĂNG" },
+    { "g": "tk", "kana": "ぶんらく", "kanji": "文楽", "vi": "nghệ thuật Bunraku", "hv": "VĂN-LẠC" },
+    { "g": "tk", "kana": "すもう[văn hóa]", "kanji": "相撲", "vi": "vật Sumo", "hv": "TƯỚNG-PHÁC" },
+    { "g": "tk", "kana": "じゅうどう", "kanji": "柔道", "vi": "Judo", "hv": "NHU-ĐẠO" },
+    { "g": "tk", "kana": "けんどう", "kanji": "剣道", "vi": "Kiếm đạo", "hv": "KIẾM-ĐẠO" },
+    { "g": "tk", "kana": "からて", "kanji": "空手", "vi": "Karate", "hv": "KHÔNG-THỦ" },
+    { "g": "tk", "kana": "まんざい", "kanji": "漫才", "vi": "hài", "hv": "MẠN-TÀI" },
+    { "g": "tk", "kana": "らくご", "kanji": "落語", "vi": "nghệ thuật kể chuyện", "hv": "LẠC-NGỮ" },
+    { "g": "tk", "kana": "いご", "kanji": "囲碁", "vi": "Cờ vây", "hv": "VI-KỲ" },
+    { "g": "tk", "kana": "しょうぎ", "kanji": "将棋", "vi": "Cờ tướng", "hv": "TƯƠNG-KỲ" },
     { "g": "tk", "kana": "パチンコ", "kanji": "", "vi": "trò chơi Pachinko" },
     { "g": "tk", "kana": "カラオケ", "kanji": "", "vi": "Karaoke" },
-    { "g": "tk", "kana": "ぼんおどり", "kanji": "盆踊り", "vi": "múa Bon" }
+    { "g": "tk", "kana": "ぼんおどり", "kanji": "盆踊り", "vi": "múa Bon", "hv": "BỒN-DŨNG" }
   ]
 }

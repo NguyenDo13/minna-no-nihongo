@@ -8,8 +8,20 @@
   "words": [
     { "g": "kh", "kana": "わたし", "kanji": "", "vi": "tôi" },
     { "g": "kh", "kana": "あなた", "kanji": "", "vi": "anh/chị, ông/bà, bạn (ngôi thứ II số ít)" },
-    { "g": "kh", "kana": "あの ひと", "kanji": "あの 人", "vi": "người kia, người đó, anh kia, chị kia" },
-    { "g": "kh", "kana": "あの かた", "kanji": "あの 方", "vi": "vị kia (cách nói lịch sự của あの ひと)" },
+    {
+      "g": "kh",
+      "kana": "あの ひと",
+      "kanji": "あの 人",
+      "vi": "người kia, người đó, anh kia, chị kia",
+      "hv": "NHÂN"
+    },
+    {
+      "g": "kh",
+      "kana": "あの かた",
+      "kanji": "あの 方",
+      "vi": "vị kia (cách nói lịch sự của あの ひと)",
+      "hv": "PHƯƠNG"
+    },
     {
       "g": "kh",
       "kana": "～さん",
@@ -26,32 +38,41 @@
       "g": "kh",
       "kana": "～じん",
       "kanji": "～人",
-      "vi": "(hậu tố mang nghĩa \"người ～\"; ví dụ アメリカじん: người Mỹ)"
+      "vi": "(hậu tố mang nghĩa \"người ～\"; ví dụ アメリカじん: người Mỹ)",
+      "hv": "NHÂN"
     },
     {
       "g": "kh",
       "kana": "せんせい",
       "kanji": "先生",
-      "vi": "thầy/cô (không dùng khi giới thiệu về nghề giáo viên của chính mình)"
+      "vi": "thầy/cô (không dùng khi giới thiệu về nghề giáo viên của chính mình)",
+      "hv": "TIÊN-SINH"
     },
-    { "g": "kh", "kana": "きょうし", "kanji": "教師", "vi": "giáo viên" },
-    { "g": "kh", "kana": "がくせい", "kanji": "学生", "vi": "học sinh, sinh viên" },
-    { "g": "kh", "kana": "かいしゃいん", "kanji": "会社員", "vi": "nhân viên công ty" },
+    { "g": "kh", "kana": "きょうし", "kanji": "教師", "vi": "giáo viên", "hv": "GIÁO-SƯ" },
+    { "g": "kh", "kana": "がくせい", "kanji": "学生", "vi": "học sinh, sinh viên", "hv": "HỌC-SINH" },
+    { "g": "kh", "kana": "かいしゃいん", "kanji": "会社員", "vi": "nhân viên công ty", "hv": "HỘI-XÃ-VIÊN" },
     {
       "g": "kh",
       "kana": "しゃいん",
       "kanji": "社員",
-      "vi": "nhân viên Công ty ～ (dùng kèm theo tên công ty; ví dụ IMCの しゃいん)"
+      "vi": "nhân viên Công ty ～ (dùng kèm theo tên công ty; ví dụ IMCの しゃいん)",
+      "hv": "XÃ-VIÊN"
     },
-    { "g": "kh", "kana": "ぎんこういん", "kanji": "銀行員", "vi": "nhân viên ngân hàng" },
-    { "g": "kh", "kana": "いしゃ", "kanji": "医者", "vi": "bác sĩ" },
-    { "g": "kh", "kana": "けんきゅうしゃ", "kanji": "研究者", "vi": "nhà nghiên cứu" },
-    { "g": "kh", "kana": "だいがく", "kanji": "大学", "vi": "đại học, trường đại học" },
-    { "g": "kh", "kana": "びょういん", "kanji": "病院", "vi": "bệnh viện" },
+    {
+      "g": "kh",
+      "kana": "ぎんこういん",
+      "kanji": "銀行員",
+      "vi": "nhân viên ngân hàng",
+      "hv": "NGÂN-HÀNG-VIÊN"
+    },
+    { "g": "kh", "kana": "いしゃ", "kanji": "医者", "vi": "bác sĩ", "hv": "Y-GIẢ" },
+    { "g": "kh", "kana": "けんきゅうしゃ", "kanji": "研究者", "vi": "nhà nghiên cứu", "hv": "NGHIÊN-CỨU-GIẢ" },
+    { "g": "kh", "kana": "だいがく", "kanji": "大学", "vi": "đại học, trường đại học", "hv": "ĐẠI-HỌC" },
+    { "g": "kh", "kana": "びょういん", "kanji": "病院", "vi": "bệnh viện", "hv": "BỆNH-VIỆN" },
     { "g": "kh", "kana": "だれ", "kanji": "", "vi": "ai" },
     { "g": "kh", "kana": "どなた", "kanji": "", "vi": "ai, vị nào (cách nói lịch sự của だれ)" },
-    { "g": "kh", "kana": "～さい", "kanji": "～歳", "vi": "～ tuổi" },
-    { "g": "kh", "kana": "なんさい", "kanji": "何歳", "vi": "mấy tuổi, bao nhiêu tuổi" },
+    { "g": "kh", "kana": "～さい", "kanji": "～歳", "vi": "～ tuổi", "hv": "TUẾ" },
+    { "g": "kh", "kana": "なんさい", "kanji": "何歳", "vi": "mấy tuổi, bao nhiêu tuổi", "hv": "HÀ-TUẾ" },
     {
       "g": "kh",
       "kana": "おいくつ",
@@ -64,40 +85,73 @@
       "g": "hc",
       "kana": "はじめまして",
       "kanji": "初めまして",
-      "vi": "Rất hân hạnh được gặp anh/chị. (Lời chào với người lần đầu tiên gặp, là câu nói đầu tiên khi giới thiệu về mình.)"
+      "vi": "Rất hân hạnh được gặp anh/chị. (Lời chào với người lần đầu tiên gặp, là câu nói đầu tiên khi giới thiệu về mình.)",
+      "hv": "SƠ"
     },
-    { "g": "hc", "kana": "～から きました", "kanji": "～から 来ました", "vi": "Tôi đến từ ～." },
+    { "g": "hc", "kana": "～から きました", "kanji": "～から 来ました", "vi": "Tôi đến từ ～.", "hv": "LAI" },
     {
       "g": "hc",
       "kana": "[どうぞ] よろしく [おねがいします]",
       "kanji": "[どうぞ] よろしく [お願いします]",
-      "vi": "Rất vui được làm quen với anh/chị. (Rất mong được sự giúp đỡ của anh/chị. Luôn dùng làm câu kết thúc sau khi giới thiệu về mình.)"
+      "vi": "Rất vui được làm quen với anh/chị. (Rất mong được sự giúp đỡ của anh/chị. Luôn dùng làm câu kết thúc sau khi giới thiệu về mình.)",
+      "hv": "NGUYỆN"
     },
     {
       "g": "hc",
       "kana": "しつれいですが",
       "kanji": "失礼ですが",
-      "vi": "Xin lỗi.... (dùng khi hỏi ai đó về thông tin cá nhân như tên hoặc địa chỉ của họ)"
+      "vi": "Xin lỗi.... (dùng khi hỏi ai đó về thông tin cá nhân như tên hoặc địa chỉ của họ)",
+      "hv": "THẤT-LỄ"
     },
-    { "g": "hc", "kana": "おなまえは", "kanji": "お名前は", "vi": "Tên anh/chị là gì? (お名前は？)" },
+    {
+      "g": "hc",
+      "kana": "おなまえは",
+      "kanji": "お名前は",
+      "vi": "Tên anh/chị là gì? (お名前は？)",
+      "hv": "DANH-TIỀN"
+    },
     { "g": "hc", "kana": "こちらは ～さんです", "kanji": "", "vi": "Đây là anh/chị/ông/bà ～." },
     { "g": "dd", "kana": "アメリカ", "kanji": "", "vi": "Mỹ" },
     { "g": "dd", "kana": "イギリス", "kanji": "", "vi": "Anh" },
     { "g": "dd", "kana": "インド", "kanji": "", "vi": "Ấn Độ" },
     { "g": "dd", "kana": "インドネシア", "kanji": "", "vi": "In-đô-nê-xi-a" },
-    { "g": "dd", "kana": "かんこく", "kanji": "韓国", "vi": "Hàn Quốc" },
+    { "g": "dd", "kana": "かんこく", "kanji": "韓国", "vi": "Hàn Quốc", "hv": "HÀN-QUỐC" },
     { "g": "dd", "kana": "タイ", "kanji": "", "vi": "Thái Lan" },
-    { "g": "dd", "kana": "ちゅうごく", "kanji": "中国", "vi": "Trung Quốc" },
+    { "g": "dd", "kana": "ちゅうごく", "kanji": "中国", "vi": "Trung Quốc", "hv": "TRUNG-QUỐC" },
     { "g": "dd", "kana": "ドイツ", "kanji": "", "vi": "Đức" },
-    { "g": "dd", "kana": "にほん", "kanji": "日本", "vi": "Nhật Bản" },
+    { "g": "dd", "kana": "にほん", "kanji": "日本", "vi": "Nhật Bản", "hv": "NHẬT-BẢN" },
     { "g": "dd", "kana": "ブラジル", "kanji": "", "vi": "Braxin" },
     { "g": "dd", "kana": "IMC", "kanji": "", "vi": "tên công ty giả định" },
-    { "g": "dd", "kana": "パワーでんき", "kanji": "パワー電気", "vi": "tên công ty giả định" },
+    {
+      "g": "dd",
+      "kana": "パワーでんき",
+      "kanji": "パワー電気",
+      "vi": "tên công ty giả định",
+      "hv": "ĐIỆN-KHÍ"
+    },
     { "g": "dd", "kana": "ブラジルエアー", "kanji": "", "vi": "tên công ty giả định" },
     { "g": "dd", "kana": "AKC", "kanji": "", "vi": "tên tổ chức giả định" },
-    { "g": "dd", "kana": "こうべびょういん", "kanji": "神戸病院", "vi": "tên bệnh viện giả định" },
-    { "g": "dd", "kana": "さくらだいがく", "kanji": "さくら大学", "vi": "tên đại học giả định" },
-    { "g": "dd", "kana": "ふじだいがく", "kanji": "富士大学", "vi": "tên đại học giả định" },
+    {
+      "g": "dd",
+      "kana": "こうべびょういん",
+      "kanji": "神戸病院",
+      "vi": "tên bệnh viện giả định",
+      "hv": "THẦN-HỘ-BỆNH-VIỆN"
+    },
+    {
+      "g": "dd",
+      "kana": "さくらだいがく",
+      "kanji": "さくら大学",
+      "vi": "tên đại học giả định",
+      "hv": "ĐẠI-HỌC"
+    },
+    {
+      "g": "dd",
+      "kana": "ふじだいがく",
+      "kanji": "富士大学",
+      "vi": "tên đại học giả định",
+      "hv": "PHÚ-SĨ-ĐẠI-HỌC"
+    },
     { "g": "qn", "kana": "イタリア", "kanji": "", "vi": "Ý" },
     { "g": "qn", "kana": "イラン", "kanji": "", "vi": "Iran" },
     { "g": "qn", "kana": "エジプト", "kanji": "", "vi": "Ai Cập" },
@@ -112,23 +166,29 @@
     { "g": "qn", "kana": "マレーシア", "kanji": "", "vi": "Malaysia" },
     { "g": "qn", "kana": "メキシコ", "kanji": "", "vi": "Mexico" },
     { "g": "qn", "kana": "ロシア", "kanji": "", "vi": "Nga" },
-    { "g": "qn", "kana": "えいご", "kanji": "英語", "vi": "tiếng Anh" },
-    { "g": "qn", "kana": "イタリアご", "kanji": "イタリア語", "vi": "tiếng Ý" },
-    { "g": "qn", "kana": "ペルシアご", "kanji": "ペルシア語", "vi": "tiếng Ba Tư" },
-    { "g": "qn", "kana": "ヒンディーご", "kanji": "ヒンディー語", "vi": "tiếng Hin-đi" },
-    { "g": "qn", "kana": "インドネシアご", "kanji": "インドネシア語", "vi": "tiếng In-đô-nê-xi-a" },
-    { "g": "qn", "kana": "アラビアご", "kanji": "アラビア語", "vi": "tiếng Ả-rập" },
-    { "g": "qn", "kana": "フランスご", "kanji": "フランス語", "vi": "tiếng Pháp" },
-    { "g": "qn", "kana": "かんこくご", "kanji": "韓国語", "vi": "tiếng Hàn Quốc" },
-    { "g": "qn", "kana": "スペインご", "kanji": "スペイン語", "vi": "tiếng Tây Ban Nha" },
-    { "g": "qn", "kana": "タイご", "kanji": "タイ語", "vi": "tiếng Thái" },
-    { "g": "qn", "kana": "ちゅうごくご", "kanji": "中国語", "vi": "tiếng Trung Quốc" },
-    { "g": "qn", "kana": "ドイツご", "kanji": "ドイツ語", "vi": "tiếng Đức" },
-    { "g": "qn", "kana": "にほんご", "kanji": "日本語", "vi": "tiếng Nhật" },
-    { "g": "qn", "kana": "フィリピノご", "kanji": "フィリピノ語", "vi": "tiếng Philipine" },
-    { "g": "qn", "kana": "ポルトガルご", "kanji": "ポルトガル語", "vi": "tiếng Bồ Đào Nha" },
-    { "g": "qn", "kana": "ベトナムご", "kanji": "ベトナム語", "vi": "tiếng Việt" },
-    { "g": "qn", "kana": "マレーシアご", "kanji": "マレーシア語", "vi": "tiếng Mã Lai" },
-    { "g": "qn", "kana": "ロシアご", "kanji": "ロシア語", "vi": "tiếng Nga" }
+    { "g": "qn", "kana": "えいご", "kanji": "英語", "vi": "tiếng Anh", "hv": "ANH-NGỮ" },
+    { "g": "qn", "kana": "イタリアご", "kanji": "イタリア語", "vi": "tiếng Ý", "hv": "NGỮ" },
+    { "g": "qn", "kana": "ペルシアご", "kanji": "ペルシア語", "vi": "tiếng Ba Tư", "hv": "NGỮ" },
+    { "g": "qn", "kana": "ヒンディーご", "kanji": "ヒンディー語", "vi": "tiếng Hin-đi", "hv": "NGỮ" },
+    { "g": "qn", "kana": "インドネシアご", "kanji": "インドネシア語", "vi": "tiếng In-đô-nê-xi-a", "hv": "NGỮ" },
+    { "g": "qn", "kana": "アラビアご", "kanji": "アラビア語", "vi": "tiếng Ả-rập", "hv": "NGỮ" },
+    { "g": "qn", "kana": "フランスご", "kanji": "フランス語", "vi": "tiếng Pháp", "hv": "NGỮ" },
+    { "g": "qn", "kana": "かんこくご", "kanji": "韓国語", "vi": "tiếng Hàn Quốc", "hv": "HÀN-QUỐC-NGỮ" },
+    { "g": "qn", "kana": "スペインご", "kanji": "スペイン語", "vi": "tiếng Tây Ban Nha", "hv": "NGỮ" },
+    { "g": "qn", "kana": "タイご", "kanji": "タイ語", "vi": "tiếng Thái", "hv": "NGỮ" },
+    {
+      "g": "qn",
+      "kana": "ちゅうごくご",
+      "kanji": "中国語",
+      "vi": "tiếng Trung Quốc",
+      "hv": "TRUNG-QUỐC-NGỮ"
+    },
+    { "g": "qn", "kana": "ドイツご", "kanji": "ドイツ語", "vi": "tiếng Đức", "hv": "NGỮ" },
+    { "g": "qn", "kana": "にほんご", "kanji": "日本語", "vi": "tiếng Nhật", "hv": "NHẬT-BẢN-NGỮ" },
+    { "g": "qn", "kana": "フィリピノご", "kanji": "フィリピノ語", "vi": "tiếng Philipine", "hv": "NGỮ" },
+    { "g": "qn", "kana": "ポルトガルご", "kanji": "ポルトガル語", "vi": "tiếng Bồ Đào Nha", "hv": "NGỮ" },
+    { "g": "qn", "kana": "ベトナムご", "kanji": "ベトナム語", "vi": "tiếng Việt", "hv": "NGỮ" },
+    { "g": "qn", "kana": "マレーシアご", "kanji": "マレーシア語", "vi": "tiếng Mã Lai", "hv": "NGỮ" },
+    { "g": "qn", "kana": "ロシアご", "kanji": "ロシア語", "vi": "tiếng Nga", "hv": "NGỮ" }
   ]
 }

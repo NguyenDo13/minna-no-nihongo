@@ -9,23 +9,36 @@
   "words": [
     { "g": "dt", "kana": "わかります", "kanji": "", "vi": "hiểu, nắm được (I)" },
     { "g": "dt", "kana": "あります", "kanji": "", "vi": "có (sở hữu) (I)" },
-    { "g": "tn", "kana": "すき[な]", "kanji": "好き[な]", "vi": "thích" },
-    { "g": "tn", "kana": "きらい[な]", "kanji": "嫌い[な]", "vi": "ghét, không thích" },
-    { "g": "tn", "kana": "じょうず[な]", "kanji": "上手[な]", "vi": "giỏi, khéo" },
-    { "g": "tn", "kana": "へた[な]", "kanji": "下手[な]", "vi": "kém" },
-    { "g": "kh", "kana": "のみもの", "kanji": "飲み物", "vi": "đồ uống" },
-    { "g": "kh", "kana": "りょうり", "kanji": "料理", "vi": "món ăn, việc nấu ăn (～を します: nấu ăn)" },
+    { "g": "tn", "kana": "すき[な]", "kanji": "好き[な]", "vi": "thích", "hv": "HẢO" },
+    { "g": "tn", "kana": "きらい[な]", "kanji": "嫌い[な]", "vi": "ghét, không thích", "hv": "HIỀM" },
+    { "g": "tn", "kana": "じょうず[な]", "kanji": "上手[な]", "vi": "giỏi, khéo", "hv": "THƯỢNG-THỦ" },
+    { "g": "tn", "kana": "へた[な]", "kanji": "下手[な]", "vi": "kém", "hv": "HẠ-THỦ" },
+    { "g": "kh", "kana": "のみもの", "kanji": "飲み物", "vi": "đồ uống", "hv": "ẨM-VẬT" },
+    {
+      "g": "kh",
+      "kana": "りょうり",
+      "kanji": "料理",
+      "vi": "món ăn, việc nấu ăn (～を します: nấu ăn)",
+      "hv": "LIỆU-LÝ"
+    },
     { "g": "kh", "kana": "スポーツ", "kanji": "", "vi": "thể thao (～を します: chơi thể thao)" },
-    { "g": "kh", "kana": "やきゅう", "kanji": "野球", "vi": "bóng chày (～を します: chơi bóng chày)" },
+    {
+      "g": "kh",
+      "kana": "やきゅう",
+      "kanji": "野球",
+      "vi": "bóng chày (～を します: chơi bóng chày)",
+      "hv": "DÃ-CẦU"
+    },
     { "g": "kh", "kana": "ダンス", "kanji": "", "vi": "nhảy, khiêu vũ (～を します: nhảy, khiêu vũ)" },
     {
       "g": "kh",
       "kana": "りょこう",
       "kanji": "旅行",
-      "vi": "du lịch, chuyến du lịch (～[を] します: đi du lịch)"
+      "vi": "du lịch, chuyến du lịch (～[を] します: đi du lịch)",
+      "hv": "LỮ-HÀNH"
     },
-    { "g": "kh", "kana": "おんがく", "kanji": "音楽", "vi": "âm nhạc" },
-    { "g": "kh", "kana": "うた", "kanji": "歌", "vi": "bài hát" },
+    { "g": "kh", "kana": "おんがく", "kanji": "音楽", "vi": "âm nhạc", "hv": "ÂM-NHẠC" },
+    { "g": "kh", "kana": "うた", "kanji": "歌", "vi": "bài hát", "hv": "CA" },
     { "g": "kh", "kana": "クラシック", "kanji": "", "vi": "nhạc cổ điển" },
     { "g": "kh", "kana": "ジャズ", "kanji": "", "vi": "nhạc jazz" },
     { "g": "kh", "kana": "コンサート", "kanji": "", "vi": "buổi hòa nhạc" },
@@ -34,42 +47,92 @@
       "g": "kh",
       "kana": "かぶき",
       "kanji": "歌舞伎",
-      "vi": "Kabuki (một thể loại ca kịch truyền thống của Nhật)"
+      "vi": "Kabuki (một thể loại ca kịch truyền thống của Nhật)",
+      "hv": "CA-VŨ-KỸ"
     },
-    { "g": "kh", "kana": "え", "kanji": "絵", "vi": "tranh, hội họa" },
-    { "g": "kh", "kana": "じ", "kanji": "字", "vi": "chữ" },
-    { "g": "kh", "kana": "かんじ", "kanji": "漢字", "vi": "chữ Hán" },
+    { "g": "kh", "kana": "え", "kanji": "絵", "vi": "tranh, hội họa", "hv": "HỘI" },
+    { "g": "kh", "kana": "じ", "kanji": "字", "vi": "chữ", "hv": "TỰ" },
+    { "g": "kh", "kana": "かんじ", "kanji": "漢字", "vi": "chữ Hán", "hv": "HÁN-TỰ" },
     { "g": "kh", "kana": "ひらがな", "kanji": "", "vi": "chữ Hiragana" },
     { "g": "kh", "kana": "かたかな", "kanji": "", "vi": "chữ Katakana" },
-    { "g": "kh", "kana": "ローマじ", "kanji": "ローマ字", "vi": "chữ La Mã" },
-    { "g": "kh", "kana": "こまかい おかね", "kanji": "細かい お金", "vi": "tiền lẻ" },
+    { "g": "kh", "kana": "ローマじ", "kanji": "ローマ字", "vi": "chữ La Mã", "hv": "TỰ" },
+    { "g": "kh", "kana": "こまかい おかね", "kanji": "細かい お金", "vi": "tiền lẻ", "hv": "TẾ-KIM" },
     { "g": "kh", "kana": "チケット", "kanji": "", "vi": "vé" },
-    { "g": "kh", "kana": "じかん", "kanji": "時間", "vi": "thời gian" },
-    { "g": "kh", "kana": "ようじ", "kanji": "用事", "vi": "việc bận, công chuyện" },
-    { "g": "kh", "kana": "やくそく", "kanji": "約束", "vi": "cuộc hẹn, lời hứa (～[を] します: hứa, hẹn)" },
+    { "g": "kh", "kana": "じかん", "kanji": "時間", "vi": "thời gian", "hv": "THỜI-GIAN" },
+    { "g": "kh", "kana": "ようじ", "kanji": "用事", "vi": "việc bận, công chuyện", "hv": "DỤNG-SỰ" },
+    {
+      "g": "kh",
+      "kana": "やくそく",
+      "kanji": "約束",
+      "vi": "cuộc hẹn, lời hứa (～[を] します: hứa, hẹn)",
+      "hv": "ƯỚC-THÚC"
+    },
     { "g": "kh", "kana": "アルバイト", "kanji": "", "vi": "việc làm thêm (～を します: làm thêm)" },
-    { "g": "kh", "kana": "ごしゅじん", "kanji": "ご主人", "vi": "chồng (dùng khi nói về chồng người khác)" },
-    { "g": "kh", "kana": "おっと", "kanji": "夫", "vi": "chồng (dùng khi nói về chồng mình)" },
-    { "g": "kh", "kana": "しゅじん", "kanji": "主人", "vi": "chồng (dùng khi nói về chồng mình)" },
-    { "g": "kh", "kana": "おくさん", "kanji": "奥さん", "vi": "vợ (dùng khi nói về vợ người khác)" },
-    { "g": "kh", "kana": "つま", "kanji": "妻", "vi": "vợ (dùng khi nói về vợ mình)" },
-    { "g": "kh", "kana": "かない", "kanji": "家内", "vi": "vợ (dùng khi nói về vợ mình)" },
-    { "g": "kh", "kana": "こども", "kanji": "子ども", "vi": "con cái" },
+    {
+      "g": "kh",
+      "kana": "ごしゅじん",
+      "kanji": "ご主人",
+      "vi": "chồng (dùng khi nói về chồng người khác)",
+      "hv": "CHỦ-NHÂN"
+    },
+    {
+      "g": "kh",
+      "kana": "おっと",
+      "kanji": "夫",
+      "vi": "chồng (dùng khi nói về chồng mình)",
+      "hv": "PHU"
+    },
+    {
+      "g": "kh",
+      "kana": "しゅじん",
+      "kanji": "主人",
+      "vi": "chồng (dùng khi nói về chồng mình)",
+      "hv": "CHỦ-NHÂN"
+    },
+    {
+      "g": "kh",
+      "kana": "おくさん",
+      "kanji": "奥さん",
+      "vi": "vợ (dùng khi nói về vợ người khác)",
+      "hv": "ÁO"
+    },
+    { "g": "kh", "kana": "つま", "kanji": "妻", "vi": "vợ (dùng khi nói về vợ mình)", "hv": "THÊ" },
+    {
+      "g": "kh",
+      "kana": "かない",
+      "kanji": "家内",
+      "vi": "vợ (dùng khi nói về vợ mình)",
+      "hv": "GIA-NỘI"
+    },
+    { "g": "kh", "kana": "こども", "kanji": "子ども", "vi": "con cái", "hv": "TỬ" },
     { "g": "kh", "kana": "よく", "kanji": "", "vi": "tốt, rõ (chỉ mức độ)" },
     { "g": "kh", "kana": "だいたい", "kanji": "", "vi": "đại khái, đại thể" },
     { "g": "kh", "kana": "たくさん", "kanji": "", "vi": "nhiều" },
-    { "g": "kh", "kana": "すこし", "kanji": "少し", "vi": "ít, một ít" },
-    { "g": "kh", "kana": "ぜんぜん", "kanji": "全然", "vi": "hoàn toàn ～ không (dùng với thể phủ định)" },
-    { "g": "kh", "kana": "はやく", "kanji": "早く", "vi": "sớm, nhanh (sách ghi 早く、速く)" },
+    { "g": "kh", "kana": "すこし", "kanji": "少し", "vi": "ít, một ít", "hv": "THIỂU" },
+    {
+      "g": "kh",
+      "kana": "ぜんぜん",
+      "kanji": "全然",
+      "vi": "hoàn toàn ～ không (dùng với thể phủ định)",
+      "hv": "TOÀN-NHIÊN"
+    },
+    { "g": "kh", "kana": "はやく", "kanji": "早く", "vi": "sớm, nhanh (sách ghi 早く、速く)", "hv": "TẢO" },
     { "g": "kh", "kana": "～から", "kanji": "", "vi": "vì ～" },
     { "g": "kh", "kana": "どうして", "kanji": "", "vi": "tại sao" },
-    { "g": "hc", "kana": "かして ください", "kanji": "貸して ください", "vi": "Hãy cho tôi mượn (nó)." },
+    {
+      "g": "hc",
+      "kana": "かして ください",
+      "kanji": "貸して ください",
+      "vi": "Hãy cho tôi mượn (nó).",
+      "hv": "THÁI"
+    },
     { "g": "hc", "kana": "いいですよ", "kanji": "", "vi": "Được chứ./Được ạ." },
     {
       "g": "hc",
       "kana": "ざんねんです[が]",
       "kanji": "残念です[が]",
-      "vi": "Tôi xin lỗi, [nhưng... ]/Đáng tiếc là..."
+      "vi": "Tôi xin lỗi, [nhưng... ]/Đáng tiếc là...",
+      "hv": "TÀN-NIỆM"
     },
     { "g": "hc", "kana": "ああ", "kanji": "", "vi": "Ah/Ôi" },
     {
@@ -89,13 +152,20 @@
       "g": "hc",
       "kana": "また こんど おねがいします",
       "kanji": "また 今度 お願いします",
-      "vi": "Hẹn anh/chị lần sau vậy. (cách từ chối khéo một lời mời mà không muốn làm phật lòng người đưa ra lời mời)"
+      "vi": "Hẹn anh/chị lần sau vậy. (cách từ chối khéo một lời mời mà không muốn làm phật lòng người đưa ra lời mời)",
+      "hv": "KIM-ĐỘ-NGUYỆN"
     },
     { "g": "gn", "kana": "ポップス", "kanji": "", "vi": "nhạc pop" },
     { "g": "gn", "kana": "ロック", "kanji": "", "vi": "nhạc rốc" },
     { "g": "gn", "kana": "ラテン", "kanji": "", "vi": "nhạc châu Mỹ Latin" },
-    { "g": "gn", "kana": "みんよう", "kanji": "民謡", "vi": "dân ca" },
-    { "g": "gn", "kana": "えんか", "kanji": "演歌", "vi": "enka (một thể loại ba-lát của Nhật)" },
+    { "g": "gn", "kana": "みんよう", "kanji": "民謡", "vi": "dân ca", "hv": "DÂN-DAO" },
+    {
+      "g": "gn",
+      "kana": "えんか",
+      "kanji": "演歌",
+      "vi": "enka (một thể loại ba-lát của Nhật)",
+      "hv": "DIỄN-CA"
+    },
     { "g": "gn", "kana": "ミュージカル", "kanji": "", "vi": "Ca kịch" },
     { "g": "gn", "kana": "オペラ", "kanji": "", "vi": "Ô-pê-ra" },
     {
@@ -107,12 +177,12 @@
     { "g": "gn", "kana": "ホラー", "kanji": "", "vi": "phim kinh dị" },
     { "g": "gn", "kana": "アニメ", "kanji": "", "vi": "phim hoạt hình" },
     { "g": "gn", "kana": "ドキュメンタリー", "kanji": "", "vi": "phim tài liệu" },
-    { "g": "gn", "kana": "れんあい", "kanji": "恋愛", "vi": "phim tình yêu" },
+    { "g": "gn", "kana": "れんあい", "kanji": "恋愛", "vi": "phim tình yêu", "hv": "LUYẾN-ÁI" },
     { "g": "gn", "kana": "ミステリー", "kanji": "", "vi": "phim ly kỳ, bí ẩn" },
-    { "g": "gn", "kana": "ぶんげい", "kanji": "文芸", "vi": "phim văn nghệ" },
-    { "g": "gn", "kana": "せんそう", "kanji": "戦争", "vi": "phim chiến tranh" },
+    { "g": "gn", "kana": "ぶんげい", "kanji": "文芸", "vi": "phim văn nghệ", "hv": "VĂN-NGHỆ" },
+    { "g": "gn", "kana": "せんそう", "kanji": "戦争", "vi": "phim chiến tranh", "hv": "CHIẾN-TRANH" },
     { "g": "gn", "kana": "アクション", "kanji": "", "vi": "phim hành động" },
-    { "g": "gn", "kana": "きげき", "kanji": "喜劇", "vi": "phim hài" },
+    { "g": "gn", "kana": "きげき", "kanji": "喜劇", "vi": "phim hài", "hv": "HỶ-KỊCH" },
     {
       "g": "gn",
       "kana": "ソフトボール",
@@ -127,11 +197,11 @@
     { "g": "gn", "kana": "ボウリング", "kanji": "", "vi": "bowling" },
     { "g": "gn", "kana": "スキー", "kanji": "", "vi": "trượt tuyết" },
     { "g": "gn", "kana": "スケート", "kanji": "", "vi": "trượt băng" },
-    { "g": "gn", "kana": "たっきゅう", "kanji": "卓球", "vi": "bóng bàn" },
+    { "g": "gn", "kana": "たっきゅう", "kanji": "卓球", "vi": "bóng bàn", "hv": "TRÁC-CẦU" },
     { "g": "gn", "kana": "ピンポン", "kanji": "", "vi": "bóng bàn (cách nói khác của 卓球)" },
-    { "g": "gn", "kana": "すもう", "kanji": "相撲", "vi": "vật Sumo" },
-    { "g": "gn", "kana": "じゅうどう", "kanji": "柔道", "vi": "võ Judo" },
-    { "g": "gn", "kana": "けんどう", "kanji": "剣道", "vi": "đấu kiếm" },
-    { "g": "gn", "kana": "すいえい", "kanji": "水泳", "vi": "bơi lội" }
+    { "g": "gn", "kana": "すもう", "kanji": "相撲", "vi": "vật Sumo", "hv": "TƯỚNG-PHÁC" },
+    { "g": "gn", "kana": "じゅうどう", "kanji": "柔道", "vi": "võ Judo", "hv": "NHU-ĐẠO" },
+    { "g": "gn", "kana": "けんどう", "kanji": "剣道", "vi": "đấu kiếm", "hv": "KIẾM-ĐẠO" },
+    { "g": "gn", "kana": "すいえい", "kanji": "水泳", "vi": "bơi lội", "hv": "THỦY-VỊNH" }
   ]
 }

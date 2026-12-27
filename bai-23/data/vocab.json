@@ -7,60 +7,140 @@
     "tk": { "name": "Đường sá & giao thông", "hue": 170 }
   },
   "words": [
-    { "g": "dt", "kana": "ききます", "kanji": "聞きます", "vi": "hỏi [giáo viên]: せんせいに ききます (I)" },
-    { "g": "dt", "kana": "まわします", "kanji": "回します", "vi": "vặn (I)" },
-    { "g": "dt", "kana": "ひきます", "kanji": "引きます", "vi": "kéo (I)" },
-    { "g": "dt", "kana": "かえます", "kanji": "変えます", "vi": "đổi (II)" },
-    { "g": "dt", "kana": "さわります", "kanji": "触ります", "vi": "sờ, chạm vào [cửa]: ドアに さわります (I)" },
-    { "g": "dt", "kana": "でます", "kanji": "出ます", "vi": "[tiền thừa] ra, chạy ra: おつりが でます (II)" },
-    { "g": "dt", "kana": "あるきます", "kanji": "歩きます", "vi": "đi bộ (I)" },
-    { "g": "dt", "kana": "わたります", "kanji": "渡ります", "vi": "qua, đi qua [cầu]: はしを わたります (I)" },
-    { "g": "dt", "kana": "まがります", "kanji": "曲がります", "vi": "rẽ, quẹo [phải]: みぎへ まがります (I)" },
-    { "g": "ti", "kana": "さびしい", "kanji": "寂しい", "vi": "buồn, cô đơn" },
-    { "g": "kh", "kana": "[お]ゆ", "kanji": "[お]湯", "vi": "nước nóng" },
-    { "g": "kh", "kana": "おと", "kanji": "音", "vi": "âm thanh" },
+    {
+      "g": "dt",
+      "kana": "ききます",
+      "kanji": "聞きます",
+      "vi": "hỏi [giáo viên]: せんせいに ききます (I)",
+      "hv": "VĂN"
+    },
+    { "g": "dt", "kana": "まわします", "kanji": "回します", "vi": "vặn (I)", "hv": "HỒI" },
+    { "g": "dt", "kana": "ひきます", "kanji": "引きます", "vi": "kéo (I)", "hv": "DẪN" },
+    { "g": "dt", "kana": "かえます", "kanji": "変えます", "vi": "đổi (II)", "hv": "BIẾN" },
+    {
+      "g": "dt",
+      "kana": "さわります",
+      "kanji": "触ります",
+      "vi": "sờ, chạm vào [cửa]: ドアに さわります (I)",
+      "hv": "XÚC"
+    },
+    {
+      "g": "dt",
+      "kana": "でます",
+      "kanji": "出ます",
+      "vi": "[tiền thừa] ra, chạy ra: おつりが でます (II)",
+      "hv": "XUẤT"
+    },
+    { "g": "dt", "kana": "あるきます", "kanji": "歩きます", "vi": "đi bộ (I)", "hv": "BỘ" },
+    {
+      "g": "dt",
+      "kana": "わたります",
+      "kanji": "渡ります",
+      "vi": "qua, đi qua [cầu]: はしを わたります (I)",
+      "hv": "ĐỘ"
+    },
+    {
+      "g": "dt",
+      "kana": "まがります",
+      "kanji": "曲がります",
+      "vi": "rẽ, quẹo [phải]: みぎへ まがります (I)",
+      "hv": "KHÚC"
+    },
+    { "g": "ti", "kana": "さびしい", "kanji": "寂しい", "vi": "buồn, cô đơn", "hv": "TỊCH" },
+    { "g": "kh", "kana": "[お]ゆ", "kanji": "[お]湯", "vi": "nước nóng", "hv": "THANG" },
+    { "g": "kh", "kana": "おと", "kanji": "音", "vi": "âm thanh", "hv": "ÂM" },
     { "g": "kh", "kana": "サイズ", "kanji": "", "vi": "cỡ, kích cỡ" },
-    { "g": "kh", "kana": "こしょう", "kanji": "故障", "vi": "(sự) hỏng, hỏng hóc (～します: bị hỏng)" },
-    { "g": "kh", "kana": "みち", "kanji": "道", "vi": "đường, đường sá" },
-    { "g": "kh", "kana": "こうさてん", "kanji": "交差点", "vi": "ngã tư" },
-    { "g": "kh", "kana": "しんごう", "kanji": "信号", "vi": "đèn tín hiệu" },
-    { "g": "kh", "kana": "かど", "kanji": "角", "vi": "góc" },
-    { "g": "kh", "kana": "はし", "kanji": "橋", "vi": "cầu" },
-    { "g": "kh", "kana": "ちゅうしゃじょう", "kanji": "駐車場", "vi": "bãi đỗ xe" },
-    { "g": "kh", "kana": "たてもの", "kanji": "建物", "vi": "toà nhà" },
-    { "g": "kh", "kana": "なんかいも", "kanji": "何回も", "vi": "nhiều lần" },
-    { "g": "kh", "kana": "～め", "kanji": "～目", "vi": "thứ ～, số ～ (biểu thị thứ tự)" },
-    { "g": "dd", "kana": "しょうとくたいし", "kanji": "聖徳太子", "vi": "Thái tử Shotoku (574-622)" },
+    {
+      "g": "kh",
+      "kana": "こしょう",
+      "kanji": "故障",
+      "vi": "(sự) hỏng, hỏng hóc (～します: bị hỏng)",
+      "hv": "CỐ-CHƯỚNG"
+    },
+    { "g": "kh", "kana": "みち", "kanji": "道", "vi": "đường, đường sá", "hv": "ĐẠO" },
+    { "g": "kh", "kana": "こうさてん", "kanji": "交差点", "vi": "ngã tư", "hv": "GIAO-SAI-ĐIỂM" },
+    { "g": "kh", "kana": "しんごう", "kanji": "信号", "vi": "đèn tín hiệu", "hv": "TÍN-HIỆU" },
+    { "g": "kh", "kana": "かど", "kanji": "角", "vi": "góc", "hv": "GIÁC" },
+    { "g": "kh", "kana": "はし", "kanji": "橋", "vi": "cầu", "hv": "KIỀU" },
+    { "g": "kh", "kana": "ちゅうしゃじょう", "kanji": "駐車場", "vi": "bãi đỗ xe", "hv": "TRÚ-XA-TRƯỜNG" },
+    { "g": "kh", "kana": "たてもの", "kanji": "建物", "vi": "toà nhà", "hv": "KIẾN-VẬT" },
+    { "g": "kh", "kana": "なんかいも", "kanji": "何回も", "vi": "nhiều lần", "hv": "HÀ-HỒI" },
+    { "g": "kh", "kana": "～め", "kanji": "～目", "vi": "thứ ～, số ～ (biểu thị thứ tự)", "hv": "MỤC" },
+    {
+      "g": "dd",
+      "kana": "しょうとくたいし",
+      "kanji": "聖徳太子",
+      "vi": "Thái tử Shotoku (574-622)",
+      "hv": "THÁNH-ĐỨC-THÁI-TỬ"
+    },
     {
       "g": "dd",
       "kana": "ほうりゅうじ",
       "kanji": "法隆寺",
-      "vi": "Chùa Horyuji, một ngôi chùa ở Nara do Hoàng tử Shotoku xây vào đầu thế kỷ 7"
+      "vi": "Chùa Horyuji, một ngôi chùa ở Nara do Hoàng tử Shotoku xây vào đầu thế kỷ 7",
+      "hv": "PHÁP-LONG-TỰ"
     },
-    { "g": "dd", "kana": "げんきちゃ", "kanji": "元気茶", "vi": "tên trà giả định" },
-    { "g": "dd", "kana": "ほんだえき", "kanji": "本田駅", "vi": "tên ga giả định" },
-    { "g": "dd", "kana": "としょかんまえ", "kanji": "図書館前", "vi": "tên điểm dừng xe buýt giả định" },
-    { "g": "tk", "kana": "ほどう", "kanji": "歩道", "vi": "① đường cho người đi bộ" },
-    { "g": "tk", "kana": "しゃどう", "kanji": "車道", "vi": "② đường cho xe ô-tô" },
-    { "g": "tk", "kana": "こうそくどうろ", "kanji": "高速道路", "vi": "③ đường cao tốc" },
-    { "g": "tk", "kana": "とおり", "kanji": "通り", "vi": "④ đường, phố" },
-    { "g": "tk", "kana": "こうさてん[đường sá]", "kanji": "交差点", "vi": "⑤ ngã tư" },
+    { "g": "dd", "kana": "げんきちゃ", "kanji": "元気茶", "vi": "tên trà giả định", "hv": "NGUYÊN-KHÍ-TRÀ" },
+    { "g": "dd", "kana": "ほんだえき", "kanji": "本田駅", "vi": "tên ga giả định", "hv": "BẢN-ĐIỀN-DỊCH" },
+    {
+      "g": "dd",
+      "kana": "としょかんまえ",
+      "kanji": "図書館前",
+      "vi": "tên điểm dừng xe buýt giả định",
+      "hv": "ĐỒ-THƯ-QUÁN-TIỀN"
+    },
+    { "g": "tk", "kana": "ほどう", "kanji": "歩道", "vi": "① đường cho người đi bộ", "hv": "BỘ-ĐẠO" },
+    { "g": "tk", "kana": "しゃどう", "kanji": "車道", "vi": "② đường cho xe ô-tô", "hv": "XA-ĐẠO" },
+    {
+      "g": "tk",
+      "kana": "こうそくどうろ",
+      "kanji": "高速道路",
+      "vi": "③ đường cao tốc",
+      "hv": "CAO-TỐC-ĐẠO-LỘ"
+    },
+    { "g": "tk", "kana": "とおり", "kanji": "通り", "vi": "④ đường, phố", "hv": "THÔNG" },
+    {
+      "g": "tk",
+      "kana": "こうさてん[đường sá]",
+      "kanji": "交差点",
+      "vi": "⑤ ngã tư",
+      "hv": "GIAO-SAI-ĐIỂM"
+    },
     {
       "g": "tk",
       "kana": "おうだんほどう",
       "kanji": "横断歩道",
-      "vi": "⑥ phần đường cho người đi bộ qua đường"
+      "vi": "⑥ phần đường cho người đi bộ qua đường",
+      "hv": "HOÀNH-ĐOẠN-BỘ-ĐẠO"
     },
-    { "g": "tk", "kana": "ほどうきょう", "kanji": "歩道橋", "vi": "⑦ cầu vượt cho người đi bộ" },
-    { "g": "tk", "kana": "かど[đường sá]", "kanji": "角", "vi": "⑧ góc" },
-    { "g": "tk", "kana": "しんごう[đường sá]", "kanji": "信号", "vi": "⑨ đèn tín hiệu" },
-    { "g": "tk", "kana": "さか", "kanji": "坂", "vi": "⑩ dốc" },
-    { "g": "tk", "kana": "ふみきり", "kanji": "踏切", "vi": "⑪ chắn tàu" },
+    {
+      "g": "tk",
+      "kana": "ほどうきょう",
+      "kanji": "歩道橋",
+      "vi": "⑦ cầu vượt cho người đi bộ",
+      "hv": "BỘ-ĐẠO-KIỀU"
+    },
+    { "g": "tk", "kana": "かど[đường sá]", "kanji": "角", "vi": "⑧ góc", "hv": "GIÁC" },
+    { "g": "tk", "kana": "しんごう[đường sá]", "kanji": "信号", "vi": "⑨ đèn tín hiệu", "hv": "TÍN-HIỆU" },
+    { "g": "tk", "kana": "さか", "kanji": "坂", "vi": "⑩ dốc", "hv": "PHẢN" },
+    { "g": "tk", "kana": "ふみきり", "kanji": "踏切", "vi": "⑪ chắn tàu", "hv": "ĐẠP-THIẾT" },
     { "g": "tk", "kana": "ガソリンスタンド", "kanji": "", "vi": "⑫ trạm xăng, cây xăng" },
-    { "g": "tk", "kana": "とまれ", "kanji": "止まれ", "vi": "dừng lại" },
-    { "g": "tk", "kana": "しんにゅうきんし", "kanji": "進入禁止", "vi": "cấm đi vào" },
-    { "g": "tk", "kana": "いっぽうつうこう", "kanji": "一方通行", "vi": "đường một chiều" },
-    { "g": "tk", "kana": "ちゅうしゃきんし", "kanji": "駐車禁止", "vi": "cấm đỗ xe" },
-    { "g": "tk", "kana": "うせつきんし", "kanji": "右折禁止", "vi": "cấm rẽ phải" }
+    { "g": "tk", "kana": "とまれ", "kanji": "止まれ", "vi": "dừng lại", "hv": "CHỈ" },
+    {
+      "g": "tk",
+      "kana": "しんにゅうきんし",
+      "kanji": "進入禁止",
+      "vi": "cấm đi vào",
+      "hv": "TIẾN-NHẬP-CẤM-CHỈ"
+    },
+    {
+      "g": "tk",
+      "kana": "いっぽうつうこう",
+      "kanji": "一方通行",
+      "vi": "đường một chiều",
+      "hv": "NHẤT-PHƯƠNG-THÔNG-HÀNH"
+    },
+    { "g": "tk", "kana": "ちゅうしゃきんし", "kanji": "駐車禁止", "vi": "cấm đỗ xe", "hv": "TRÚ-XA-CẤM-CHỈ" },
+    { "g": "tk", "kana": "うせつきんし", "kanji": "右折禁止", "vi": "cấm rẽ phải", "hv": "HỮU-CHIẾT-CẤM-CHỈ" }
   ]
 }

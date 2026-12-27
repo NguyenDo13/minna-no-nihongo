@@ -7,89 +7,142 @@
   },
   "words": [
     { "g": "dt", "kana": "くれます", "kanji": "", "vi": "cho, tặng (tôi) (II)" },
-    { "g": "dt", "kana": "なおします", "kanji": "直します", "vi": "chữa, sửa (I)" },
-    { "g": "dt", "kana": "つれて いきます", "kanji": "連れて 行きます", "vi": "dẫn (một ai đó) đi (I)" },
-    { "g": "dt", "kana": "つれて きます", "kanji": "連れて 来ます", "vi": "dẫn (một ai đó) đến (III)" },
-    { "g": "dt", "kana": "おくります", "kanji": "送ります", "vi": "tiễn [một ai đó]: ひとを おくります (I)" },
-    { "g": "dt", "kana": "しょうかいします", "kanji": "紹介します", "vi": "giới thiệu (III)" },
+    { "g": "dt", "kana": "なおします", "kanji": "直します", "vi": "chữa, sửa (I)", "hv": "TRỰC" },
+    {
+      "g": "dt",
+      "kana": "つれて いきます",
+      "kanji": "連れて 行きます",
+      "vi": "dẫn (một ai đó) đi (I)",
+      "hv": "LIÊN-HÀNH"
+    },
+    {
+      "g": "dt",
+      "kana": "つれて きます",
+      "kanji": "連れて 来ます",
+      "vi": "dẫn (một ai đó) đến (III)",
+      "hv": "LIÊN-LAI"
+    },
+    {
+      "g": "dt",
+      "kana": "おくります",
+      "kanji": "送ります",
+      "vi": "tiễn [một ai đó]: ひとを おくります (I)",
+      "hv": "TỐNG"
+    },
+    {
+      "g": "dt",
+      "kana": "しょうかいします",
+      "kanji": "紹介します",
+      "vi": "giới thiệu (III)",
+      "hv": "THIỆU-GIỚI"
+    },
     {
       "g": "dt",
       "kana": "あんないします",
       "kanji": "案内します",
-      "vi": "hướng dẫn, giới thiệu, dẫn đường (III)"
+      "vi": "hướng dẫn, giới thiệu, dẫn đường (III)",
+      "hv": "ÁN-NỘI"
     },
-    { "g": "dt", "kana": "せつめいします", "kanji": "説明します", "vi": "giải thích, trình bày (III)" },
+    {
+      "g": "dt",
+      "kana": "せつめいします",
+      "kanji": "説明します",
+      "vi": "giải thích, trình bày (III)",
+      "hv": "THUYẾT-MINH"
+    },
     { "g": "kh", "kana": "おじいさん", "kanji": "", "vi": "ông nội, ông ngoại, ông (cụ/lão)" },
     { "g": "kh", "kana": "おじいちゃん", "kanji": "", "vi": "ông nội, ông ngoại, ông (cụ/lão)" },
     { "g": "kh", "kana": "おばあさん", "kanji": "", "vi": "bà nội, bà ngoại, bà (cụ/lão)" },
     { "g": "kh", "kana": "おばあちゃん", "kanji": "", "vi": "bà nội, bà ngoại, bà (cụ/lão)" },
-    { "g": "kh", "kana": "じゅんび", "kanji": "準備", "vi": "sự chuẩn bị (～[を] します: chuẩn bị)" },
-    { "g": "kh", "kana": "ひっこし", "kanji": "引っ越し", "vi": "sự chuyển nhà (～[を] します: chuyển nhà)" },
-    { "g": "kh", "kana": "[お]かし", "kanji": "[お]菓子", "vi": "bánh kẹo" },
+    {
+      "g": "kh",
+      "kana": "じゅんび",
+      "kanji": "準備",
+      "vi": "sự chuẩn bị (～[を] します: chuẩn bị)",
+      "hv": "CHUẨN-BỊ"
+    },
+    {
+      "g": "kh",
+      "kana": "ひっこし",
+      "kanji": "引っ越し",
+      "vi": "sự chuyển nhà (～[を] します: chuyển nhà)",
+      "hv": "DẪN-VIỆT"
+    },
+    { "g": "kh", "kana": "[お]かし", "kanji": "[お]菓子", "vi": "bánh kẹo", "hv": "QUẢ-TỬ" },
     { "g": "kh", "kana": "ホームステイ", "kanji": "", "vi": "homestay" },
-    { "g": "kh", "kana": "ぜんぶ", "kanji": "全部", "vi": "toàn bộ, tất cả" },
-    { "g": "kh", "kana": "じぶんで", "kanji": "自分で", "vi": "tự (mình)" },
+    { "g": "kh", "kana": "ぜんぶ", "kanji": "全部", "vi": "toàn bộ, tất cả", "hv": "TOÀN-BỘ" },
+    { "g": "kh", "kana": "じぶんで", "kanji": "自分で", "vi": "tự (mình)", "hv": "TỰ-PHÂN" },
     { "g": "kh", "kana": "ほかに", "kanji": "", "vi": "ngoài ra, bên cạnh đó" },
-    { "g": "dd", "kana": "ははのひ", "kanji": "母の日", "vi": "Ngày của Mẹ" },
+    { "g": "dd", "kana": "ははのひ", "kanji": "母の日", "vi": "Ngày của Mẹ", "hv": "MẪU-NHẬT" },
     {
       "g": "tk",
       "kana": "おとしだま",
       "kanji": "お年玉",
-      "vi": "tiền mừng tuổi, tiền bố mẹ hoặc họ hàng tặng cho trẻ con trong ngày Tết"
+      "vi": "tiền mừng tuổi, tiền bố mẹ hoặc họ hàng tặng cho trẻ con trong ngày Tết",
+      "hv": "NIÊN-NGỌC"
     },
     {
       "g": "tk",
       "kana": "にゅうがくいわい",
       "kanji": "入学祝い",
-      "vi": "tặng cho người vào học cấp mới, thường là tiền, văn phòng phẩm hoặc sách"
+      "vi": "tặng cho người vào học cấp mới, thường là tiền, văn phòng phẩm hoặc sách",
+      "hv": "NHẬP-HỌC-CHÚC"
     },
     {
       "g": "tk",
       "kana": "そつぎょういわい",
       "kanji": "卒業祝い",
-      "vi": "tặng cho người tốt nghiệp, thường là tiền, văn phòng phẩm hoặc sách"
+      "vi": "tặng cho người tốt nghiệp, thường là tiền, văn phòng phẩm hoặc sách",
+      "hv": "TỐT-NGHIỆP-CHÚC"
     },
     {
       "g": "tk",
       "kana": "けっこんいわい",
       "kanji": "結婚祝い",
-      "vi": "tặng cho người lập gia đình, thường là tiền hoặc đồ vật dùng trong nhà"
+      "vi": "tặng cho người lập gia đình, thường là tiền hoặc đồ vật dùng trong nhà",
+      "hv": "KẾT-HÔN-CHÚC"
     },
     {
       "g": "tk",
       "kana": "しゅっさんいわい",
       "kanji": "出産祝い",
-      "vi": "tặng cho người mới sinh con, thường là quần áo trẻ con, đồ chơi"
+      "vi": "tặng cho người mới sinh con, thường là quần áo trẻ con, đồ chơi",
+      "hv": "XUẤT-SẢN-CHÚC"
     },
     {
       "g": "tk",
       "kana": "おちゅうげん",
       "kanji": "お中元",
-      "vi": "[tháng 7 hoặc tháng 8] tặng cho những người hàng ngày đã giúp đỡ mình như bác sĩ, thầy cô giáo, cấp trên, thường là đồ ăn"
+      "vi": "[tháng 7 hoặc tháng 8] tặng cho những người hàng ngày đã giúp đỡ mình như bác sĩ, thầy cô giáo, cấp trên, thường là đồ ăn",
+      "hv": "TRUNG-NGUYÊN"
     },
     {
       "g": "tk",
       "kana": "おせいぼ",
       "kanji": "お歳暮",
-      "vi": "[tháng 12] tặng cho những người hàng ngày đã giúp đỡ mình như bác sĩ, thầy cô giáo, cấp trên, thường là đồ ăn"
+      "vi": "[tháng 12] tặng cho những người hàng ngày đã giúp đỡ mình như bác sĩ, thầy cô giáo, cấp trên, thường là đồ ăn",
+      "hv": "TUẾ-MỘ"
     },
     {
       "g": "tk",
       "kana": "おこうでん",
       "kanji": "お香典",
-      "vi": "tiền cúng điếu cho gia đình có người qua đời"
+      "vi": "tiền cúng điếu cho gia đình có người qua đời",
+      "hv": "HƯƠNG-ĐIỂN"
     },
     {
       "g": "tk",
       "kana": "おみまい",
       "kanji": "お見舞い",
-      "vi": "tặng cho người bị bệnh, thường là hoa hoặc hoa quả"
+      "vi": "tặng cho người bị bệnh, thường là hoa hoặc hoa quả",
+      "hv": "KIẾN-VŨ"
     },
     {
       "g": "tk",
       "kana": "のしぶくろ",
       "kanji": "熨斗袋",
-      "vi": "một kiểu phong bì đặc biệt để đựng tiền khi tặng cho người khác"
+      "vi": "một kiểu phong bì đặc biệt để đựng tiền khi tặng cho người khác",
+      "hv": "UẤT-ĐẤU-ĐẠI"
     }
   ]
 }
