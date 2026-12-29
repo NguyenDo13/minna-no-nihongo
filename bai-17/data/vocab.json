@@ -8,17 +8,25 @@
     "tk": { "name": "Triệu chứng & bệnh", "hue": 170 }
   },
   "words": [
-    { "g": "dt", "kana": "おぼえます", "kanji": "覚えます", "vi": "nhớ (II)", "hv": "GIÁC" },
-    { "g": "dt", "kana": "わすれます", "kanji": "忘れます", "vi": "quên (II)", "hv": "VONG" },
-    { "g": "dt", "kana": "なくします", "kanji": "", "vi": "làm mất, đánh mất (I)" },
-    { "g": "dt", "kana": "はらいます", "kanji": "払います", "vi": "trả tiền (I)", "hv": "PHẤT" },
-    { "g": "dt", "kana": "かえします", "kanji": "返します", "vi": "trả lại (I)", "hv": "PHẢN" },
-    { "g": "dt", "kana": "でかけます", "kanji": "出かけます", "vi": "ra ngoài (II)", "hv": "XUẤT" },
+    { "g": "dt", "kana": "おぼえます", "kanji": "覚えます", "vi": "nhớ (II)", "tr": "vt", "hv": "GIÁC" },
+    { "g": "dt", "kana": "わすれます", "kanji": "忘れます", "vi": "quên (II)", "tr": "vt", "hv": "VONG" },
+    { "g": "dt", "kana": "なくします", "kanji": "", "vi": "làm mất, đánh mất (I)", "tr": "vt" },
+    { "g": "dt", "kana": "はらいます", "kanji": "払います", "vi": "trả tiền (I)", "tr": "vt", "hv": "PHẤT" },
+    { "g": "dt", "kana": "かえします", "kanji": "返します", "vi": "trả lại (I)", "tr": "vt", "hv": "PHẢN" },
+    {
+      "g": "dt",
+      "kana": "でかけます",
+      "kanji": "出かけます",
+      "vi": "ra ngoài (II)",
+      "tr": "vi",
+      "hv": "XUẤT"
+    },
     {
       "g": "dt",
       "kana": "ぬぎます",
       "kanji": "脱ぎます",
       "vi": "cởi (quần áo, giày, v.v.) (I)",
+      "tr": "vt",
       "hv": "THOÁT"
     },
     {
@@ -26,15 +34,31 @@
       "kana": "もって いきます",
       "kanji": "持って 行きます",
       "vi": "mang đi, mang theo (I)",
+      "tr": "vi",
       "hv": "TRÌ-HÀNH"
     },
-    { "g": "dt", "kana": "もって きます", "kanji": "持って 来ます", "vi": "mang đến (III)", "hv": "TRÌ-LAI" },
-    { "g": "dt", "kana": "しんぱいします", "kanji": "心配します", "vi": "lo lắng (III)", "hv": "TÂM-PHỐI" },
+    {
+      "g": "dt",
+      "kana": "もって きます",
+      "kanji": "持って 来ます",
+      "vi": "mang đến (III)",
+      "tr": "vi",
+      "hv": "TRÌ-LAI"
+    },
+    {
+      "g": "dt",
+      "kana": "しんぱいします",
+      "kanji": "心配します",
+      "vi": "lo lắng (III)",
+      "tr": "vt",
+      "hv": "TÂM-PHỐI"
+    },
     {
       "g": "dt",
       "kana": "ざんぎょうします",
       "kanji": "残業します",
       "vi": "làm thêm giờ (III)",
+      "tr": "vi",
       "hv": "TÀN-NGHIỆP"
     },
     {
@@ -42,10 +66,25 @@
       "kana": "しゅっちょうします",
       "kanji": "出張します",
       "vi": "đi công tác (III)",
+      "tr": "vi",
       "hv": "XUẤT-TRƯƠNG"
     },
-    { "g": "dt", "kana": "のみます", "kanji": "飲みます", "vi": "uống [thuốc]: くすりを のみます (I)", "hv": "ẨM" },
-    { "g": "dt", "kana": "はいります", "kanji": "入ります", "vi": "tắm bồn: おふろに はいります (I)", "hv": "NHẬP" },
+    {
+      "g": "dt",
+      "kana": "のみます",
+      "kanji": "飲みます",
+      "vi": "uống [thuốc]: くすりを のみます (I)",
+      "tr": "vt",
+      "hv": "ẨM"
+    },
+    {
+      "g": "dt",
+      "kana": "はいります",
+      "kanji": "入ります",
+      "vi": "tắm bồn: おふろに はいります (I)",
+      "tr": "vi",
+      "hv": "NHẬP"
+    },
     {
       "g": "tn",
       "kana": "たいせつ[な]",

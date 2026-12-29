@@ -13,6 +13,7 @@
       "kana": "みます",
       "kanji": "見ます、診ます",
       "vi": "kiểm tra, khám bệnh (II)",
+      "tr": "vt",
       "hv": "KIẾN, CHẨN"
     },
     {
@@ -20,6 +21,7 @@
       "kana": "さがします",
       "kanji": "探します、捜します",
       "vi": "tìm, tìm kiếm (I)",
+      "tr": "vt",
       "hv": "THÁM, SƯU"
     },
     {
@@ -27,6 +29,7 @@
       "kana": "おくれます",
       "kanji": "遅れます",
       "vi": "chậm, muộn [giờ]: じかんに おくれます (II)",
+      "tr": "vi",
       "hv": "TRÌ"
     },
     {
@@ -34,20 +37,43 @@
       "kana": "まに あいます",
       "kanji": "間に 合います",
       "vi": "kịp [giờ]: じかんに まに あいます (I)",
+      "tr": "vi",
       "hv": "GIAN-HỢP"
     },
-    { "g": "dt", "kana": "やります", "kanji": "", "vi": "làm (I)" },
-    { "g": "dt", "kana": "ひろいます", "kanji": "拾います", "vi": "nhặt, lượm (I)", "hv": "THẬP" },
-    { "g": "dt", "kana": "れんらくします", "kanji": "連絡します", "vi": "liên lạc (III)", "hv": "LIÊN-LẠC" },
+    { "g": "dt", "kana": "やります", "kanji": "", "vi": "làm (I)", "tr": "vt" },
+    {
+      "g": "dt",
+      "kana": "ひろいます",
+      "kanji": "拾います",
+      "vi": "nhặt, lượm (I)",
+      "tr": "vt",
+      "hv": "THẬP"
+    },
+    {
+      "g": "dt",
+      "kana": "れんらくします",
+      "kanji": "連絡します",
+      "vi": "liên lạc (III)",
+      "tr": "vt",
+      "hv": "LIÊN-LẠC"
+    },
     {
       "g": "dt",
       "kana": "かたづきます",
       "kanji": "片づきます",
       "vi": "được dọn dẹp ngăn nắp, gọn gàng [đồ đạc ~]: にもつが かたづきます (I)",
+      "tr": "vi",
       "hv": "PHIẾN"
     },
-    { "g": "dt", "kana": "だします", "kanji": "出します", "vi": "đổ, để [rác]: ごみを だします (I)", "hv": "XUẤT" },
-    { "g": "dt", "kana": "ちがいます", "kanji": "違います", "vi": "khác (I)", "hv": "VI" },
+    {
+      "g": "dt",
+      "kana": "だします",
+      "kanji": "出します",
+      "vi": "đổ, để [rác]: ごみを だします (I)",
+      "tr": "vt",
+      "hv": "XUẤT"
+    },
+    { "g": "dt", "kana": "ちがいます", "kanji": "違います", "vi": "khác (I)", "tr": "vi", "hv": "VI" },
     {
       "g": "kh",
       "kana": "きぶんが いい",
@@ -171,6 +197,7 @@
       "kana": "しょうかいします",
       "kanji": "紹介します",
       "vi": "giới thiệu (III)",
+      "tr": "vt",
       "hv": "THIỆU-GIỚI"
     },
     { "g": "kn", "kana": "みせ", "kanji": "店", "vi": "cửa hàng, quán", "hv": "ĐIẾM" },
@@ -211,8 +238,22 @@
       "vi": "văn phòng bất động sản",
       "hv": "BẤT-ĐỘNG-SẢN-ỐC"
     },
-    { "g": "kn", "kana": "へんこうします", "kanji": "変更します", "vi": "thay đổi (III)", "hv": "BIẾN-CANH" },
-    { "g": "kn", "kana": "えんきします", "kanji": "延期します", "vi": "hoãn, lùi sang (III)", "hv": "DIÊN-KỲ" },
+    {
+      "g": "kn",
+      "kana": "へんこうします",
+      "kanji": "変更します",
+      "vi": "thay đổi (III)",
+      "tr": "vt",
+      "hv": "BIẾN-CANH"
+    },
+    {
+      "g": "kn",
+      "kana": "えんきします",
+      "kanji": "延期します",
+      "vi": "hoãn, lùi sang (III)",
+      "tr": "vt",
+      "hv": "DIÊN-KỲ"
+    },
     {
       "g": "kn",
       "kana": "ちょうしが わるい",

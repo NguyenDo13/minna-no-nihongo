@@ -14,6 +14,7 @@
       "kana": "のぼります",
       "kanji": "登ります",
       "vi": "leo (núi), lên (I): còn viết 上ります",
+      "tr": "vi",
       "hv": "ĐĂNG"
     },
     {
@@ -21,6 +22,7 @@
       "kana": "とまります",
       "kanji": "泊まります",
       "vi": "trọ [ở khách sạn]: ホテルに とまります (I)",
+      "tr": "vi",
       "hv": "BẠC"
     },
     {
@@ -28,6 +30,7 @@
       "kana": "そうじします",
       "kanji": "掃除します",
       "vi": "dọn vệ sinh (căn phòng) (III)",
+      "tr": "vt",
       "hv": "TẢO-TRỪ"
     },
     {
@@ -35,9 +38,10 @@
       "kana": "せんたくします",
       "kanji": "洗濯します",
       "vi": "giặt (áo quần) (III)",
+      "tr": "vt",
       "hv": "TẨY-TRẠC"
     },
-    { "g": "dt", "kana": "なります", "kanji": "", "vi": "trở thành, trở nên (I)" },
+    { "g": "dt", "kana": "なります", "kanji": "", "vi": "trở thành, trở nên (I)", "tr": "vi" },
     { "g": "ti", "kana": "ねむい", "kanji": "眠い", "vi": "buồn ngủ", "hv": "MIÊN" },
     { "g": "ti", "kana": "つよい", "kanji": "強い", "vi": "mạnh", "hv": "CƯỜNG" },
     { "g": "ti", "kana": "よわい", "kanji": "弱い", "vi": "yếu", "hv": "NHƯỢC" },

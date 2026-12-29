@@ -12,27 +12,44 @@
       "kana": "みがきます",
       "kanji": "磨きます",
       "vi": "đánh [răng], đánh (giày): はを みがきます (I)",
+      "tr": "vt",
       "hv": "MA"
     },
-    { "g": "dt", "kana": "くみたてます", "kanji": "組み立てます", "vi": "lắp ráp (II)", "hv": "TỔ-LẬP" },
-    { "g": "dt", "kana": "おります", "kanji": "折ります", "vi": "gập, bẻ (I)", "hv": "CHIẾT" },
+    {
+      "g": "dt",
+      "kana": "くみたてます",
+      "kanji": "組み立てます",
+      "vi": "lắp ráp (II)",
+      "tr": "vt",
+      "hv": "TỔ-LẬP"
+    },
+    { "g": "dt", "kana": "おります", "kanji": "折ります", "vi": "gập, bẻ (I)", "tr": "vi", "hv": "CHIẾT" },
     {
       "g": "dt",
       "kana": "きが つきます",
       "kanji": "気が つきます",
       "vi": "để ý đến, chú ý đến [đồ để quên]: わすれものに きが つきます (I)",
+      "tr": "vi",
       "hv": "KHÍ"
     },
-    { "g": "dt", "kana": "つけます", "kanji": "", "vi": "chấm [xì dầu]: しょうゆを つけます (II)" },
+    { "g": "dt", "kana": "つけます", "kanji": "", "vi": "chấm [xì dầu]: しょうゆを つけます (II)", "tr": "vt" },
     {
       "g": "dt",
       "kana": "みつかります",
       "kanji": "見つかります",
       "vi": "tìm thấy [chìa khóa]: かぎが みつかります (I)",
+      "tr": "vi",
       "hv": "KIẾN"
     },
-    { "g": "dt", "kana": "しつもんします", "kanji": "質問します", "vi": "hỏi (III)", "hv": "CHẤT-VẤN" },
-    { "g": "dt", "kana": "さします", "kanji": "", "vi": "che [ô]: かさを さします (I)" },
+    {
+      "g": "dt",
+      "kana": "しつもんします",
+      "kanji": "質問します",
+      "vi": "hỏi (III)",
+      "tr": "vt,vi",
+      "hv": "CHẤT-VẤN"
+    },
+    { "g": "dt", "kana": "さします", "kanji": "", "vi": "che [ô]: かさを さします (I)", "tr": "vt" },
     { "g": "kh", "kana": "スポーツクラブ", "kanji": "", "vi": "câu lạc bộ thể thao" },
     { "g": "kh", "kana": "[お]しろ", "kanji": "[お]城", "vi": "thành", "hv": "THÀNH" },
     { "g": "kh", "kana": "せつめいしょ", "kanji": "説明書", "vi": "sách hướng dẫn", "hv": "THUYẾT-MINH-THƯ" },
@@ -88,10 +105,11 @@
       "kana": "おちゃを たてます",
       "kanji": "お茶を たてます",
       "vi": "đánh trà (trong trà đạo) (II)",
+      "tr": "vt",
       "hv": "TRÀ"
     },
     { "g": "hc", "kana": "さきに", "kanji": "先に", "vi": "trước", "hv": "TIÊN" },
-    { "g": "hc", "kana": "のせます", "kanji": "載せます", "vi": "để lên (II)", "hv": "TẢI" },
+    { "g": "hc", "kana": "のせます", "kanji": "載せます", "vi": "để lên (II)", "tr": "vt", "hv": "TẢI" },
     { "g": "hc", "kana": "これで いいですか。", "kanji": "", "vi": "Như thế này có được không?" },
     { "g": "hc", "kana": "いかがですか。", "kanji": "", "vi": "Như thế nào ạ?" },
     { "g": "hc", "kana": "にがい", "kanji": "苦い", "vi": "đắng", "hv": "KHỔ" },
@@ -124,10 +142,17 @@
     },
     { "g": "dh", "kana": "なべ", "kanji": "", "vi": "nồi" },
     { "g": "dh", "kana": "ひ", "kanji": "火", "vi": "lửa", "hv": "HỎA" },
-    { "g": "dh", "kana": "ひに かけます", "kanji": "火に かけます", "vi": "bắc lên bếp (II)", "hv": "HỎA" },
-    { "g": "dh", "kana": "にます", "kanji": "煮ます", "vi": "nấu (II)", "hv": "CHỬ" },
-    { "g": "dh", "kana": "にえます", "kanji": "煮えます", "vi": "chín (II)", "hv": "CHỬ" },
+    {
+      "g": "dh",
+      "kana": "ひに かけます",
+      "kanji": "火に かけます",
+      "vi": "bắc lên bếp (II)",
+      "tr": "vt,vi",
+      "hv": "HỎA"
+    },
+    { "g": "dh", "kana": "にます", "kanji": "煮ます", "vi": "nấu (II)", "tr": "vt", "hv": "CHỬ" },
+    { "g": "dh", "kana": "にえます", "kanji": "煮えます", "vi": "chín (II)", "tr": "vi", "hv": "CHỬ" },
     { "g": "dh", "kana": "どんぶり", "kanji": "", "vi": "bát tô lớn" },
-    { "g": "dh", "kana": "たちます", "kanji": "", "vi": "trôi qua (thời gian) (I)" }
+    { "g": "dh", "kana": "たちます", "kanji": "", "vi": "trôi qua (thời gian) (I)", "tr": "vt,vi" }
   ]
 }

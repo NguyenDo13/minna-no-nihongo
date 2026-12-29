@@ -7,19 +7,55 @@
     "dh": { "name": "Đọc hiểu", "hue": 25 }
   },
   "words": [
-    { "g": "dt", "kana": "かぞえます", "kanji": "数えます", "vi": "đếm (II)", "hv": "SỐ" },
-    { "g": "dt", "kana": "はかります", "kanji": "測ります、量ります", "vi": "đo, cân (I)", "hv": "TRẮC, LƯỢNG" },
-    { "g": "dt", "kana": "たしかめます", "kanji": "確かめます", "vi": "xác nhận (II)", "hv": "XÁC" },
-    { "g": "dt", "kana": "あいます", "kanji": "合います", "vi": "vừa [cỡ ~]: サイズが あいます (I)", "hv": "HỢP" },
-    { "g": "dt", "kana": "しゅっぱつします", "kanji": "出発します", "vi": "xuất phát (III)", "hv": "XUẤT-PHÁT" },
-    { "g": "dt", "kana": "とうちゃくします", "kanji": "到着します", "vi": "đến (III)", "hv": "ĐÁO-TRƯỚC" },
-    { "g": "dt", "kana": "よいます", "kanji": "酔います", "vi": "say rượu (I)", "hv": "TÚY" },
-    { "g": "dt", "kana": "うまく いきます", "kanji": "", "vi": "thuận lợi (I)" },
+    { "g": "dt", "kana": "かぞえます", "kanji": "数えます", "vi": "đếm (II)", "tr": "vt", "hv": "SỐ" },
+    {
+      "g": "dt",
+      "kana": "はかります",
+      "kanji": "測ります、量ります",
+      "vi": "đo, cân (I)",
+      "tr": "vt",
+      "hv": "TRẮC, LƯỢNG"
+    },
+    {
+      "g": "dt",
+      "kana": "たしかめます",
+      "kanji": "確かめます",
+      "vi": "xác nhận (II)",
+      "tr": "vt",
+      "hv": "XÁC"
+    },
+    {
+      "g": "dt",
+      "kana": "あいます",
+      "kanji": "合います",
+      "vi": "vừa [cỡ ~]: サイズが あいます (I)",
+      "tr": "vi",
+      "hv": "HỢP"
+    },
+    {
+      "g": "dt",
+      "kana": "しゅっぱつします",
+      "kanji": "出発します",
+      "vi": "xuất phát (III)",
+      "tr": "vi",
+      "hv": "XUẤT-PHÁT"
+    },
+    {
+      "g": "dt",
+      "kana": "とうちゃくします",
+      "kanji": "到着します",
+      "vi": "đến (III)",
+      "tr": "vi",
+      "hv": "ĐÁO-TRƯỚC"
+    },
+    { "g": "dt", "kana": "よいます", "kanji": "酔います", "vi": "say rượu (I)", "tr": "vi", "hv": "TÚY" },
+    { "g": "dt", "kana": "うまく いきます", "kanji": "", "vi": "thuận lợi (I)", "tr": "vi" },
     {
       "g": "dt",
       "kana": "でます",
       "kanji": "出ます",
       "vi": "có [nội dung câu hỏi thi]: もんだいが でます (II)",
+      "tr": "vi",
       "hv": "XUẤT"
     },
     {
@@ -27,6 +63,7 @@
       "kana": "そうだんします",
       "kanji": "相談します",
       "vi": "nói chuyện, thảo luận (III)",
+      "tr": "vt",
       "hv": "TƯỚNG-ĐÀM"
     },
     { "g": "kh", "kana": "ひつよう[な]", "kanji": "必要[な]", "vi": "cần thiết", "hv": "TẤT-YẾU" },
@@ -120,16 +157,23 @@
     { "g": "hc", "kana": "テスト", "kanji": "", "vi": "bài kiểm tra" },
     { "g": "hc", "kana": "せいせき", "kanji": "成績", "vi": "thành tích", "hv": "THÀNH-TÍCH" },
     { "g": "hc", "kana": "ところで", "kanji": "", "vi": "nhân tiện" },
-    { "g": "hc", "kana": "いらっしゃいます", "kanji": "", "vi": "đến (kính ngữ của きます) (I)" },
+    { "g": "hc", "kana": "いらっしゃいます", "kanji": "", "vi": "đến (kính ngữ của きます) (I)", "tr": "vi" },
     { "g": "hc", "kana": "ようす", "kanji": "様子", "vi": "bộ dạng, tình hình", "hv": "DẠNG-TỬ" },
     { "g": "dh", "kana": "じけん", "kanji": "事件", "vi": "vụ án", "hv": "SỰ-KIỆN" },
     { "g": "dh", "kana": "オートバイ", "kanji": "", "vi": "mô-tô phân khối lớn" },
     { "g": "dh", "kana": "ばくだん", "kanji": "爆弾", "vi": "bom", "hv": "BỘC-ĐÀN" },
-    { "g": "dh", "kana": "つみます", "kanji": "積みます", "vi": "chất lên (I)", "hv": "TÍCH" },
+    { "g": "dh", "kana": "つみます", "kanji": "積みます", "vi": "chất lên (I)", "tr": "vt", "hv": "TÍCH" },
     { "g": "dh", "kana": "うんてんしゅ", "kanji": "運転手", "vi": "tài xế, lái xe", "hv": "VẬN-CHUYỂN-THỦ" },
     { "g": "dh", "kana": "はなれた", "kanji": "離れた", "vi": "xa, cách xa", "hv": "LY" },
     { "g": "dh", "kana": "きゅうに", "kanji": "急に", "vi": "đột nhiên", "hv": "CẤP" },
-    { "g": "dh", "kana": "うごかします", "kanji": "動かします", "vi": "di chuyển (I)", "hv": "ĐỘNG" },
+    {
+      "g": "dh",
+      "kana": "うごかします",
+      "kanji": "動かします",
+      "vi": "di chuyển (I)",
+      "tr": "vt",
+      "hv": "ĐỘNG"
+    },
     {
       "g": "dh",
       "kana": "いっしょうけんめい",
@@ -144,6 +188,7 @@
       "kana": "てに いれます",
       "kanji": "手に 入れます",
       "vi": "có được, mua được (II)",
+      "tr": "vt",
       "hv": "THỦ-NHẬP"
     },
     { "g": "dh", "kana": "いまでも", "kanji": "今でも", "vi": "ngay cả bây giờ cũng", "hv": "KIM" }

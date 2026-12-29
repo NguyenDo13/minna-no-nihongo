@@ -7,29 +7,45 @@
     "tb": { "name": "Thức ăn", "hue": 170 }
   },
   "words": [
-    { "g": "dt", "kana": "たべます", "kanji": "食べます", "vi": "ăn (II)", "hv": "THỰC" },
-    { "g": "dt", "kana": "のみます", "kanji": "飲みます", "vi": "uống (I)", "hv": "ẨM" },
+    { "g": "dt", "kana": "たべます", "kanji": "食べます", "vi": "ăn (II)", "tr": "vt", "hv": "THỰC" },
+    { "g": "dt", "kana": "のみます", "kanji": "飲みます", "vi": "uống (I)", "tr": "vt", "hv": "ẨM" },
     {
       "g": "dt",
       "kana": "すいます",
       "kanji": "吸います",
       "vi": "hút [thuốc lá]: たばこを すいます (I)",
+      "tr": "vt",
       "hv": "HẤP"
     },
-    { "g": "dt", "kana": "みます", "kanji": "見ます", "vi": "nhìn, xem (II)", "hv": "KIẾN" },
-    { "g": "dt", "kana": "ききます", "kanji": "聞きます", "vi": "nghe (I)", "hv": "VĂN" },
-    { "g": "dt", "kana": "よみます", "kanji": "読みます", "vi": "đọc (I)", "hv": "ĐỘC" },
+    { "g": "dt", "kana": "みます", "kanji": "見ます", "vi": "nhìn, xem (II)", "tr": "vt", "hv": "KIẾN" },
+    { "g": "dt", "kana": "ききます", "kanji": "聞きます", "vi": "nghe (I)", "tr": "vt", "hv": "VĂN" },
+    { "g": "dt", "kana": "よみます", "kanji": "読みます", "vi": "đọc (I)", "tr": "vt", "hv": "ĐỘC" },
     {
       "g": "dt",
       "kana": "かきます",
       "kanji": "書きます",
       "vi": "viết (I). かきます còn có nghĩa là \"vẽ\", và trong sách này với ý nghĩa đó được viết bằng chữ Hiragana",
+      "tr": "vt",
       "hv": "THƯ"
     },
-    { "g": "dt", "kana": "かいます", "kanji": "買います", "vi": "mua (I)", "hv": "MÃI" },
-    { "g": "dt", "kana": "とります", "kanji": "撮ります", "vi": "chụp [ảnh]: しゃしんを とります (I)", "hv": "TOÁT" },
-    { "g": "dt", "kana": "します", "kanji": "", "vi": "làm, chơi (III)" },
-    { "g": "dt", "kana": "あいます", "kanji": "会います", "vi": "gặp [bạn]: ともだちに あいます (I)", "hv": "HỘI" },
+    { "g": "dt", "kana": "かいます", "kanji": "買います", "vi": "mua (I)", "tr": "vt", "hv": "MÃI" },
+    {
+      "g": "dt",
+      "kana": "とります",
+      "kanji": "撮ります",
+      "vi": "chụp [ảnh]: しゃしんを とります (I)",
+      "tr": "vt",
+      "hv": "TOÁT"
+    },
+    { "g": "dt", "kana": "します", "kanji": "", "vi": "làm, chơi (III)", "tr": "vt,vi" },
+    {
+      "g": "dt",
+      "kana": "あいます",
+      "kanji": "会います",
+      "vi": "gặp [bạn]: ともだちに あいます (I)",
+      "tr": "vi",
+      "hv": "HỘI"
+    },
     { "g": "kh", "kana": "ごはん", "kanji": "", "vi": "bữa ăn, cơm" },
     { "g": "kh", "kana": "あさごはん", "kanji": "朝ごはん", "vi": "cơm sáng, bữa sáng", "hv": "TRIỀU" },
     { "g": "kh", "kana": "ひるごはん", "kanji": "昼ごはん", "vi": "cơm trưa, bữa trưa", "hv": "TRÚ" },

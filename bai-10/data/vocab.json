@@ -8,8 +8,14 @@
     "uc": { "name": "Trong nhà", "hue": 170 }
   },
   "words": [
-    { "g": "dt", "kana": "あります", "kanji": "", "vi": "ở (tồn tại, dùng cho đồ vật) (I)" },
-    { "g": "dt", "kana": "います", "kanji": "", "vi": "ở (tồn tại, dùng cho người và động vật) (II)" },
+    { "g": "dt", "kana": "あります", "kanji": "", "vi": "ở (tồn tại, dùng cho đồ vật) (I)", "tr": "vi" },
+    {
+      "g": "dt",
+      "kana": "います",
+      "kanji": "",
+      "vi": "ở (tồn tại, dùng cho người và động vật) (II)",
+      "tr": "vt,vi"
+    },
     { "g": "tn", "kana": "いろいろ[な]", "kanji": "", "vi": "nhiều, đa dạng" },
     { "g": "kh", "kana": "おとこの ひと", "kanji": "男の 人", "vi": "người đàn ông", "hv": "NAM-NHÂN" },
     { "g": "kh", "kana": "おんなの ひと", "kanji": "女の 人", "vi": "người đàn bà", "hv": "NỮ-NHÂN" },

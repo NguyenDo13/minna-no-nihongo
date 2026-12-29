@@ -8,28 +8,44 @@
     "ls": { "name": "Làm tóc & làm đẹp", "hue": 170 }
   },
   "words": [
-    { "g": "dt", "kana": "なきます", "kanji": "泣きます", "vi": "khóc (I)", "hv": "KHẤP" },
-    { "g": "dt", "kana": "わらいます", "kanji": "笑います", "vi": "cười (I)", "hv": "TIẾU" },
-    { "g": "dt", "kana": "ねむります", "kanji": "眠ります", "vi": "ngủ (I)", "hv": "MIÊN" },
+    { "g": "dt", "kana": "なきます", "kanji": "泣きます", "vi": "khóc (I)", "tr": "vi", "hv": "KHẤP" },
+    { "g": "dt", "kana": "わらいます", "kanji": "笑います", "vi": "cười (I)", "tr": "vi", "hv": "TIẾU" },
+    { "g": "dt", "kana": "ねむります", "kanji": "眠ります", "vi": "ngủ (I)", "tr": "vi", "hv": "MIÊN" },
     {
       "g": "dt",
       "kana": "かわきます",
       "kanji": "乾きます",
       "vi": "khô [áo sơ-mi ~]: シャツが かわきます (I)",
+      "tr": "vi",
       "hv": "CÀN"
     },
-    { "g": "dt", "kana": "ぬれます", "kanji": "", "vi": "ướt [áo sơ-mi ~]: シャツが ぬれます (II)" },
-    { "g": "dt", "kana": "すべります", "kanji": "滑ります", "vi": "trượt (I)", "hv": "HOẠT" },
+    { "g": "dt", "kana": "ぬれます", "kanji": "", "vi": "ướt [áo sơ-mi ~]: シャツが ぬれます (II)", "tr": "vi" },
+    { "g": "dt", "kana": "すべります", "kanji": "滑ります", "vi": "trượt (I)", "tr": "vi", "hv": "HOẠT" },
     {
       "g": "dt",
       "kana": "おきます",
       "kanji": "起きます",
       "vi": "xảy ra [tai nạn ~]: じこが おきます (II)",
+      "tr": "vi",
       "hv": "KHỞI"
     },
-    { "g": "dt", "kana": "ちょうせつします", "kanji": "調節します", "vi": "điều chỉnh (III)", "hv": "ĐIỀU-TIẾT" },
-    { "g": "dt", "kana": "いやがります", "kanji": "嫌がります", "vi": "ghét, không thích (I)", "hv": "HIỀM" },
-    { "g": "dt", "kana": "わかれます", "kanji": "別れます", "vi": "chia tay (II)", "hv": "BIỆT" },
+    {
+      "g": "dt",
+      "kana": "ちょうせつします",
+      "kanji": "調節します",
+      "vi": "điều chỉnh (III)",
+      "tr": "vt",
+      "hv": "ĐIỀU-TIẾT"
+    },
+    {
+      "g": "dt",
+      "kana": "いやがります",
+      "kanji": "嫌がります",
+      "vi": "ghét, không thích (I)",
+      "tr": "vt",
+      "hv": "HIỀM"
+    },
+    { "g": "dt", "kana": "わかれます", "kanji": "別れます", "vi": "chia tay (II)", "tr": "vi", "hv": "BIỆT" },
     { "g": "kh", "kana": "あんぜん[な]", "kanji": "安全[な]", "vi": "an toàn", "hv": "AN-TOÀN" },
     { "g": "kh", "kana": "きけん[な]", "kanji": "危険[な]", "vi": "nguy hiểm", "hv": "NGUY-HIỂM" },
     { "g": "kh", "kana": "こい", "kanji": "濃い", "vi": "đặc, đậm", "hv": "NỒNG" },

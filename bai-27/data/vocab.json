@@ -7,12 +7,13 @@
     "ch": { "name": "Cửa hàng gần nhà", "hue": 170 }
   },
   "words": [
-    { "g": "dt", "kana": "かいます", "kanji": "飼います", "vi": "nuôi (I)", "hv": "TỰ" },
+    { "g": "dt", "kana": "かいます", "kanji": "飼います", "vi": "nuôi (I)", "tr": "vt", "hv": "TỰ" },
     {
       "g": "dt",
       "kana": "はしります",
       "kanji": "走ります",
       "vi": "chạy [trên đường]: みちを はしります (I)",
+      "tr": "vi",
       "hv": "TẨU"
     },
     {
@@ -20,6 +21,7 @@
       "kana": "みえます",
       "kanji": "見えます",
       "vi": "nhìn thấy [núi]: やまが みえます (II)",
+      "tr": "vi",
       "hv": "KIẾN"
     },
     {
@@ -27,24 +29,27 @@
       "kana": "きこえます",
       "kanji": "聞こえます",
       "vi": "nghe thấy [tiếng, âm thanh]: おとが きこえます (II)",
+      "tr": "vi",
       "hv": "VĂN"
     },
     {
       "g": "dt",
       "kana": "できます",
       "kanji": "",
-      "vi": "được làm, được hoàn thành [con đường ~]: みちが できます (II)"
+      "vi": "được làm, được hoàn thành [con đường ~]: みちが できます (II)",
+      "tr": "vi"
     },
     {
       "g": "dt",
       "kana": "ひらきます",
       "kanji": "開きます",
       "vi": "mở, tổ chức [lớp]: きょうしつを ひらきます (I)",
+      "tr": "vt",
       "hv": "KHAI"
     },
-    { "g": "dt", "kana": "たてます", "kanji": "建てます", "vi": "xây (II)", "hv": "KIẾN" },
-    { "g": "dt", "kana": "つけます", "kanji": "付けます", "vi": "gắn (II)", "hv": "PHÓ" },
-    { "g": "dt", "kana": "とびます", "kanji": "飛びます", "vi": "bay (I)", "hv": "PHI" },
+    { "g": "dt", "kana": "たてます", "kanji": "建てます", "vi": "xây (II)", "tr": "vt", "hv": "KIẾN" },
+    { "g": "dt", "kana": "つけます", "kanji": "付けます", "vi": "gắn (II)", "tr": "vt", "hv": "PHÓ" },
+    { "g": "dt", "kana": "とびます", "kanji": "飛びます", "vi": "bay (I)", "tr": "vi", "hv": "PHI" },
     { "g": "kh", "kana": "しんぱい[な]", "kanji": "心配[な]", "vi": "lo lắng", "hv": "TÂM-PHỐI" },
     { "g": "kh", "kana": "ペット", "kanji": "", "vi": "thú cưng, động vật nuôi" },
     { "g": "kh", "kana": "とり", "kanji": "鳥", "vi": "chim", "hv": "ĐIỂU" },

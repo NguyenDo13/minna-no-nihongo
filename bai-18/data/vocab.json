@@ -7,31 +7,55 @@
     "tk": { "name": "Động tác", "hue": 170 }
   },
   "words": [
-    { "g": "dt", "kana": "できます", "kanji": "", "vi": "có thể (II)" },
-    { "g": "dt", "kana": "あらいます", "kanji": "洗います", "vi": "rửa (I)", "hv": "TẨY" },
+    { "g": "dt", "kana": "できます", "kanji": "", "vi": "có thể (II)", "tr": "vi" },
+    { "g": "dt", "kana": "あらいます", "kanji": "洗います", "vi": "rửa (I)", "tr": "vt", "hv": "TẨY" },
     {
       "g": "dt",
       "kana": "ひきます",
       "kanji": "弾きます",
       "vi": "chơi (nhạc cụ, pianô, v.v.) (I)",
+      "tr": "vt",
       "hv": "ĐÀN"
     },
-    { "g": "dt", "kana": "うたいます", "kanji": "歌います", "vi": "hát (I)", "hv": "CA" },
+    { "g": "dt", "kana": "うたいます", "kanji": "歌います", "vi": "hát (I)", "tr": "vt,vi", "hv": "CA" },
     {
       "g": "dt",
       "kana": "あつめます",
       "kanji": "集めます",
       "vi": "sưu tầm, thu thập, tập hợp (II)",
+      "tr": "vt",
       "hv": "TẬP"
     },
-    { "g": "dt", "kana": "すてます", "kanji": "捨てます", "vi": "vứt, bỏ, bỏ đi (II)", "hv": "XẢ" },
-    { "g": "dt", "kana": "かえます", "kanji": "換えます", "vi": "đổi, trao đổi (II)", "hv": "HOÁN" },
-    { "g": "dt", "kana": "うんてんします", "kanji": "運転します", "vi": "lái (III)", "hv": "VẬN-CHUYỂN" },
+    {
+      "g": "dt",
+      "kana": "すてます",
+      "kanji": "捨てます",
+      "vi": "vứt, bỏ, bỏ đi (II)",
+      "tr": "vt",
+      "hv": "XẢ"
+    },
+    {
+      "g": "dt",
+      "kana": "かえます",
+      "kanji": "換えます",
+      "vi": "đổi, trao đổi (II)",
+      "tr": "vt",
+      "hv": "HOÁN"
+    },
+    {
+      "g": "dt",
+      "kana": "うんてんします",
+      "kanji": "運転します",
+      "vi": "lái (III)",
+      "tr": "vt,vi",
+      "hv": "VẬN-CHUYỂN"
+    },
     {
       "g": "dt",
       "kana": "よやくします",
       "kanji": "予約します",
       "vi": "đặt chỗ, đặt trước (III)",
+      "tr": "vt",
       "hv": "DỰ-ƯỚC"
     },
     { "g": "kh", "kana": "ピアノ", "kanji": "", "vi": "đàn pianô" },

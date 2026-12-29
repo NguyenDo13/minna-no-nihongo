@@ -7,28 +7,31 @@
     "tk": { "name": "Nghề nghiệp", "hue": 170 }
   },
   "words": [
-    { "g": "dt", "kana": "おきます", "kanji": "置きます", "vi": "đặt, để (I)", "hv": "TRÍ" },
+    { "g": "dt", "kana": "おきます", "kanji": "置きます", "vi": "đặt, để (I)", "tr": "vt", "hv": "TRÍ" },
     {
       "g": "dt",
       "kana": "つくります",
       "kanji": "作ります",
       "vi": "làm, chế tạo, sản xuất (I): còn viết 造ります",
+      "tr": "vt",
       "hv": "TÁC"
     },
-    { "g": "dt", "kana": "うります", "kanji": "売ります", "vi": "bán (I)", "hv": "MẠI" },
+    { "g": "dt", "kana": "うります", "kanji": "売ります", "vi": "bán (I)", "tr": "vt", "hv": "MẠI" },
     {
       "g": "dt",
       "kana": "しります",
       "kanji": "知ります",
       "vi": "biết (I): しって います = biết, しりません = không biết",
+      "tr": "vt",
       "hv": "TRI"
     },
-    { "g": "dt", "kana": "すみます", "kanji": "住みます", "vi": "sống, ở (I)", "hv": "TRÚ" },
+    { "g": "dt", "kana": "すみます", "kanji": "住みます", "vi": "sống, ở (I)", "tr": "vi", "hv": "TRÚ" },
     {
       "g": "dt",
       "kana": "けんきゅうします",
       "kanji": "研究します",
       "vi": "nghiên cứu (III)",
+      "tr": "vt",
       "hv": "NGHIÊN-CỨU"
     },
     {
@@ -36,9 +39,10 @@
       "kana": "おもいだします",
       "kanji": "思い出します",
       "vi": "nhớ lại, hồi tưởng lại (I)",
+      "tr": "vt",
       "hv": "TƯ-XUẤT"
     },
-    { "g": "dt", "kana": "いらっしゃいます", "kanji": "", "vi": "(kính ngữ của います) (I)" },
+    { "g": "dt", "kana": "いらっしゃいます", "kanji": "", "vi": "(kính ngữ của います) (I)", "tr": "vi" },
     { "g": "kh", "kana": "しりょう", "kanji": "資料", "vi": "tài liệu, tư liệu", "hv": "TƯ-LIỆU" },
     { "g": "kh", "kana": "カタログ", "kanji": "", "vi": "ca-ta-lô" },
     {

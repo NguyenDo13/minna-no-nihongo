@@ -11,6 +11,7 @@
       "kana": "こたえます",
       "kanji": "答えます",
       "vi": "trả lời [câu hỏi]: しつもんに こたえます (II)",
+      "tr": "vi",
       "hv": "ĐÁP"
     },
     {
@@ -18,6 +19,7 @@
       "kana": "たおれます",
       "kanji": "倒れます",
       "vi": "đổ [tòa nhà ~]: ビルが たおれます (II)",
+      "tr": "vi",
       "hv": "ĐẢO"
     },
     {
@@ -25,16 +27,31 @@
       "kana": "とおります",
       "kanji": "通ります",
       "vi": "đi (xuyên) qua [đường]: みちを とおります (I)",
+      "tr": "vi",
       "hv": "THÔNG"
     },
-    { "g": "dt", "kana": "しにます", "kanji": "死にます", "vi": "chết (I)", "hv": "TỬ" },
-    { "g": "dt", "kana": "びっくりします", "kanji": "", "vi": "giật mình (III)" },
-    { "g": "dt", "kana": "がっかりします", "kanji": "", "vi": "thất vọng (III)" },
-    { "g": "dt", "kana": "あんしんします", "kanji": "安心します", "vi": "yên tâm (III)", "hv": "AN-TÂM" },
-    { "g": "dt", "kana": "けんかします", "kanji": "", "vi": "cãi nhau (III)" },
-    { "g": "dt", "kana": "りこんします", "kanji": "離婚します", "vi": "ly hôn (III)", "hv": "LY-HÔN" },
-    { "g": "dt", "kana": "ふとります", "kanji": "太ります", "vi": "béo ra (I)", "hv": "THÁI" },
-    { "g": "dt", "kana": "やせます", "kanji": "", "vi": "gầy đi (II)" },
+    { "g": "dt", "kana": "しにます", "kanji": "死にます", "vi": "chết (I)", "tr": "vi", "hv": "TỬ" },
+    { "g": "dt", "kana": "びっくりします", "kanji": "", "vi": "giật mình (III)", "tr": "vi" },
+    { "g": "dt", "kana": "がっかりします", "kanji": "", "vi": "thất vọng (III)", "tr": "vi" },
+    {
+      "g": "dt",
+      "kana": "あんしんします",
+      "kanji": "安心します",
+      "vi": "yên tâm (III)",
+      "tr": "vi",
+      "hv": "AN-TÂM"
+    },
+    { "g": "dt", "kana": "けんかします", "kanji": "", "vi": "cãi nhau (III)", "tr": "vi" },
+    {
+      "g": "dt",
+      "kana": "りこんします",
+      "kanji": "離婚します",
+      "vi": "ly hôn (III)",
+      "tr": "vi",
+      "hv": "LY-HÔN"
+    },
+    { "g": "dt", "kana": "ふとります", "kanji": "太ります", "vi": "béo ra (I)", "tr": "vi", "hv": "THÁI" },
+    { "g": "dt", "kana": "やせます", "kanji": "", "vi": "gầy đi (II)", "tr": "vi" },
     { "g": "kh", "kana": "ふくざつ[な]", "kanji": "複雑[な]", "vi": "phức tạp", "hv": "PHỨC-TẠP" },
     { "g": "kh", "kana": "じゃま[な]", "kanji": "邪魔[な]", "vi": "vướng, vướng víu", "hv": "TÀ-MA" },
     { "g": "kh", "kana": "かたい", "kanji": "硬い", "vi": "cứng", "hv": "NGẠNH" },
@@ -83,7 +100,7 @@
     },
     { "g": "hc", "kana": "とちゅうで", "kanji": "途中で", "vi": "trên đường", "hv": "ĐỒ-TRUNG" },
     { "g": "hc", "kana": "トラック", "kanji": "", "vi": "xe tải" },
-    { "g": "hc", "kana": "ぶつかります", "kanji": "", "vi": "đâm nhau (I)" },
+    { "g": "hc", "kana": "ぶつかります", "kanji": "", "vi": "đâm nhau (I)", "tr": "vi" },
     { "g": "dh", "kana": "おとな", "kanji": "大人", "vi": "người lớn", "hv": "ĐẠI-NHÂN" },
     { "g": "dh", "kana": "しかし", "kanji": "", "vi": "nhưng" },
     { "g": "dh", "kana": "また", "kanji": "", "vi": "hơn nữa, và" },
@@ -93,9 +110,17 @@
       "kana": "せいようかします",
       "kanji": "西洋化します",
       "vi": "Âu Mỹ hóa (III)",
+      "tr": "vt,vi",
       "hv": "TÂY-DƯƠNG-HÓA"
     },
-    { "g": "dh", "kana": "あいます", "kanji": "合います", "vi": "phù hợp (với) (I)", "hv": "HỢP" },
+    {
+      "g": "dh",
+      "kana": "あいます",
+      "kanji": "合います",
+      "vi": "phù hợp (với) (I)",
+      "tr": "vi",
+      "hv": "HỢP"
+    },
     { "g": "dh", "kana": "いまでは", "kanji": "今では", "vi": "bây giờ, hiện nay", "hv": "KIM" },
     { "g": "dh", "kana": "せいじんしき", "kanji": "成人式", "vi": "lễ thành nhân", "hv": "THÀNH-NHÂN-THỨC" },
     {

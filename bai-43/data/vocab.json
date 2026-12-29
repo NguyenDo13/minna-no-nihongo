@@ -11,6 +11,7 @@
       "kana": "ふえます",
       "kanji": "増えます",
       "vi": "tăng [xuất khẩu ~]: ゆしゅつが ふえます (II)",
+      "tr": "vi",
       "hv": "TĂNG"
     },
     {
@@ -18,6 +19,7 @@
       "kana": "へります",
       "kanji": "減ります",
       "vi": "giảm [xuất khẩu ~]: ゆしゅつが へります (I)",
+      "tr": "vi",
       "hv": "GIẢM"
     },
     {
@@ -25,6 +27,7 @@
       "kana": "あがります",
       "kanji": "上がります",
       "vi": "tăng [giá cả ~]: ねだんが あがります (I)",
+      "tr": "vi",
       "hv": "THƯỢNG"
     },
     {
@@ -32,6 +35,7 @@
       "kana": "さがります",
       "kanji": "下がります",
       "vi": "giảm [giá cả ~]: ねだんが さがります (I)",
+      "tr": "vi",
       "hv": "HẠ"
     },
     {
@@ -39,19 +43,40 @@
       "kana": "きれます",
       "kanji": "切れます",
       "vi": "bị đứt [sợi dây ~]: ひもが きれます (II)",
+      "tr": "vi",
       "hv": "THIẾT"
     },
-    { "g": "dt", "kana": "とれます", "kanji": "", "vi": "bị đứt [cúc áo ~]: ボタンが とれます (II)" },
+    {
+      "g": "dt",
+      "kana": "とれます",
+      "kanji": "",
+      "vi": "bị đứt [cúc áo ~]: ボタンが とれます (II)",
+      "tr": "vi"
+    },
     {
       "g": "dt",
       "kana": "おちます",
       "kanji": "落ちます",
       "vi": "bị rơi [hành lý ~]: にもつが おちます (II)",
+      "tr": "vi",
       "hv": "LẠC"
     },
-    { "g": "dt", "kana": "なくなります", "kanji": "", "vi": "hết [xăng], mất: ガソリンが なくなります (I)" },
-    { "g": "dt", "kana": "あやまります", "kanji": "謝ります", "vi": "xin lỗi (I)", "hv": "TẠ" },
-    { "g": "dt", "kana": "しりあいます", "kanji": "知り合います", "vi": "quen biết (I)", "hv": "TRI-HỢP" },
+    {
+      "g": "dt",
+      "kana": "なくなります",
+      "kanji": "",
+      "vi": "hết [xăng], mất: ガソリンが なくなります (I)",
+      "tr": "vi"
+    },
+    { "g": "dt", "kana": "あやまります", "kanji": "謝ります", "vi": "xin lỗi (I)", "tr": "vt", "hv": "TẠ" },
+    {
+      "g": "dt",
+      "kana": "しりあいます",
+      "kanji": "知り合います",
+      "vi": "quen biết (I)",
+      "tr": "vi",
+      "hv": "TRI-HỢP"
+    },
     { "g": "kh", "kana": "へん[な]", "kanji": "変[な]", "vi": "lạ", "hv": "BIẾN" },
     { "g": "kh", "kana": "しあわせ[な]", "kanji": "幸せ[な]", "vi": "hạnh phúc", "hv": "HẠNH" },
     { "g": "kh", "kana": "らく[な]", "kanji": "楽[な]", "vi": "nhàn, nhàn nhã", "hv": "LẠC" },

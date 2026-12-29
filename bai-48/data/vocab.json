@@ -7,11 +7,46 @@
     "dg": { "name": "Dạy bảo & rèn giũa", "hue": 170 }
   },
   "words": [
-    { "g": "dt", "kana": "おろします", "kanji": "降ろします、下ろします", "vi": "lấy xuống (I)", "hv": "GIÁNG, HẠ" },
-    { "g": "dt", "kana": "とどけます", "kanji": "届けます", "vi": "đưa đến, chuyển đến (II)", "hv": "GIỚI" },
-    { "g": "dt", "kana": "せわを します", "kanji": "世話を します", "vi": "chăm sóc (III)", "hv": "THẾ-THOẠI" },
-    { "g": "dt", "kana": "ろくおんします", "kanji": "録音します", "vi": "ghi âm (III)", "hv": "LỤC-ÂM" },
-    { "g": "dt", "kana": "たのしみます", "kanji": "楽しみます", "vi": "tận hưởng (I)", "hv": "LẠC" },
+    {
+      "g": "dt",
+      "kana": "おろします",
+      "kanji": "降ろします、下ろします",
+      "vi": "lấy xuống (I)",
+      "tr": "vt",
+      "hv": "GIÁNG, HẠ"
+    },
+    {
+      "g": "dt",
+      "kana": "とどけます",
+      "kanji": "届けます",
+      "vi": "đưa đến, chuyển đến (II)",
+      "tr": "vt",
+      "hv": "GIỚI"
+    },
+    {
+      "g": "dt",
+      "kana": "せわを します",
+      "kanji": "世話を します",
+      "vi": "chăm sóc (III)",
+      "tr": "vt",
+      "hv": "THẾ-THOẠI"
+    },
+    {
+      "g": "dt",
+      "kana": "ろくおんします",
+      "kanji": "録音します",
+      "vi": "ghi âm (III)",
+      "tr": "vt",
+      "hv": "LỤC-ÂM"
+    },
+    {
+      "g": "dt",
+      "kana": "たのしみます",
+      "kanji": "楽しみます",
+      "vi": "tận hưởng (I)",
+      "tr": "vt",
+      "hv": "LẠC"
+    },
     { "g": "kh", "kana": "いや[な]", "kanji": "嫌[な]", "vi": "chán, không thích", "hv": "HIỀM" },
     { "g": "kh", "kana": "じゅく", "kanji": "塾", "vi": "lò luyện thi, nơi học thêm", "hv": "THỤC" },
     { "g": "kh", "kana": "せいと", "kanji": "生徒", "vi": "học sinh", "hv": "SINH-ĐỒ" },

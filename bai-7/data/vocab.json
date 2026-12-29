@@ -7,19 +7,27 @@
     "gd": { "name": "Gia đình", "hue": 170 }
   },
   "words": [
-    { "g": "dt", "kana": "きります", "kanji": "切ります", "vi": "cắt (I)", "hv": "THIẾT" },
-    { "g": "dt", "kana": "おくります", "kanji": "送ります", "vi": "gửi (I)", "hv": "TỐNG" },
-    { "g": "dt", "kana": "あげます", "kanji": "", "vi": "cho, tặng (II)" },
-    { "g": "dt", "kana": "もらいます", "kanji": "", "vi": "nhận (I)" },
-    { "g": "dt", "kana": "かします", "kanji": "貸します", "vi": "cho mượn, cho vay (I)", "hv": "THÁI" },
-    { "g": "dt", "kana": "かります", "kanji": "借ります", "vi": "mượn, vay (II)", "hv": "TÁ" },
-    { "g": "dt", "kana": "おしえます", "kanji": "教えます", "vi": "dạy (II)", "hv": "GIÁO" },
-    { "g": "dt", "kana": "ならいます", "kanji": "習います", "vi": "học, tập (I)", "hv": "TẬP" },
+    { "g": "dt", "kana": "きります", "kanji": "切ります", "vi": "cắt (I)", "tr": "vt", "hv": "THIẾT" },
+    { "g": "dt", "kana": "おくります", "kanji": "送ります", "vi": "gửi (I)", "tr": "vt", "hv": "TỐNG" },
+    { "g": "dt", "kana": "あげます", "kanji": "", "vi": "cho, tặng (II)", "tr": "vt" },
+    { "g": "dt", "kana": "もらいます", "kanji": "", "vi": "nhận (I)", "tr": "vt" },
+    {
+      "g": "dt",
+      "kana": "かします",
+      "kanji": "貸します",
+      "vi": "cho mượn, cho vay (I)",
+      "tr": "vt",
+      "hv": "THÁI"
+    },
+    { "g": "dt", "kana": "かります", "kanji": "借ります", "vi": "mượn, vay (II)", "tr": "vt", "hv": "TÁ" },
+    { "g": "dt", "kana": "おしえます", "kanji": "教えます", "vi": "dạy (II)", "tr": "vt", "hv": "GIÁO" },
+    { "g": "dt", "kana": "ならいます", "kanji": "習います", "vi": "học, tập (I)", "tr": "vt", "hv": "TẬP" },
     {
       "g": "dt",
       "kana": "かけます",
       "kanji": "掛けます",
       "vi": "gọi [điện thoại]: でんわを かけます (II)",
+      "tr": "vt",
       "hv": "QUẢI"
     },
     { "g": "kh", "kana": "て", "kanji": "手", "vi": "tay", "hv": "THỦ" },

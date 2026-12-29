@@ -6,20 +6,29 @@
     "dh": { "name": "Đọc hiểu", "hue": 25 }
   },
   "words": [
-    { "g": "dt", "kana": "あいます", "kanji": "", "vi": "gặp [tai nạn]: じこに あいます (I)" },
+    { "g": "dt", "kana": "あいます", "kanji": "", "vi": "gặp [tai nạn]: じこに あいます (I)", "tr": "vi" },
     {
       "g": "dt",
       "kana": "ちょきんします",
       "kanji": "貯金します",
       "vi": "tiết kiệm tiền (III)",
+      "tr": "vt",
       "hv": "TRỮ-KIM"
     },
-    { "g": "dt", "kana": "すぎます", "kanji": "過ぎます", "vi": "quá [7 giờ]: 7じを すぎます (II)", "hv": "QUÁ" },
+    {
+      "g": "dt",
+      "kana": "すぎます",
+      "kanji": "過ぎます",
+      "vi": "quá [7 giờ]: 7じを すぎます (II)",
+      "tr": "vi",
+      "hv": "QUÁ"
+    },
     {
       "g": "dt",
       "kana": "なれます",
       "kanji": "慣れます",
       "vi": "quen với [công việc]: しごとに なれます (II)",
+      "tr": "vi",
       "hv": "QUÁN"
     },
     {
@@ -27,6 +36,7 @@
       "kana": "くさります",
       "kanji": "腐ります",
       "vi": "bị hỏng, bị thiu, bị ôi, bị nát [thức ăn]: たべものが くさります (I)",
+      "tr": "vi",
       "hv": "HỦ"
     },
     {
@@ -72,7 +82,7 @@
     { "g": "hc", "kana": "とくべつ[な]", "kanji": "特別[な]", "vi": "đặc biệt", "hv": "ĐẶC-BIỆT" },
     { "g": "hc", "kana": "していらっしゃいます", "kanji": "", "vi": "đang làm (kính ngữ của しています)" },
     { "g": "hc", "kana": "すいえい", "kanji": "水泳", "vi": "bơi", "hv": "THỦY-VỊNH" },
-    { "g": "hc", "kana": "ちがいます", "kanji": "違います", "vi": "khác nhau (I)", "hv": "VI" },
+    { "g": "hc", "kana": "ちがいます", "kanji": "違います", "vi": "khác nhau (I)", "tr": "vi", "hv": "VI" },
     {
       "g": "hc",
       "kana": "つかっていらっしゃるんですね。",
@@ -80,7 +90,7 @@
       "vi": "đang dùng (kính ngữ của つかっているんですね)",
       "hv": "SỬ"
     },
-    { "g": "hc", "kana": "チャレンジします", "kanji": "", "vi": "thử sức, thử làm (III)" },
+    { "g": "hc", "kana": "チャレンジします", "kanji": "", "vi": "thử sức, thử làm (III)", "tr": "vi" },
     { "g": "hc", "kana": "きもち", "kanji": "気持ち", "vi": "tâm thế", "hv": "KHÍ-TRÌ" },
     { "g": "dh", "kana": "のりもの", "kanji": "乗り物", "vi": "phương tiện đi lại", "hv": "THỪA-VẬT" },
     { "g": "dh", "kana": "〜せいき", "kanji": "〜世紀", "vi": "thế kỷ 〜", "hv": "THẾ-KỶ" },
@@ -101,8 +111,15 @@
       "vi": "nhiều 〜 (dùng cho người)",
       "hv": "ĐẠI-THẾ"
     },
-    { "g": "dh", "kana": "はこびます", "kanji": "運びます", "vi": "vận chuyển (I)", "hv": "VẬN" },
-    { "g": "dh", "kana": "りようします", "kanji": "利用します", "vi": "sử dụng (III)", "hv": "LỢI-DỤNG" },
+    { "g": "dh", "kana": "はこびます", "kanji": "運びます", "vi": "vận chuyển (I)", "tr": "vt", "hv": "VẬN" },
+    {
+      "g": "dh",
+      "kana": "りようします",
+      "kanji": "利用します",
+      "vi": "sử dụng (III)",
+      "tr": "vt",
+      "hv": "LỢI-DỤNG"
+    },
     { "g": "dh", "kana": "じゆうに", "kanji": "自由に", "vi": "thoải mái", "hv": "TỰ-DO" }
   ]
 }

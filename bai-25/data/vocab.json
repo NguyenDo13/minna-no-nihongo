@@ -7,17 +7,32 @@
     "tk": { "name": "Cuộc đời", "hue": 170 }
   },
   "words": [
-    { "g": "dt", "kana": "かんがえます", "kanji": "考えます", "vi": "nghĩ, suy nghĩ (II)", "hv": "KHẢO" },
-    { "g": "dt", "kana": "つきます", "kanji": "着きます", "vi": "đến (I)", "hv": "TRƯỚC" },
+    {
+      "g": "dt",
+      "kana": "かんがえます",
+      "kanji": "考えます",
+      "vi": "nghĩ, suy nghĩ (II)",
+      "tr": "vt",
+      "hv": "KHẢO"
+    },
+    { "g": "dt", "kana": "つきます", "kanji": "着きます", "vi": "đến (I)", "tr": "vt,vi", "hv": "TRƯỚC" },
     {
       "g": "dt",
       "kana": "とります",
       "kanji": "取ります",
       "vi": "có, thêm [tuổi]: としを とります (I)",
+      "tr": "vt",
       "hv": "THỦ"
     },
-    { "g": "dt", "kana": "たります", "kanji": "足ります", "vi": "đủ (II)", "hv": "TÚC" },
-    { "g": "dt", "kana": "がんばります", "kanji": "頑張ります", "vi": "cố, cố gắng (I)", "hv": "NGOAN-TRƯƠNG" },
+    { "g": "dt", "kana": "たります", "kanji": "足ります", "vi": "đủ (II)", "tr": "vi", "hv": "TÚC" },
+    {
+      "g": "dt",
+      "kana": "がんばります",
+      "kanji": "頑張ります",
+      "vi": "cố, cố gắng (I)",
+      "tr": "vi",
+      "hv": "NGOAN-TRƯƠNG"
+    },
     { "g": "kh", "kana": "いなか", "kanji": "田舎", "vi": "quê, nông thôn", "hv": "ĐIỀN-XÁ" },
     { "g": "kh", "kana": "チャンス", "kanji": "", "vi": "cơ hội" },
     { "g": "kh", "kana": "おく", "kanji": "億", "vi": "một trăm triệu", "hv": "ỨC" },

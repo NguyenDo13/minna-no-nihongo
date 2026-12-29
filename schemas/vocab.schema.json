@@ -58,6 +58,11 @@
             "type": "string",
             "description": "Âm Hán-Việt của các chữ Hán trong từ (tự động tạo bởi tools/add-hanviet.js)"
           },
+          "tr": {
+            "type": "string",
+            "enum": ["vt", "vi", "vt,vi"],
+            "description": "Loại động từ: vt (Tha động từ: 他), vi (Tự động từ: 自), hoặc vt,vi"
+          },
           "note": {
             "type": "string",
             "description": "Ghi chú riêng của bạn cho từ này (hiện dưới nghĩa)"

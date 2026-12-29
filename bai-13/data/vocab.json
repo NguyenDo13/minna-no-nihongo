@@ -9,14 +9,15 @@
     "tk": { "name": "Trong khu phố", "hue": 170 }
   },
   "words": [
-    { "g": "dt", "kana": "あそびます", "kanji": "遊びます", "vi": "chơi (I)", "hv": "DU" },
-    { "g": "dt", "kana": "およぎます", "kanji": "泳ぎます", "vi": "bơi (I)", "hv": "VỊNH" },
-    { "g": "dt", "kana": "むかえます", "kanji": "迎えます", "vi": "đón (II)", "hv": "NGHÊNH" },
+    { "g": "dt", "kana": "あそびます", "kanji": "遊びます", "vi": "chơi (I)", "tr": "vi", "hv": "DU" },
+    { "g": "dt", "kana": "およぎます", "kanji": "泳ぎます", "vi": "bơi (I)", "tr": "vi", "hv": "VỊNH" },
+    { "g": "dt", "kana": "むかえます", "kanji": "迎えます", "vi": "đón (II)", "tr": "vt", "hv": "NGHÊNH" },
     {
       "g": "dt",
       "kana": "つかれます",
       "kanji": "疲れます",
       "vi": "mệt (II): khi nói trạng thái đã mệt rồi thì dùng つかれました",
+      "tr": "vi",
       "hv": "BÌ"
     },
     {
@@ -24,6 +25,7 @@
       "kana": "けっこんします",
       "kanji": "結婚します",
       "vi": "kết hôn, lập gia đình, cưới (III)",
+      "tr": "vi",
       "hv": "KẾT-HÔN"
     },
     {
@@ -31,6 +33,7 @@
       "kana": "かいものします",
       "kanji": "買い物します",
       "vi": "mua sắm, mua hàng (III)",
+      "tr": "vi",
       "hv": "MÃI-VẬT"
     },
     {
@@ -38,6 +41,7 @@
       "kana": "しょくじします",
       "kanji": "食事します",
       "vi": "ăn cơm, dùng bữa (III)",
+      "tr": "vi",
       "hv": "THỰC-SỰ"
     },
     {
@@ -45,19 +49,22 @@
       "kana": "さんぽします",
       "kanji": "散歩します",
       "vi": "đi dạo [ở công viên]: こうえんを さんぽします (III)",
+      "tr": "vi",
       "hv": "TÁN-BỘ"
     },
     {
       "g": "dt",
       "kana": "のどが かわきます",
       "kanji": "",
-      "vi": "khát (I): khi nói trạng thái đang khát thì dùng のどが かわきました"
+      "vi": "khát (I): khi nói trạng thái đang khát thì dùng のどが かわきました",
+      "tr": "vi"
     },
     {
       "g": "dt",
       "kana": "おなかが すきます",
       "kanji": "",
-      "vi": "đói (I): khi nói trạng thái đang đói thì dùng おなかが すきました"
+      "vi": "đói (I): khi nói trạng thái đang đói thì dùng おなかが すきました",
+      "tr": "vi"
     },
     {
       "g": "tn",

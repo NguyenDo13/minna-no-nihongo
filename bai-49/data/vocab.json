@@ -7,12 +7,20 @@
     "sk": { "name": "Sự kiện theo mùa", "hue": 170 }
   },
   "words": [
-    { "g": "dt", "kana": "りようします", "kanji": "利用します", "vi": "sử dụng (III)", "hv": "LỢI-DỤNG" },
+    {
+      "g": "dt",
+      "kana": "りようします",
+      "kanji": "利用します",
+      "vi": "sử dụng (III)",
+      "tr": "vt",
+      "hv": "LỢI-DỤNG"
+    },
     {
       "g": "dt",
       "kana": "つとめます",
       "kanji": "勤めます",
       "vi": "làm việc [ở công ty]: かいしゃに つとめます (II)",
+      "tr": "vi",
       "hv": "CẦN"
     },
     {
@@ -20,29 +28,39 @@
       "kana": "かけます",
       "kanji": "掛けます",
       "vi": "ngồi xuống [ghế]: いすに かけます (II)",
+      "tr": "vt",
       "hv": "QUẢI"
     },
-    { "g": "dt", "kana": "すごします", "kanji": "過ごします", "vi": "trải qua (I)", "hv": "QUÁ" },
+    { "g": "dt", "kana": "すごします", "kanji": "過ごします", "vi": "trải qua (I)", "tr": "vt", "hv": "QUÁ" },
     {
       "g": "dt",
       "kana": "いらっしゃいます",
       "kanji": "",
-      "vi": "ở, đi, đến (kính ngữ của います, いきます, きます) (I)"
+      "vi": "ở, đi, đến (kính ngữ của います, いきます, きます) (I)",
+      "tr": "vi"
     },
     {
       "g": "dt",
       "kana": "めしあがります",
       "kanji": "召し上がります",
       "vi": "ăn, uống (kính ngữ của たべます, のみます) (I)",
+      "tr": "vt",
       "hv": "TRIỆU-THƯỢNG"
     },
-    { "g": "dt", "kana": "おっしゃいます", "kanji": "", "vi": "nói, tên là 〜 (kính ngữ của いいます) (I)" },
-    { "g": "dt", "kana": "なさいます", "kanji": "", "vi": "làm (kính ngữ của します) (I)" },
+    {
+      "g": "dt",
+      "kana": "おっしゃいます",
+      "kanji": "",
+      "vi": "nói, tên là 〜 (kính ngữ của いいます) (I)",
+      "tr": "vt"
+    },
+    { "g": "dt", "kana": "なさいます", "kanji": "", "vi": "làm (kính ngữ của します) (I)", "tr": "vt" },
     {
       "g": "dt",
       "kana": "ごらんに なります",
       "kanji": "ご覧に なります",
       "vi": "xem (kính ngữ của みます) (I)",
+      "tr": "vi",
       "hv": "LÃM"
     },
     {
@@ -50,23 +68,40 @@
       "kana": "ごぞんじです",
       "kanji": "ご存じです",
       "vi": "biết (kính ngữ của しって います)",
+      "tr": "vt",
       "hv": "TỒN"
     },
-    { "g": "dt", "kana": "だします", "kanji": "出します", "vi": "bị [sốt]: ねつを だします (I)", "hv": "XUẤT" },
+    {
+      "g": "dt",
+      "kana": "だします",
+      "kanji": "出します",
+      "vi": "bị [sốt]: ねつを だします (I)",
+      "tr": "vt",
+      "hv": "XUẤT"
+    },
     {
       "g": "dt",
       "kana": "めざします",
       "kanji": "目指します",
       "vi": "hướng đến, muốn trở thành (I)",
+      "tr": "vt",
       "hv": "MỤC-CHỈ"
     },
-    { "g": "dt", "kana": "すすみます", "kanji": "進みます", "vi": "học lên (I)", "hv": "TIẾN" },
-    { "g": "dt", "kana": "かいはつします", "kanji": "開発します", "vi": "phát triển (III)", "hv": "KHAI-PHÁT" },
+    { "g": "dt", "kana": "すすみます", "kanji": "進みます", "vi": "học lên (I)", "tr": "vi", "hv": "TIẾN" },
+    {
+      "g": "dt",
+      "kana": "かいはつします",
+      "kanji": "開発します",
+      "vi": "phát triển (III)",
+      "tr": "vt",
+      "hv": "KHAI-PHÁT"
+    },
     {
       "g": "dt",
       "kana": "じゅしょうします",
       "kanji": "受賞します",
       "vi": "nhận giải thưởng (III)",
+      "tr": "vt",
       "hv": "THỤ-THƯỞNG"
     },
     { "g": "kh", "kana": "あいさつ", "kanji": "", "vi": "chào hỏi (〜を します: chào), lời chào mừng" },

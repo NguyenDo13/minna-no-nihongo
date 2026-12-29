@@ -8,27 +8,43 @@
     "dc": { "name": "Đồ dùng văn phòng", "hue": 170 }
   },
   "words": [
-    { "g": "dt", "kana": "つつみます", "kanji": "包みます", "vi": "gói (I)", "hv": "BAO" },
-    { "g": "dt", "kana": "わかします", "kanji": "沸かします", "vi": "đun sôi (I)", "hv": "PHÍ" },
-    { "g": "dt", "kana": "まぜます", "kanji": "混ぜます", "vi": "trộn (II)", "hv": "HỖN" },
+    { "g": "dt", "kana": "つつみます", "kanji": "包みます", "vi": "gói (I)", "tr": "vt", "hv": "BAO" },
+    { "g": "dt", "kana": "わかします", "kanji": "沸かします", "vi": "đun sôi (I)", "tr": "vt", "hv": "PHÍ" },
+    { "g": "dt", "kana": "まぜます", "kanji": "混ぜます", "vi": "trộn (II)", "tr": "vt", "hv": "HỖN" },
     {
       "g": "dt",
       "kana": "けいさんします",
       "kanji": "計算します",
       "vi": "tính, tính toán (III)",
+      "tr": "vt",
       "hv": "KẾ-TOÁN"
     },
-    { "g": "dt", "kana": "ならびます", "kanji": "並びます", "vi": "xếp hàng (I)", "hv": "TỊNH" },
-    { "g": "dt", "kana": "でます", "kanji": "出ます", "vi": "có [thưởng]: ボーナスが でます (II)", "hv": "XUẤT" },
+    { "g": "dt", "kana": "ならびます", "kanji": "並びます", "vi": "xếp hàng (I)", "tr": "vi", "hv": "TỊNH" },
+    {
+      "g": "dt",
+      "kana": "でます",
+      "kanji": "出ます",
+      "vi": "có [thưởng]: ボーナスが でます (II)",
+      "tr": "vi",
+      "hv": "XUẤT"
+    },
     {
       "g": "dt",
       "kana": "ひろめます",
       "kanji": "広めます",
       "vi": "phổ cập, nhân rộng, mở rộng (II)",
+      "tr": "vt",
       "hv": "QUẢNG"
     },
-    { "g": "dt", "kana": "わります", "kanji": "割ります", "vi": "bẻ ra, chia nhỏ ra (I)", "hv": "CÁT" },
-    { "g": "dt", "kana": "そそぎます", "kanji": "注ぎます", "vi": "đổ vào (I)", "hv": "CHÚ" },
+    {
+      "g": "dt",
+      "kana": "わります",
+      "kanji": "割ります",
+      "vi": "bẻ ra, chia nhỏ ra (I)",
+      "tr": "vt",
+      "hv": "CÁT"
+    },
+    { "g": "dt", "kana": "そそぎます", "kanji": "注ぎます", "vi": "đổ vào (I)", "tr": "vt", "hv": "CHÚ" },
     { "g": "kh", "kana": "じょうぶ[な]", "kanji": "丈夫[な]", "vi": "chắc chắn", "hv": "TRƯỢNG-PHU" },
     { "g": "kh", "kana": "アパート", "kanji": "", "vi": "phòng trọ" },
     { "g": "kh", "kana": "べんごし", "kanji": "弁護士", "vi": "luật sư", "hv": "BIỆN-HỘ-SĨ" },

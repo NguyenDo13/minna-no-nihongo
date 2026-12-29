@@ -7,14 +7,21 @@
     "md": { "name": "Thực đơn", "hue": 170 }
   },
   "words": [
-    { "g": "dt", "kana": "います[có]", "kanji": "", "vi": "có [con]: こどもが います (II)" },
-    { "g": "dt", "kana": "います[ở]", "kanji": "", "vi": "ở [Nhật]: にほんに います (II)" },
-    { "g": "dt", "kana": "かかります", "kanji": "", "vi": "mất, tốn (thời gian, tiền bạc) (I)" },
+    { "g": "dt", "kana": "います[có]", "kanji": "", "vi": "có [con]: こどもが います (II)", "tr": "vi" },
+    { "g": "dt", "kana": "います[ở]", "kanji": "", "vi": "ở [Nhật]: にほんに います (II)", "tr": "vt,vi" },
+    {
+      "g": "dt",
+      "kana": "かかります",
+      "kanji": "",
+      "vi": "mất, tốn (thời gian, tiền bạc) (I)",
+      "tr": "vi"
+    },
     {
       "g": "dt",
       "kana": "やすみます",
       "kanji": "休みます",
       "vi": "nghỉ [làm việc]: かいしゃを やすみます (I)",
+      "tr": "vi",
       "hv": "HƯU"
     },
     { "g": "kh", "kana": "ひとつ", "kanji": "1つ", "vi": "một cái (dùng để đếm đồ vật)" },

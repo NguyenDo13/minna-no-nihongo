@@ -9,27 +9,56 @@
     "tk": { "name": "Chức danh", "hue": 170 }
   },
   "words": [
-    { "g": "dt", "kana": "おもいます", "kanji": "思います", "vi": "nghĩ (I)", "hv": "TƯ" },
-    { "g": "dt", "kana": "いいます", "kanji": "言います", "vi": "nói (I)", "hv": "NGÔN" },
-    { "g": "dt", "kana": "かちます", "kanji": "勝ちます", "vi": "thắng (I)", "hv": "THẮNG" },
-    { "g": "dt", "kana": "まけます", "kanji": "負けます", "vi": "thua (II)", "hv": "PHỤ" },
+    { "g": "dt", "kana": "おもいます", "kanji": "思います", "vi": "nghĩ (I)", "tr": "vt", "hv": "TƯ" },
+    { "g": "dt", "kana": "いいます", "kanji": "言います", "vi": "nói (I)", "tr": "vt", "hv": "NGÔN" },
+    { "g": "dt", "kana": "かちます", "kanji": "勝ちます", "vi": "thắng (I)", "tr": "vi", "hv": "THẮNG" },
+    { "g": "dt", "kana": "まけます", "kanji": "負けます", "vi": "thua (II)", "tr": "vi", "hv": "PHỤ" },
     {
       "g": "dt",
       "kana": "あります",
       "kanji": "",
-      "vi": "[lễ hội] được tổ chức, diễn ra: おまつりが あります (I)"
+      "vi": "[lễ hội] được tổ chức, diễn ra: おまつりが あります (I)",
+      "tr": "vi"
     },
     {
       "g": "dt",
       "kana": "やくに たちます",
       "kanji": "役に 立ちます",
       "vi": "hữu ích, giúp ích (I)",
+      "tr": "vi",
       "hv": "DỊCH-LẬP"
     },
-    { "g": "dt", "kana": "うごきます", "kanji": "動きます", "vi": "chuyển động, chạy (I)", "hv": "ĐỘNG" },
-    { "g": "dt", "kana": "やめます", "kanji": "", "vi": "bỏ, thôi [việc công ty]: かいしゃを やめます (II)" },
-    { "g": "dt", "kana": "きを つけます", "kanji": "気を つけます", "vi": "chú ý, bảo trọng (II)", "hv": "KHÍ" },
-    { "g": "dt", "kana": "りゅうがくします", "kanji": "留学します", "vi": "du học (III)", "hv": "LƯU-HỌC" },
+    {
+      "g": "dt",
+      "kana": "うごきます",
+      "kanji": "動きます",
+      "vi": "chuyển động, chạy (I)",
+      "tr": "vi",
+      "hv": "ĐỘNG"
+    },
+    {
+      "g": "dt",
+      "kana": "やめます",
+      "kanji": "",
+      "vi": "bỏ, thôi [việc công ty]: かいしゃを やめます (II)",
+      "tr": "vt"
+    },
+    {
+      "g": "dt",
+      "kana": "きを つけます",
+      "kanji": "気を つけます",
+      "vi": "chú ý, bảo trọng (II)",
+      "tr": "vt",
+      "hv": "KHÍ"
+    },
+    {
+      "g": "dt",
+      "kana": "りゅうがくします",
+      "kanji": "留学します",
+      "vi": "du học (III)",
+      "tr": "vi",
+      "hv": "LƯU-HỌC"
+    },
     { "g": "tn", "kana": "むだ[な]", "kanji": "", "vi": "lãng phí, vô ích" },
     { "g": "tn", "kana": "ふべん[な]", "kanji": "不便[な]", "vi": "bất tiện", "hv": "BẤT-TIỆN" },
     {

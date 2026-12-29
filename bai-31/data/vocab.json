@@ -13,6 +13,7 @@
       "kana": "つづけます",
       "kanji": "続けます",
       "vi": "tiếp tục (II). Bạn ghi: Hán Việt (tiếp) tục, âm on ぞく (連続: れんぞく - liên tục); 続きます: được tiếp tục",
+      "tr": "vt",
       "hv": "TỤC"
     },
     {
@@ -20,6 +21,7 @@
       "kana": "みつけます",
       "kanji": "見つけます",
       "vi": "tìm thấy (II). Sách ghi \"tìm\", bạn ghi thêm \"thấy\"",
+      "tr": "vt",
       "hv": "KIẾN"
     },
     {
@@ -27,6 +29,7 @@
       "kana": "とります",
       "kanji": "取ります",
       "vi": "xin [nghỉ]: やすみを とります (I). Bạn ghi: take a day off",
+      "tr": "vt",
       "hv": "THỦ"
     },
     {
@@ -34,14 +37,23 @@
       "kana": "うけます",
       "kanji": "受けます",
       "vi": "dự [thi]: しけんを うけます (II). Bạn ghi thêm: 受かります (thi đỗ)",
+      "tr": "vt",
       "hv": "THỤ"
     },
-    { "g": "dt", "kana": "もうしこみます", "kanji": "申し込みます", "vi": "đăng ký (I)", "hv": "THÂN-NHẬP" },
+    {
+      "g": "dt",
+      "kana": "もうしこみます",
+      "kanji": "申し込みます",
+      "vi": "đăng ký (I)",
+      "tr": "vt",
+      "hv": "THÂN-NHẬP"
+    },
     {
       "g": "dt",
       "kana": "きゅうけいします",
       "kanji": "休憩します",
       "vi": "nghỉ giải lao (III)",
+      "tr": "vi",
       "hv": "HƯU-KHẾ"
     },
     { "g": "kh", "kana": "れんきゅう", "kanji": "連休", "vi": "ngày nghỉ liên tục", "hv": "LIÊN-HƯU" },
@@ -130,6 +142,7 @@
       "kana": "のこります",
       "kanji": "残ります",
       "vi": "ở lại, còn (I). Hán Việt: tàn",
+      "tr": "vi",
       "hv": "TÀN"
     },
     {
@@ -146,6 +159,7 @@
       "kana": "そつぎょうします",
       "kanji": "卒業します",
       "vi": "tốt nghiệp (III)",
+      "tr": "vi",
       "hv": "TỐT-NGHIỆP"
     },
     {
@@ -157,7 +171,7 @@
     },
     { "g": "dh", "kana": "いや[な]", "kanji": "嫌[な]", "vi": "chán", "hv": "HIỀM" },
     { "g": "dh", "kana": "そら", "kanji": "空", "vi": "bầu trời", "hv": "KHÔNG" },
-    { "g": "dh", "kana": "とじます", "kanji": "閉じます", "vi": "nhắm (II)", "hv": "BẾ" },
+    { "g": "dh", "kana": "とじます", "kanji": "閉じます", "vi": "nhắm (II)", "tr": "vt,vi", "hv": "BẾ" },
     { "g": "dh", "kana": "とかい", "kanji": "都会", "vi": "thành phố. Hán Việt: đô hội", "hv": "ĐÔ-HỘI" },
     { "g": "dh", "kana": "こどもたち", "kanji": "子どもたち", "vi": "trẻ con, bọn trẻ", "hv": "TỬ" },
     { "g": "dh", "kana": "じゆうに", "kanji": "自由に", "vi": "thoải mái. Hán Việt: tự do", "hv": "TỰ-DO" },

@@ -7,21 +7,29 @@
     "dh": { "name": "Đọc hiểu", "hue": 25 }
   },
   "words": [
-    { "g": "dt", "kana": "いただきます", "kanji": "", "vi": "nhận (khiêm nhường ngữ của もらいます) (I)" },
-    { "g": "dt", "kana": "くださいます", "kanji": "", "vi": "cho (kính ngữ của くれます) (I)" },
+    {
+      "g": "dt",
+      "kana": "いただきます",
+      "kanji": "",
+      "vi": "nhận (khiêm nhường ngữ của もらいます) (I)",
+      "tr": "vt"
+    },
+    { "g": "dt", "kana": "くださいます", "kanji": "", "vi": "cho (kính ngữ của くれます) (I)", "tr": "vt" },
     {
       "g": "dt",
       "kana": "やります",
       "kanji": "",
-      "vi": "cho (dùng với người kém tuổi hơn, người dưới, động vật, thực vật) (I)"
+      "vi": "cho (dùng với người kém tuổi hơn, người dưới, động vật, thực vật) (I)",
+      "tr": "vt"
     },
-    { "g": "dt", "kana": "あげます", "kanji": "上げます", "vi": "tăng (II)", "hv": "THƯỢNG" },
-    { "g": "dt", "kana": "さげます", "kanji": "下げます", "vi": "giảm (II)", "hv": "HẠ" },
+    { "g": "dt", "kana": "あげます", "kanji": "上げます", "vi": "tăng (II)", "tr": "vt", "hv": "THƯỢNG" },
+    { "g": "dt", "kana": "さげます", "kanji": "下げます", "vi": "giảm (II)", "tr": "vt", "hv": "HẠ" },
     {
       "g": "dt",
       "kana": "しんせつに します",
       "kanji": "親切に します",
       "vi": "thân thiện, thân thiết (III)",
+      "tr": "vt,vi",
       "hv": "THÂN-THIẾT"
     },
     { "g": "kh", "kana": "かわいい", "kanji": "", "vi": "dễ thương" },
@@ -119,12 +127,19 @@
     { "g": "dh", "kana": "ある 〜", "kanji": "", "vi": "một 〜 nọ" },
     { "g": "dh", "kana": "おとこ", "kanji": "男", "vi": "người con trai", "hv": "NAM" },
     { "g": "dh", "kana": "こどもたち", "kanji": "子どもたち", "vi": "những đứa trẻ, bọn trẻ", "hv": "TỬ" },
-    { "g": "dh", "kana": "いじめます", "kanji": "", "vi": "bắt nạt (II)" },
+    { "g": "dh", "kana": "いじめます", "kanji": "", "vi": "bắt nạt (II)", "tr": "vt" },
     { "g": "dh", "kana": "かめ", "kanji": "", "vi": "con rùa" },
-    { "g": "dh", "kana": "たすけます", "kanji": "助けます", "vi": "giúp, giúp đỡ (II)", "hv": "TRỢ" },
+    {
+      "g": "dh",
+      "kana": "たすけます",
+      "kanji": "助けます",
+      "vi": "giúp, giúp đỡ (II)",
+      "tr": "vt",
+      "hv": "TRỢ"
+    },
     { "g": "dh", "kana": "やさしい", "kanji": "優しい", "vi": "hiền lành", "hv": "ƯU" },
     { "g": "dh", "kana": "おひめさま", "kanji": "お姫様", "vi": "nàng công chúa", "hv": "CƠ-DẠNG" },
-    { "g": "dh", "kana": "くらします", "kanji": "暮らします", "vi": "sinh sống (I)", "hv": "MỘ" },
+    { "g": "dh", "kana": "くらします", "kanji": "暮らします", "vi": "sinh sống (I)", "tr": "vi", "hv": "MỘ" },
     { "g": "dh", "kana": "りく", "kanji": "陸", "vi": "đất liền", "hv": "LỤC" },
     { "g": "dh", "kana": "すると", "kanji": "", "vi": "khi đó" },
     { "g": "dh", "kana": "けむり", "kanji": "煙", "vi": "khói", "hv": "YÊN" },

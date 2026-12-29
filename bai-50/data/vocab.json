@@ -12,28 +12,38 @@
       "kana": "まいります",
       "kanji": "参ります",
       "vi": "đi, đến (khiêm nhường ngữ của いきます, きます) (I)",
+      "tr": "vi",
       "hv": "THAM"
     },
-    { "g": "dt", "kana": "おります", "kanji": "", "vi": "ở (khiêm nhường ngữ của います) (I)" },
+    { "g": "dt", "kana": "おります", "kanji": "", "vi": "ở (khiêm nhường ngữ của います) (I)", "tr": "vi" },
     {
       "g": "dt",
       "kana": "いただきます",
       "kanji": "",
-      "vi": "ăn, uống, nhận (khiêm nhường ngữ của たべます, のみます, もらいます) (I)"
+      "vi": "ăn, uống, nhận (khiêm nhường ngữ của たべます, のみます, もらいます) (I)",
+      "tr": "vt"
     },
     {
       "g": "dt",
       "kana": "もうします",
       "kanji": "申します",
       "vi": "nói, tên là 〜 (khiêm nhường ngữ của いいます) (I)",
+      "tr": "vt",
       "hv": "THÂN"
     },
-    { "g": "dt", "kana": "いたします", "kanji": "", "vi": "làm (khiêm nhường ngữ của します) (I)" },
+    {
+      "g": "dt",
+      "kana": "いたします",
+      "kanji": "",
+      "vi": "làm (khiêm nhường ngữ của します) (I)",
+      "tr": "vt"
+    },
     {
       "g": "dt",
       "kana": "はいけんします",
       "kanji": "拝見します",
       "vi": "xem (khiêm nhường ngữ của みます) (III)",
+      "tr": "vt",
       "hv": "BÁI-KIẾN"
     },
     {
@@ -41,6 +51,7 @@
       "kana": "ぞんじます",
       "kanji": "存じます",
       "vi": "biết (khiêm nhường ngữ của しります) (II)",
+      "tr": "vt",
       "hv": "TỒN"
     },
     {
@@ -48,6 +59,7 @@
       "kana": "うかがいます",
       "kanji": "伺います",
       "vi": "hỏi, đến thăm (khiêm nhường ngữ của ききます, いきます) (I)",
+      "tr": "vt",
       "hv": "TỨ"
     },
     {
@@ -55,22 +67,58 @@
       "kana": "おめに かかります",
       "kanji": "お目に かかります",
       "vi": "gặp (khiêm nhường ngữ của あいます) (I)",
+      "tr": "vi",
       "hv": "MỤC"
     },
-    { "g": "dt", "kana": "いれます", "kanji": "", "vi": "pha [cà phê]: コーヒーを いれます (II)" },
-    { "g": "dt", "kana": "よういします", "kanji": "用意します", "vi": "chuẩn bị sẵn (III)", "hv": "DỤNG-Ý" },
-    { "g": "dt", "kana": "きんちょうします", "kanji": "緊張します", "vi": "hồi hộp (III)", "hv": "KHẨN-TRƯƠNG" },
-    { "g": "dt", "kana": "かないます", "kanji": "", "vi": "thành hiện thực [mơ ước ~]: ゆめが かないます (I)" },
-    { "g": "dt", "kana": "おうえんします", "kanji": "応援します", "vi": "động viên (III)", "hv": "ỨNG-VIÊN" },
-    { "g": "dt", "kana": "かんしゃします", "kanji": "感謝します", "vi": "cám ơn (III)", "hv": "CẢM-TẠ" },
+    { "g": "dt", "kana": "いれます", "kanji": "", "vi": "pha [cà phê]: コーヒーを いれます (II)", "tr": "vt" },
+    {
+      "g": "dt",
+      "kana": "よういします",
+      "kanji": "用意します",
+      "vi": "chuẩn bị sẵn (III)",
+      "tr": "vt",
+      "hv": "DỤNG-Ý"
+    },
+    {
+      "g": "dt",
+      "kana": "きんちょうします",
+      "kanji": "緊張します",
+      "vi": "hồi hộp (III)",
+      "tr": "vi",
+      "hv": "KHẨN-TRƯƠNG"
+    },
+    {
+      "g": "dt",
+      "kana": "かないます",
+      "kanji": "",
+      "vi": "thành hiện thực [mơ ước ~]: ゆめが かないます (I)",
+      "tr": "vi"
+    },
+    {
+      "g": "dt",
+      "kana": "おうえんします",
+      "kanji": "応援します",
+      "vi": "động viên (III)",
+      "tr": "vt",
+      "hv": "ỨNG-VIÊN"
+    },
+    {
+      "g": "dt",
+      "kana": "かんしゃします",
+      "kanji": "感謝します",
+      "vi": "cám ơn (III)",
+      "tr": "vi",
+      "hv": "CẢM-TẠ"
+    },
     {
       "g": "dt",
       "kana": "めいわくを かけます",
       "kanji": "迷惑を かけます",
       "vi": "làm phiền (II)",
+      "tr": "vt",
       "hv": "MÊ-HOẶC"
     },
-    { "g": "dt", "kana": "いかします", "kanji": "生かします", "vi": "phát huy (I)", "hv": "SINH" },
+    { "g": "dt", "kana": "いかします", "kanji": "生かします", "vi": "phát huy (I)", "tr": "vt", "hv": "SINH" },
     { "g": "kh", "kana": "わたくし", "kanji": "私", "vi": "tôi (khiêm nhường ngữ của わたし)", "hv": "TƯ" },
     { "g": "kh", "kana": "ガイド", "kanji": "", "vi": "hướng dẫn viên du lịch" },
     { "g": "kh", "kana": "メールアドレス", "kanji": "", "vi": "địa chỉ email" },

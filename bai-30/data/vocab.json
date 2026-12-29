@@ -7,18 +7,39 @@
     "hj": { "name": "Trường hợp khẩn cấp", "hue": 170 }
   },
   "words": [
-    { "g": "dt", "kana": "はります", "kanji": "", "vi": "dán (I)" },
-    { "g": "dt", "kana": "かけます", "kanji": "掛けます", "vi": "treo (II)", "hv": "QUẢI" },
-    { "g": "dt", "kana": "かざります", "kanji": "飾ります", "vi": "trang trí (I)", "hv": "SỨC" },
-    { "g": "dt", "kana": "ならべます", "kanji": "並べます", "vi": "sắp xếp (II)", "hv": "TỊNH" },
-    { "g": "dt", "kana": "うえます", "kanji": "植えます", "vi": "trồng (II)", "hv": "THỰC" },
-    { "g": "dt", "kana": "もどします", "kanji": "戻します", "vi": "để lại (I)", "hv": "LỆ" },
-    { "g": "dt", "kana": "まとめます", "kanji": "", "vi": "thu dọn (hành lý) (II)" },
-    { "g": "dt", "kana": "しまいます", "kanji": "", "vi": "cất (I)" },
-    { "g": "dt", "kana": "きめます", "kanji": "決めます", "vi": "quyết định (II)", "hv": "QUYẾT" },
-    { "g": "dt", "kana": "よしゅうします", "kanji": "予習します", "vi": "chuẩn bị bài (III)", "hv": "DỰ-TẬP" },
-    { "g": "dt", "kana": "ふくしゅうします", "kanji": "復習します", "vi": "ôn tập (III)", "hv": "PHỤC-TẬP" },
-    { "g": "dt", "kana": "そのままに します", "kanji": "", "vi": "để nguyên như thế (III)" },
+    { "g": "dt", "kana": "はります", "kanji": "", "vi": "dán (I)", "tr": "vt" },
+    { "g": "dt", "kana": "かけます", "kanji": "掛けます", "vi": "treo (II)", "tr": "vt", "hv": "QUẢI" },
+    { "g": "dt", "kana": "かざります", "kanji": "飾ります", "vi": "trang trí (I)", "tr": "vt", "hv": "SỨC" },
+    { "g": "dt", "kana": "ならべます", "kanji": "並べます", "vi": "sắp xếp (II)", "tr": "vt", "hv": "TỊNH" },
+    { "g": "dt", "kana": "うえます", "kanji": "植えます", "vi": "trồng (II)", "tr": "vt", "hv": "THỰC" },
+    { "g": "dt", "kana": "もどします", "kanji": "戻します", "vi": "để lại (I)", "tr": "vt", "hv": "LỆ" },
+    { "g": "dt", "kana": "まとめます", "kanji": "", "vi": "thu dọn (hành lý) (II)", "tr": "vt" },
+    { "g": "dt", "kana": "しまいます", "kanji": "", "vi": "cất (I)", "tr": "vt" },
+    {
+      "g": "dt",
+      "kana": "きめます",
+      "kanji": "決めます",
+      "vi": "quyết định (II)",
+      "tr": "vt",
+      "hv": "QUYẾT"
+    },
+    {
+      "g": "dt",
+      "kana": "よしゅうします",
+      "kanji": "予習します",
+      "vi": "chuẩn bị bài (III)",
+      "tr": "vt",
+      "hv": "DỰ-TẬP"
+    },
+    {
+      "g": "dt",
+      "kana": "ふくしゅうします",
+      "kanji": "復習します",
+      "vi": "ôn tập (III)",
+      "tr": "vt",
+      "hv": "PHỤC-TẬP"
+    },
+    { "g": "dt", "kana": "そのままに します", "kanji": "", "vi": "để nguyên như thế (III)", "tr": "vt,vi" },
     { "g": "kh", "kana": "じゅぎょう", "kanji": "授業", "vi": "giờ học", "hv": "THỤ-NGHIỆP" },
     { "g": "kh", "kana": "こうぎ", "kanji": "講義", "vi": "bài giảng", "hv": "GIẢNG-NGHĨA" },
     { "g": "kh", "kana": "ミーティング", "kanji": "", "vi": "cuộc họp" },
@@ -68,6 +89,7 @@
       "kana": "せいかつします",
       "kanji": "生活します",
       "vi": "sinh hoạt, sống (III)",
+      "tr": "vi",
       "hv": "SINH-HOẠT"
     },
     {
@@ -80,7 +102,14 @@
     { "g": "hc", "kana": "～とか、～とか", "kanji": "", "vi": "như (là) ~, như (là) ~" },
     { "g": "dh", "kana": "まるい", "kanji": "丸い", "vi": "tròn", "hv": "HOÀN" },
     { "g": "dh", "kana": "ある～", "kanji": "", "vi": "~ nọ" },
-    { "g": "dh", "kana": "ゆめを みます", "kanji": "夢を 見ます", "vi": "mơ (II)", "hv": "MỘNG-KIẾN" },
+    {
+      "g": "dh",
+      "kana": "ゆめを みます",
+      "kanji": "夢を 見ます",
+      "vi": "mơ (II)",
+      "tr": "vt",
+      "hv": "MỘNG-KIẾN"
+    },
     { "g": "dh", "kana": "うれしい", "kanji": "", "vi": "vui" },
     { "g": "dh", "kana": "いや[な]", "kanji": "嫌[な]", "vi": "ghét, không thích", "hv": "HIỀM" },
     { "g": "dh", "kana": "すると", "kanji": "", "vi": "khi đó" },
@@ -89,11 +118,12 @@
       "kana": "めが さめます",
       "kanji": "目が 覚めます",
       "vi": "thức giấc, tỉnh giấc (II)",
+      "tr": "vi",
       "hv": "MỤC-GIÁC"
     },
     { "g": "hj", "kana": "かぐ", "kanji": "家具", "vi": "đồ dùng nội thất", "hv": "GIA-CỤ" },
     { "g": "hj", "kana": "しょうかき", "kanji": "消火器", "vi": "bình cứu hỏa", "hv": "TIÊU-HỎA-KHÍ" },
-    { "g": "hj", "kana": "たくわえます", "kanji": "貯えます", "vi": "dự trữ (II)", "hv": "TRỮ" },
+    { "g": "hj", "kana": "たくわえます", "kanji": "貯えます", "vi": "dự trữ (II)", "tr": "vt", "hv": "TRỮ" },
     { "g": "hj", "kana": "ひなんばしょ", "kanji": "避難場所", "vi": "nơi lánh nạn", "hv": "TỴ-NẠN-TRƯỜNG-SỞ" },
     { "g": "hj", "kana": "れんらくさき", "kanji": "連絡先", "vi": "địa chỉ liên lạc", "hv": "LIÊN-LẠC-TIÊN" },
     {

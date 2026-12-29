@@ -7,13 +7,21 @@
     "kt": { "name": "Katakana gốc ngoại", "hue": 170 }
   },
   "words": [
-    { "g": "dt", "kana": "わたします", "kanji": "渡します", "vi": "đưa, trao (I)", "hv": "ĐỘ" },
-    { "g": "dt", "kana": "かえって きます", "kanji": "帰って 来ます", "vi": "trở về (III)", "hv": "QUY-LAI" },
+    { "g": "dt", "kana": "わたします", "kanji": "渡します", "vi": "đưa, trao (I)", "tr": "vt", "hv": "ĐỘ" },
+    {
+      "g": "dt",
+      "kana": "かえって きます",
+      "kanji": "帰って 来ます",
+      "vi": "trở về (III)",
+      "tr": "vi",
+      "hv": "QUY-LAI"
+    },
     {
       "g": "dt",
       "kana": "でます",
       "kanji": "出ます",
       "vi": "xuất phát, rời bến [xe buýt ~]: バスが でます (II)",
+      "tr": "vi",
       "hv": "XUẤT"
     },
     {
@@ -21,6 +29,7 @@
       "kana": "とどきます",
       "kanji": "届きます",
       "vi": "đến [hành lý ~]: 荷物が とどきます (I)",
+      "tr": "vi",
       "hv": "GIỚI"
     },
     {
@@ -28,6 +37,7 @@
       "kana": "にゅうがくします",
       "kanji": "入学します",
       "vi": "nhập học [đại học]: 大学に にゅうがくします (III)",
+      "tr": "vi",
       "hv": "NHẬP-HỌC"
     },
     {
@@ -35,20 +45,29 @@
       "kana": "そつぎょうします",
       "kanji": "卒業します",
       "vi": "tốt nghiệp [đại học]: 大学を そつぎょうします (III)",
+      "tr": "vi",
       "hv": "TỐT-NGHIỆP"
     },
-    { "g": "dt", "kana": "やきます", "kanji": "焼きます", "vi": "nướng (I)", "hv": "THIÊU" },
+    { "g": "dt", "kana": "やきます", "kanji": "焼きます", "vi": "nướng (I)", "tr": "vt", "hv": "THIÊU" },
     {
       "g": "dt",
       "kana": "やけます",
       "kanji": "焼けます",
       "vi": "nướng chín [bánh mì ~, thịt ~] (II)",
+      "tr": "vi",
       "hv": "THIÊU"
     },
-    { "g": "dt", "kana": "むかいます", "kanji": "向かいます", "vi": "đi đến đấy (I)", "hv": "HƯỚNG" },
-    { "g": "dt", "kana": "ついて います", "kanji": "", "vi": "may (II)" },
-    { "g": "dt", "kana": "ころびます", "kanji": "転びます", "vi": "ngã (I)", "hv": "CHUYỂN" },
-    { "g": "dt", "kana": "なります", "kanji": "鳴ります", "vi": "reng, kêu (I)", "hv": "MINH" },
+    {
+      "g": "dt",
+      "kana": "むかいます",
+      "kanji": "向かいます",
+      "vi": "đi đến đấy (I)",
+      "tr": "vi",
+      "hv": "HƯỚNG"
+    },
+    { "g": "dt", "kana": "ついて います", "kanji": "", "vi": "may (II)", "tr": "vi" },
+    { "g": "dt", "kana": "ころびます", "kanji": "転びます", "vi": "ngã (I)", "tr": "vi", "hv": "CHUYỂN" },
+    { "g": "dt", "kana": "なります", "kanji": "鳴ります", "vi": "reng, kêu (I)", "tr": "vi", "hv": "MINH" },
     { "g": "kh", "kana": "るす", "kanji": "留守", "vi": "vắng nhà, đi vắng", "hv": "LƯU-THỦ" },
     {
       "g": "kh",

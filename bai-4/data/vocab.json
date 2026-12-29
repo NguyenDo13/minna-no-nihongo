@@ -7,12 +7,40 @@
     "dp": { "name": "Điện thoại & thư tín", "hue": 170 }
   },
   "words": [
-    { "g": "dt", "kana": "おきます", "kanji": "起きます", "vi": "dậy, thức dậy (II)", "hv": "KHỞI" },
-    { "g": "dt", "kana": "ねます", "kanji": "寝ます", "vi": "ngủ, đi ngủ (II)", "hv": "TẨM" },
-    { "g": "dt", "kana": "はたらきます", "kanji": "働きます", "vi": "làm việc (I)", "hv": "ĐỘNG" },
-    { "g": "dt", "kana": "やすみます", "kanji": "休みます", "vi": "nghỉ, nghỉ ngơi (I)", "hv": "HƯU" },
-    { "g": "dt", "kana": "べんきょうします", "kanji": "勉強します", "vi": "học (III)", "hv": "MIỄN-CƯỜNG" },
-    { "g": "dt", "kana": "おわります", "kanji": "終わります", "vi": "hết, kết thúc, xong (I)", "hv": "CHUNG" },
+    {
+      "g": "dt",
+      "kana": "おきます",
+      "kanji": "起きます",
+      "vi": "dậy, thức dậy (II)",
+      "tr": "vi",
+      "hv": "KHỞI"
+    },
+    { "g": "dt", "kana": "ねます", "kanji": "寝ます", "vi": "ngủ, đi ngủ (II)", "tr": "vi", "hv": "TẨM" },
+    { "g": "dt", "kana": "はたらきます", "kanji": "働きます", "vi": "làm việc (I)", "tr": "vi", "hv": "ĐỘNG" },
+    {
+      "g": "dt",
+      "kana": "やすみます",
+      "kanji": "休みます",
+      "vi": "nghỉ, nghỉ ngơi (I)",
+      "tr": "vi",
+      "hv": "HƯU"
+    },
+    {
+      "g": "dt",
+      "kana": "べんきょうします",
+      "kanji": "勉強します",
+      "vi": "học (III)",
+      "tr": "vt",
+      "hv": "MIỄN-CƯỜNG"
+    },
+    {
+      "g": "dt",
+      "kana": "おわります",
+      "kanji": "終わります",
+      "vi": "hết, kết thúc, xong (I)",
+      "tr": "vi",
+      "hv": "CHUNG"
+    },
     { "g": "kh", "kana": "デパート", "kanji": "", "vi": "bách hóa" },
     { "g": "kh", "kana": "ぎんこう", "kanji": "銀行", "vi": "ngân hàng", "hv": "NGÂN-HÀNG" },
     { "g": "kh", "kana": "ゆうびんきょく", "kanji": "郵便局", "vi": "bưu điện", "hv": "BƯU-TIỆN-CỤC" },

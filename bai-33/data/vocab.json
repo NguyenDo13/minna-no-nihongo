@@ -7,15 +7,16 @@
     "dh": { "name": "Đọc hiểu", "hue": 25 }
   },
   "words": [
-    { "g": "dt", "kana": "にげます", "kanji": "逃げます", "vi": "trốn (II)", "hv": "ĐÀO" },
-    { "g": "dt", "kana": "さわぎます", "kanji": "騒ぎます", "vi": "làm ồn (I)", "hv": "TAO" },
-    { "g": "dt", "kana": "あきらめます", "kanji": "", "vi": "bỏ cuộc, từ bỏ (II)" },
-    { "g": "dt", "kana": "なげます", "kanji": "投げます", "vi": "ném (II)", "hv": "ĐẦU" },
+    { "g": "dt", "kana": "にげます", "kanji": "逃げます", "vi": "trốn (II)", "tr": "vi", "hv": "ĐÀO" },
+    { "g": "dt", "kana": "さわぎます", "kanji": "騒ぎます", "vi": "làm ồn (I)", "tr": "vi", "hv": "TAO" },
+    { "g": "dt", "kana": "あきらめます", "kanji": "", "vi": "bỏ cuộc, từ bỏ (II)", "tr": "vt" },
+    { "g": "dt", "kana": "なげます", "kanji": "投げます", "vi": "ném (II)", "tr": "vt", "hv": "ĐẦU" },
     {
       "g": "dt",
       "kana": "まもります",
       "kanji": "守ります",
       "vi": "giữ (lời hứa), tuân thủ (quy tắc) (I)",
+      "tr": "vt",
       "hv": "THỦ"
     },
     {
@@ -23,6 +24,7 @@
       "kana": "はじまります",
       "kanji": "始まります",
       "vi": "bắt đầu [lễ]: しきが はじまります (I)",
+      "tr": "vi",
       "hv": "THỦY"
     },
     {
@@ -30,6 +32,7 @@
       "kana": "しゅっせきします",
       "kanji": "出席します",
       "vi": "dự [họp]: かいぎに しゅっせきします (III)",
+      "tr": "vi",
       "hv": "XUẤT-TỊCH"
     },
     {
@@ -37,6 +40,7 @@
       "kana": "つたえます",
       "kanji": "伝えます",
       "vi": "nói lại, truyền đạt lại (II)",
+      "tr": "vt",
       "hv": "TRUYỀN"
     },
     {
@@ -44,12 +48,27 @@
       "kana": "ちゅういします",
       "kanji": "注意します",
       "vi": "chú ý [xe ô tô]: くるまに ちゅういします (III)",
+      "tr": "vi",
       "hv": "CHÚ-Ý"
     },
-    { "g": "dt", "kana": "はずします", "kanji": "外します", "vi": "rời [ghế]: せきを はずします (I)", "hv": "NGOẠI" },
-    { "g": "dt", "kana": "もどります", "kanji": "戻ります", "vi": "trở lại, quay trở lại (I)", "hv": "LỆ" },
-    { "g": "dt", "kana": "あります", "kanji": "", "vi": "có [điện thoại]: でんわが あります (I)" },
-    { "g": "dt", "kana": "リサイクルします", "kanji": "", "vi": "tái chế (III)" },
+    {
+      "g": "dt",
+      "kana": "はずします",
+      "kanji": "外します",
+      "vi": "rời [ghế]: せきを はずします (I)",
+      "tr": "vt",
+      "hv": "NGOẠI"
+    },
+    {
+      "g": "dt",
+      "kana": "もどります",
+      "kanji": "戻ります",
+      "vi": "trở lại, quay trở lại (I)",
+      "tr": "vi",
+      "hv": "LỆ"
+    },
+    { "g": "dt", "kana": "あります", "kanji": "", "vi": "có [điện thoại]: でんわが あります (I)", "tr": "vi" },
+    { "g": "dt", "kana": "リサイクルします", "kanji": "", "vi": "tái chế (III)", "tr": "vt" },
     { "g": "kh", "kana": "だめ[な]", "kanji": "", "vi": "không được" },
     { "g": "kh", "kana": "おなじ", "kanji": "同じ", "vi": "giống", "hv": "ĐỒNG" },
     { "g": "kh", "kana": "けいさつ", "kanji": "警察", "vi": "cảnh sát, sở cảnh sát", "hv": "CẢNH-SÁT" },
@@ -91,12 +110,13 @@
     },
     { "g": "hc", "kana": "ばっきん", "kanji": "罰金", "vi": "tiền phạt", "hv": "PHẠT-KIM" },
     { "g": "dh", "kana": "じしん", "kanji": "地震", "vi": "động đất", "hv": "ĐỊA-CHẤN" },
-    { "g": "dh", "kana": "おきます", "kanji": "起きます", "vi": "xảy ra (II)", "hv": "KHỞI" },
+    { "g": "dh", "kana": "おきます", "kanji": "起きます", "vi": "xảy ra (II)", "tr": "vi", "hv": "KHỞI" },
     {
       "g": "dh",
       "kana": "たすけあいます",
       "kanji": "助け合います",
       "vi": "giúp đỡ lẫn nhau (I)",
+      "tr": "vi",
       "hv": "TRỢ-HỢP"
     },
     { "g": "dh", "kana": "もともと", "kanji": "", "vi": "vốn là, nguyên là" },

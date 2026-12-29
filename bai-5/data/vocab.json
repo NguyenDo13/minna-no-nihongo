@@ -7,9 +7,9 @@
     "sj": { "name": "Ngày nghỉ quốc gia", "hue": 170 }
   },
   "words": [
-    { "g": "dt", "kana": "いきます", "kanji": "行きます", "vi": "đi (I)", "hv": "HÀNH" },
-    { "g": "dt", "kana": "きます", "kanji": "来ます", "vi": "đến (III)", "hv": "LAI" },
-    { "g": "dt", "kana": "かえります", "kanji": "帰ります", "vi": "về (I)", "hv": "QUY" },
+    { "g": "dt", "kana": "いきます", "kanji": "行きます", "vi": "đi (I)", "tr": "vi", "hv": "HÀNH" },
+    { "g": "dt", "kana": "きます", "kanji": "来ます", "vi": "đến (III)", "tr": "vi", "hv": "LAI" },
+    { "g": "dt", "kana": "かえります", "kanji": "帰ります", "vi": "về (I)", "tr": "vi", "hv": "QUY" },
     { "g": "kh", "kana": "がっこう", "kanji": "学校", "vi": "trường học", "hv": "HỌC-HIỆU" },
     { "g": "kh", "kana": "スーパー", "kanji": "", "vi": "siêu thị" },
     { "g": "kh", "kana": "えき", "kanji": "駅", "vi": "ga, nhà ga", "hv": "DỊCH" },

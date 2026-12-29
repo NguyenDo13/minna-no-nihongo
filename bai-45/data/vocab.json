@@ -7,19 +7,34 @@
     "bv": { "name": "Bệnh viện", "hue": 170 }
   },
   "words": [
-    { "g": "dt", "kana": "しんじます", "kanji": "信じます", "vi": "tin (II)", "hv": "TÍN" },
-    { "g": "dt", "kana": "キャンセルします", "kanji": "", "vi": "hủy (III)" },
-    { "g": "dt", "kana": "しらせます", "kanji": "知らせます", "vi": "thông báo (II)", "hv": "TRI" },
-    { "g": "dt", "kana": "ゆうしょうします", "kanji": "優勝します", "vi": "chiến thắng (III)", "hv": "ƯU-THẮNG" },
+    { "g": "dt", "kana": "しんじます", "kanji": "信じます", "vi": "tin (II)", "tr": "vt", "hv": "TÍN" },
+    { "g": "dt", "kana": "キャンセルします", "kanji": "", "vi": "hủy (III)", "tr": "vt" },
+    {
+      "g": "dt",
+      "kana": "しらせます",
+      "kanji": "知らせます",
+      "vi": "thông báo (II)",
+      "tr": "vt",
+      "hv": "TRI"
+    },
+    {
+      "g": "dt",
+      "kana": "ゆうしょうします",
+      "kanji": "優勝します",
+      "vi": "chiến thắng (III)",
+      "tr": "vi",
+      "hv": "ƯU-THẮNG"
+    },
     {
       "g": "dt",
       "kana": "めが さめます",
       "kanji": "目が 覚めます",
       "vi": "tỉnh giấc, thức giấc (II)",
+      "tr": "vi",
       "hv": "MỤC-GIÁC"
     },
-    { "g": "dt", "kana": "なります", "kanji": "鳴ります", "vi": "kêu (I)", "hv": "MINH" },
-    { "g": "dt", "kana": "セットします", "kanji": "", "vi": "đặt (giờ) (III)" },
+    { "g": "dt", "kana": "なります", "kanji": "鳴ります", "vi": "kêu (I)", "tr": "vi", "hv": "MINH" },
+    { "g": "dt", "kana": "セットします", "kanji": "", "vi": "đặt (giờ) (III)", "tr": "vt" },
     { "g": "kh", "kana": "ほしょうしょ", "kanji": "保証書", "vi": "phiếu bảo hành", "hv": "BẢO-CHỨNG-THƯ" },
     { "g": "kh", "kana": "りょうしゅうしょ", "kanji": "領収書", "vi": "hóa đơn", "hv": "LÃNH-THU-THƯ" },
     { "g": "kh", "kana": "キャンプ", "kanji": "", "vi": "cắm trại" },

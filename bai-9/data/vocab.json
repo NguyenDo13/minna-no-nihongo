@@ -7,8 +7,8 @@
     "gn": { "name": "Âm nhạc, thể thao & điện ảnh", "hue": 170 }
   },
   "words": [
-    { "g": "dt", "kana": "わかります", "kanji": "", "vi": "hiểu, nắm được (I)" },
-    { "g": "dt", "kana": "あります", "kanji": "", "vi": "có (sở hữu) (I)" },
+    { "g": "dt", "kana": "わかります", "kanji": "", "vi": "hiểu, nắm được (I)", "tr": "vi" },
+    { "g": "dt", "kana": "あります", "kanji": "", "vi": "có (sở hữu) (I)", "tr": "vi" },
     { "g": "tn", "kana": "すき[な]", "kanji": "好き[な]", "vi": "thích", "hv": "HẢO" },
     { "g": "tn", "kana": "きらい[な]", "kanji": "嫌い[な]", "vi": "ghét, không thích", "hv": "HIỀM" },
     { "g": "tn", "kana": "じょうず[な]", "kanji": "上手[な]", "vi": "giỏi, khéo", "hv": "THƯỢNG-THỦ" },

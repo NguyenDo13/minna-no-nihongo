@@ -16,31 +16,82 @@
       "vi": "vận động (nhóm III)",
       "hv": "VẬN-ĐỘNG"
     },
-    { "g": "dt", "kana": "せいこうします", "kanji": "成功します", "vi": "thành công (III)", "hv": "THÀNH-CÔNG" },
+    {
+      "g": "dt",
+      "kana": "せいこうします",
+      "kanji": "成功します",
+      "vi": "thành công (III)",
+      "tr": "vi",
+      "hv": "THÀNH-CÔNG"
+    },
     {
       "g": "dt",
       "kana": "しっぱいします",
       "kanji": "失敗します",
       "vi": "thất bại, trượt [kỳ thi] (III)",
+      "tr": "vt,vi",
       "hv": "THẤT-BẠI"
     },
-    { "g": "dt", "kana": "ごうかくします", "kanji": "合格します", "vi": "đỗ [kỳ thi] (III)", "hv": "HỢP-CÁCH" },
-    { "g": "dt", "kana": "やみます", "kanji": "", "vi": "tạnh [mưa] (I)" },
-    { "g": "dt", "kana": "はれます", "kanji": "晴れます", "vi": "quang đãng (II)", "hv": "TÌNH" },
-    { "g": "dt", "kana": "くもります", "kanji": "曇ります", "vi": "có mây (I)", "hv": "ĐÀM" },
-    { "g": "dt", "kana": "つづきます", "kanji": "続きます", "vi": "kéo dài [sốt] (I)", "hv": "TỤC" },
-    { "g": "dt", "kana": "ひきます", "kanji": "", "vi": "bị cảm: かぜを ひきます (I)" },
-    { "g": "dt", "kana": "ひやします", "kanji": "冷やします", "vi": "làm mát, làm lạnh (I)", "hv": "LÃNH" },
-    { "g": "dt", "kana": "こみます", "kanji": "込みます", "vi": "đông [đường] (I)", "hv": "NHẬP" },
-    { "g": "dt", "kana": "すきます", "kanji": "", "vi": "vắng [đường] (I)" },
+    {
+      "g": "dt",
+      "kana": "ごうかくします",
+      "kanji": "合格します",
+      "vi": "đỗ [kỳ thi] (III)",
+      "tr": "vi",
+      "hv": "HỢP-CÁCH"
+    },
+    { "g": "dt", "kana": "やみます", "kanji": "", "vi": "tạnh [mưa] (I)", "tr": "vi" },
+    {
+      "g": "dt",
+      "kana": "はれます",
+      "kanji": "晴れます",
+      "vi": "quang đãng (II)",
+      "tr": "vi",
+      "hv": "TÌNH"
+    },
+    { "g": "dt", "kana": "くもります", "kanji": "曇ります", "vi": "có mây (I)", "tr": "vi", "hv": "ĐÀM" },
+    {
+      "g": "dt",
+      "kana": "つづきます",
+      "kanji": "続きます",
+      "vi": "kéo dài [sốt] (I)",
+      "tr": "vi",
+      "hv": "TỤC"
+    },
+    { "g": "dt", "kana": "ひきます", "kanji": "", "vi": "bị cảm: かぜを ひきます (I)", "tr": "vt" },
+    {
+      "g": "dt",
+      "kana": "ひやします",
+      "kanji": "冷やします",
+      "vi": "làm mát, làm lạnh (I)",
+      "tr": "vt",
+      "hv": "LÃNH"
+    },
+    {
+      "g": "dt",
+      "kana": "こみます",
+      "kanji": "込みます",
+      "vi": "đông [đường] (I)",
+      "tr": "vi",
+      "hv": "NHẬP"
+    },
+    { "g": "dt", "kana": "すきます", "kanji": "", "vi": "vắng [đường] (I)", "tr": "vi" },
     {
       "g": "dt",
       "kana": "でます",
       "kanji": "出ます",
       "vi": "tham gia [trận đấu], dự [tiệc] (II)",
+      "tr": "vi",
       "hv": "XUẤT"
     },
-    { "g": "dt", "kana": "むりを します", "kanji": "無理を します", "vi": "gắng sức (III)", "hv": "VÔ-LÝ" },
+    {
+      "g": "dt",
+      "kana": "むりを します",
+      "kanji": "無理を します",
+      "vi": "gắng sức (III)",
+      "tr": "vt",
+      "hv": "VÔ-LÝ"
+    },
     { "g": "tt", "kana": "じゅうぶん[な]", "kanji": "十分[な]", "vi": "đủ", "hv": "THẬP-PHÂN" },
     { "g": "tt", "kana": "おかしい", "kanji": "", "vi": "(kỳ) lạ, thú vị" },
     { "g": "tt", "kana": "うるさい", "kanji": "", "vi": "ồn ào" },
@@ -82,9 +133,16 @@
     { "g": "dh", "kana": "ほしうらない", "kanji": "星占い", "vi": "bói sao", "hv": "TINH-CHIÊM" },
     { "g": "dh", "kana": "おうしざ", "kanji": "牡牛座", "vi": "sao Kim Ngưu", "hv": "MẪU-NGƯU-TỌA" },
     { "g": "dh", "kana": "はたらきすぎ", "kanji": "働きすぎ", "vi": "làm việc quá sức", "hv": "ĐỘNG" },
-    { "g": "dh", "kana": "こまります", "kanji": "困ります", "vi": "khó khăn (I)", "hv": "KHỐN" },
+    { "g": "dh", "kana": "こまります", "kanji": "困ります", "vi": "khó khăn (I)", "tr": "vi", "hv": "KHỐN" },
     { "g": "dh", "kana": "たからくじ", "kanji": "宝くじ", "vi": "vé số, xổ số", "hv": "BẢO" },
-    { "g": "dh", "kana": "あたります", "kanji": "当たります", "vi": "trúng [xổ số] (I)", "hv": "ĐƯƠNG" },
+    {
+      "g": "dh",
+      "kana": "あたります",
+      "kanji": "当たります",
+      "vi": "trúng [xổ số] (I)",
+      "tr": "vi",
+      "hv": "ĐƯƠNG"
+    },
     { "g": "dh", "kana": "れんあい", "kanji": "恋愛", "vi": "tình yêu", "hv": "LUYẾN-ÁI" },
     { "g": "dh", "kana": "こいびと", "kanji": "恋人", "vi": "người yêu", "hv": "LUYẾN-NHÂN" },
     {

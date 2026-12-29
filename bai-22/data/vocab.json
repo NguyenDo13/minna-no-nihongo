@@ -7,12 +7,25 @@
     "tk": { "name": "Quần áo", "hue": 170 }
   },
   "words": [
-    { "g": "dt", "kana": "きます", "kanji": "着ます", "vi": "mặc (áo sơ mi, v.v.) (II)", "hv": "TRƯỚC" },
-    { "g": "dt", "kana": "はきます", "kanji": "", "vi": "đi, mặc (giày, quần âu, v.v.) (I)" },
-    { "g": "dt", "kana": "かぶります", "kanji": "", "vi": "đội (mũ, v.v.) (I)" },
-    { "g": "dt", "kana": "かけます", "kanji": "", "vi": "đeo [kính]: めがねを かけます (II)" },
-    { "g": "dt", "kana": "します", "kanji": "", "vi": "đeo [cà vạt]: ネクタイを します (III)" },
-    { "g": "dt", "kana": "うまれます", "kanji": "生まれます", "vi": "sinh ra (II)", "hv": "SINH" },
+    {
+      "g": "dt",
+      "kana": "きます",
+      "kanji": "着ます",
+      "vi": "mặc (áo sơ mi, v.v.) (II)",
+      "tr": "vt",
+      "hv": "TRƯỚC"
+    },
+    {
+      "g": "dt",
+      "kana": "はきます",
+      "kanji": "",
+      "vi": "đi, mặc (giày, quần âu, v.v.) (I)",
+      "tr": "vt"
+    },
+    { "g": "dt", "kana": "かぶります", "kanji": "", "vi": "đội (mũ, v.v.) (I)", "tr": "vt" },
+    { "g": "dt", "kana": "かけます", "kanji": "", "vi": "đeo [kính]: めがねを かけます (II)", "tr": "vt" },
+    { "g": "dt", "kana": "します", "kanji": "", "vi": "đeo [cà vạt]: ネクタイを します (III)", "tr": "vt" },
+    { "g": "dt", "kana": "うまれます", "kanji": "生まれます", "vi": "sinh ra (II)", "tr": "vi", "hv": "SINH" },
     { "g": "kh", "kana": "わたしたち", "kanji": "", "vi": "chúng tôi, chúng ta" },
     { "g": "kh", "kana": "コート", "kanji": "", "vi": "áo khoác" },
     { "g": "kh", "kana": "セーター", "kanji": "", "vi": "áo len" },

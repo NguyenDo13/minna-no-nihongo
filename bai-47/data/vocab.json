@@ -7,12 +7,20 @@
     "tt": { "name": "Từ tượng thanh & hình", "hue": 170 }
   },
   "words": [
-    { "g": "dt", "kana": "ふきます", "kanji": "吹きます", "vi": "thổi [gió ~]: かぜが ふきます (I)", "hv": "XUY" },
+    {
+      "g": "dt",
+      "kana": "ふきます",
+      "kanji": "吹きます",
+      "vi": "thổi [gió ~]: かぜが ふきます (I)",
+      "tr": "vi",
+      "hv": "XUY"
+    },
     {
       "g": "dt",
       "kana": "もえます",
       "kanji": "燃えます",
       "vi": "cháy [rác ~]: ごみが もえます (II)",
+      "tr": "vi",
       "hv": "NHIÊN"
     },
     {
@@ -20,6 +28,7 @@
       "kana": "なくなります",
       "kanji": "亡くなります",
       "vi": "qua đời (từ nói tránh của しにます) (I)",
+      "tr": "vi",
       "hv": "VONG"
     },
     {
@@ -27,6 +36,7 @@
       "kana": "あつまります",
       "kanji": "集まります",
       "vi": "tập trung [người ~]: ひとが あつまります (I)",
+      "tr": "vi",
       "hv": "TẬP"
     },
     {
@@ -34,23 +44,40 @@
       "kana": "わかれます",
       "kanji": "別れます",
       "vi": "chia tay [người ~]: ひとが わかれます (II)",
+      "tr": "vi",
       "hv": "BIỆT"
     },
     {
       "g": "dt",
       "kana": "します",
       "kanji": "",
-      "vi": "có [tiếng/âm thanh, vị, mùi]: おと／こえ／あじ／においが します (III)"
+      "vi": "có [tiếng/âm thanh, vị, mùi]: おと／こえ／あじ／においが します (III)",
+      "tr": "vi"
     },
     {
       "g": "dt",
       "kana": "こんやくします",
       "kanji": "婚約します",
       "vi": "đính ước, ăn hỏi (III)",
+      "tr": "vi",
       "hv": "HÔN-ƯỚC"
     },
-    { "g": "dt", "kana": "しりあいます", "kanji": "知り合います", "vi": "quen biết (I)", "hv": "TRI-HỢP" },
-    { "g": "dt", "kana": "せわを します", "kanji": "世話を します", "vi": "chăm sóc (III)", "hv": "THẾ-THOẠI" },
+    {
+      "g": "dt",
+      "kana": "しりあいます",
+      "kanji": "知り合います",
+      "vi": "quen biết (I)",
+      "tr": "vi",
+      "hv": "TRI-HỢP"
+    },
+    {
+      "g": "dt",
+      "kana": "せわを します",
+      "kanji": "世話を します",
+      "vi": "chăm sóc (III)",
+      "tr": "vt",
+      "hv": "THẾ-THOẠI"
+    },
     { "g": "kh", "kana": "きびしい", "kanji": "厳しい", "vi": "nghiêm khắc", "hv": "NGHIÊM" },
     { "g": "kh", "kana": "ひどい", "kanji": "", "vi": "khủng khiếp" },
     { "g": "kh", "kana": "こわい", "kanji": "怖い", "vi": "sợ, đáng sợ", "hv": "BỐ" },

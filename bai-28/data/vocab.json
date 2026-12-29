@@ -12,21 +12,37 @@
       "kana": "うれます",
       "kanji": "売れます",
       "vi": "bán chạy [bánh mì ~]: パンが うれます (II)",
+      "tr": "vi",
       "hv": "MẠI"
     },
-    { "g": "dt", "kana": "おどります", "kanji": "踊ります", "vi": "múa (I)", "hv": "DŨNG" },
-    { "g": "dt", "kana": "かみます", "kanji": "", "vi": "nhai, cắn (I)" },
-    { "g": "dt", "kana": "えらびます", "kanji": "選びます", "vi": "lựa, lựa chọn (I)", "hv": "TUYỂN" },
+    { "g": "dt", "kana": "おどります", "kanji": "踊ります", "vi": "múa (I)", "tr": "vi", "hv": "DŨNG" },
+    { "g": "dt", "kana": "かみます", "kanji": "", "vi": "nhai, cắn (I)", "tr": "vt" },
+    {
+      "g": "dt",
+      "kana": "えらびます",
+      "kanji": "選びます",
+      "vi": "lựa, lựa chọn (I)",
+      "tr": "vt",
+      "hv": "TUYỂN"
+    },
     {
       "g": "dt",
       "kana": "かよいます",
       "kanji": "通います",
       "vi": "đi học [đại học]: だいがくに かよいます (I)",
+      "tr": "vi",
       "hv": "THÔNG"
     },
-    { "g": "dt", "kana": "メモします", "kanji": "", "vi": "ghi lại, memo (III)" },
-    { "g": "dt", "kana": "さんかします", "kanji": "参加します", "vi": "tham gia (III)", "hv": "THAM-GIA" },
-    { "g": "dt", "kana": "さそいます", "kanji": "誘います", "vi": "mời (I)", "hv": "DỤ" },
+    { "g": "dt", "kana": "メモします", "kanji": "", "vi": "ghi lại, memo (III)", "tr": "vt" },
+    {
+      "g": "dt",
+      "kana": "さんかします",
+      "kanji": "参加します",
+      "vi": "tham gia (III)",
+      "tr": "vi",
+      "hv": "THAM-GIA"
+    },
+    { "g": "dt", "kana": "さそいます", "kanji": "誘います", "vi": "mời (I)", "tr": "vt", "hv": "DỤ" },
     { "g": "kh", "kana": "まじめ[な]", "kanji": "", "vi": "nghiêm túc, ngoan" },
     { "g": "kh", "kana": "ねっしん[な]", "kanji": "熱心[な]", "vi": "nhiệt tình", "hv": "NHIỆT-TÂM" },
     { "g": "kh", "kana": "えらい", "kanji": "偉い", "vi": "siêu, giỏi", "hv": "VĨ" },

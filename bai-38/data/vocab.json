@@ -12,17 +12,33 @@
       "kana": "さんかします",
       "kanji": "参加します",
       "vi": "tham gia [~ đi du lịch]: りょこうに さんかします (III)",
+      "tr": "vi",
       "hv": "THAM-GIA"
     },
-    { "g": "dt", "kana": "そだてます", "kanji": "育てます", "vi": "chăm sóc (II)", "hv": "DỤC" },
-    { "g": "dt", "kana": "はこびます", "kanji": "運びます", "vi": "vận chuyển (I)", "hv": "VẬN" },
-    { "g": "dt", "kana": "にゅういんします", "kanji": "入院します", "vi": "nhập viện (III)", "hv": "NHẬP-VIỆN" },
-    { "g": "dt", "kana": "たいいんします", "kanji": "退院します", "vi": "ra viện (III)", "hv": "THOÁI-VIỆN" },
+    { "g": "dt", "kana": "そだてます", "kanji": "育てます", "vi": "chăm sóc (II)", "tr": "vt", "hv": "DỤC" },
+    { "g": "dt", "kana": "はこびます", "kanji": "運びます", "vi": "vận chuyển (I)", "tr": "vt", "hv": "VẬN" },
+    {
+      "g": "dt",
+      "kana": "にゅういんします",
+      "kanji": "入院します",
+      "vi": "nhập viện (III)",
+      "tr": "vi",
+      "hv": "NHẬP-VIỆN"
+    },
+    {
+      "g": "dt",
+      "kana": "たいいんします",
+      "kanji": "退院します",
+      "vi": "ra viện (III)",
+      "tr": "vi",
+      "hv": "THOÁI-VIỆN"
+    },
     {
       "g": "dt",
       "kana": "いれます",
       "kanji": "入れます",
       "vi": "bật [điện nguồn]: でんげんを いれます (II)",
+      "tr": "vt",
       "hv": "NHẬP"
     },
     {
@@ -30,6 +46,7 @@
       "kana": "きります",
       "kanji": "切ります",
       "vi": "tắt [điện nguồn]: でんげんを きります (I)",
+      "tr": "vt",
       "hv": "THIẾT"
     },
     {
@@ -37,9 +54,10 @@
       "kana": "かけます",
       "kanji": "掛けます",
       "vi": "khóa [ổ khóa]: かぎを かけます (II)",
+      "tr": "vt",
       "hv": "QUẢI"
     },
-    { "g": "dt", "kana": "つきます", "kanji": "", "vi": "nói dối: うそを つきます (I)" },
+    { "g": "dt", "kana": "つきます", "kanji": "", "vi": "nói dối: うそを つきます (I)", "tr": "vt" },
     {
       "g": "kh",
       "kana": "きもちが いい",
@@ -119,7 +137,14 @@
       "hv": "NGHIÊN-CỨU-THẤT"
     },
     { "g": "hc", "kana": "きちんと", "kanji": "", "vi": "ngay ngắn" },
-    { "g": "hc", "kana": "せいりします", "kanji": "整理します", "vi": "sắp xếp (III)", "hv": "CHỈNH-LÝ" },
+    {
+      "g": "hc",
+      "kana": "せいりします",
+      "kanji": "整理します",
+      "vi": "sắp xếp (III)",
+      "tr": "vt",
+      "hv": "CHỈNH-LÝ"
+    },
     { "g": "hc", "kana": "ほうほう", "kanji": "方法", "vi": "phương pháp", "hv": "PHƯƠNG-PHÁP" },
     { "g": "hc", "kana": "〜という", "kanji": "", "vi": "có tên gọi là 〜" },
     {
@@ -130,7 +155,14 @@
       "hv": "SÁCH"
     },
     { "g": "hc", "kana": "はんこ", "kanji": "", "vi": "con dấu" },
-    { "g": "hc", "kana": "おします", "kanji": "押します", "vi": "đóng [dấu]: はんこを おします (I)", "hv": "ÁP" },
+    {
+      "g": "hc",
+      "kana": "おします",
+      "kanji": "押します",
+      "vi": "đóng [dấu]: はんこを おします (I)",
+      "tr": "vt",
+      "hv": "ÁP"
+    },
     { "g": "dh", "kana": "ふたご", "kanji": "双子", "vi": "sinh đôi", "hv": "SONG-TỬ" },
     { "g": "dh", "kana": "しまい", "kanji": "姉妹", "vi": "chị em", "hv": "TỶ-MUỘI" },
     {
@@ -140,22 +172,30 @@
       "vi": "năm thứ 〜 (5年生: năm thứ 5)",
       "hv": "NIÊN-SINH"
     },
-    { "g": "dh", "kana": "にています", "kanji": "似て います", "vi": "giống (II)", "hv": "TỰ" },
+    { "g": "dh", "kana": "にています", "kanji": "似て います", "vi": "giống (II)", "tr": "vi", "hv": "TỰ" },
     { "g": "dh", "kana": "せいかく", "kanji": "性格", "vi": "tính cách", "hv": "TÍNH-CÁCH" },
     { "g": "dh", "kana": "おとなしい", "kanji": "", "vi": "ngoan ngoãn" },
     { "g": "dh", "kana": "やさしい", "kanji": "優しい", "vi": "hiền lành", "hv": "ƯU" },
-    { "g": "dh", "kana": "せわを します", "kanji": "世話を します", "vi": "chăm sóc (III)", "hv": "THẾ-THOẠI" },
+    {
+      "g": "dh",
+      "kana": "せわを します",
+      "kanji": "世話を します",
+      "vi": "chăm sóc (III)",
+      "tr": "vt",
+      "hv": "THẾ-THOẠI"
+    },
     {
       "g": "dh",
       "kana": "じかんが たちます",
       "kanji": "時間が たちます",
       "vi": "thời gian trôi (I)",
+      "tr": "vi",
       "hv": "THỜI-GIAN"
     },
     { "g": "dh", "kana": "だいすき[な]", "kanji": "大好き[な]", "vi": "rất thích", "hv": "ĐẠI-HẢO" },
     { "g": "dh", "kana": "〜てん", "kanji": "〜点", "vi": "〜 điểm", "hv": "ĐIỂM" },
     { "g": "dh", "kana": "きが つよい", "kanji": "気が 強い", "vi": "tính cách mạnh mẽ", "hv": "KHÍ-CƯỜNG" },
-    { "g": "dh", "kana": "けんかします", "kanji": "", "vi": "cãi nhau (III)" },
+    { "g": "dh", "kana": "けんかします", "kanji": "", "vi": "cãi nhau (III)", "tr": "vi" },
     { "g": "dh", "kana": "ふしぎ[な]", "kanji": "不思議[な]", "vi": "kỳ lạ", "hv": "BẤT-TƯ-NGHỊ" },
     { "g": "dh", "kana": "ねんれい", "kanji": "年齢", "vi": "tuổi tác", "hv": "NIÊN-LINH" },
     { "g": "dh", "kana": "しかた", "kanji": "", "vi": "cách làm" }

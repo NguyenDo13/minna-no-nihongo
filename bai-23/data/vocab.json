@@ -12,16 +12,18 @@
       "kana": "ききます",
       "kanji": "聞きます",
       "vi": "hỏi [giáo viên]: せんせいに ききます (I)",
+      "tr": "vt",
       "hv": "VĂN"
     },
-    { "g": "dt", "kana": "まわします", "kanji": "回します", "vi": "vặn (I)", "hv": "HỒI" },
-    { "g": "dt", "kana": "ひきます", "kanji": "引きます", "vi": "kéo (I)", "hv": "DẪN" },
-    { "g": "dt", "kana": "かえます", "kanji": "変えます", "vi": "đổi (II)", "hv": "BIẾN" },
+    { "g": "dt", "kana": "まわします", "kanji": "回します", "vi": "vặn (I)", "tr": "vt", "hv": "HỒI" },
+    { "g": "dt", "kana": "ひきます", "kanji": "引きます", "vi": "kéo (I)", "tr": "vt", "hv": "DẪN" },
+    { "g": "dt", "kana": "かえます", "kanji": "変えます", "vi": "đổi (II)", "tr": "vt", "hv": "BIẾN" },
     {
       "g": "dt",
       "kana": "さわります",
       "kanji": "触ります",
       "vi": "sờ, chạm vào [cửa]: ドアに さわります (I)",
+      "tr": "vt,vi",
       "hv": "XÚC"
     },
     {
@@ -29,14 +31,16 @@
       "kana": "でます",
       "kanji": "出ます",
       "vi": "[tiền thừa] ra, chạy ra: おつりが でます (II)",
+      "tr": "vi",
       "hv": "XUẤT"
     },
-    { "g": "dt", "kana": "あるきます", "kanji": "歩きます", "vi": "đi bộ (I)", "hv": "BỘ" },
+    { "g": "dt", "kana": "あるきます", "kanji": "歩きます", "vi": "đi bộ (I)", "tr": "vi", "hv": "BỘ" },
     {
       "g": "dt",
       "kana": "わたります",
       "kanji": "渡ります",
       "vi": "qua, đi qua [cầu]: はしを わたります (I)",
+      "tr": "vi",
       "hv": "ĐỘ"
     },
     {
@@ -44,6 +48,7 @@
       "kana": "まがります",
       "kanji": "曲がります",
       "vi": "rẽ, quẹo [phải]: みぎへ まがります (I)",
+      "tr": "vi",
       "hv": "KHÚC"
     },
     { "g": "ti", "kana": "さびしい", "kanji": "寂しい", "vi": "buồn, cô đơn", "hv": "TỊCH" },

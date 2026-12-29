@@ -7,20 +7,29 @@
     "dh": { "name": "Đọc hiểu", "hue": 25 }
   },
   "words": [
-    { "g": "dt", "kana": "さきます", "kanji": "咲きます", "vi": "nở [hoa]: はなが さきます (I)", "hv": "TIẾU" },
+    {
+      "g": "dt",
+      "kana": "さきます",
+      "kanji": "咲きます",
+      "vi": "nở [hoa]: はなが さきます (I)",
+      "tr": "vi",
+      "hv": "TIẾU"
+    },
     {
       "g": "dt",
       "kana": "かわります",
       "kanji": "変わります",
       "vi": "đổi, thay đổi [màu]: いろが かわります (I)",
+      "tr": "vi",
       "hv": "BIẾN"
     },
-    { "g": "dt", "kana": "こまります", "kanji": "困ります", "vi": "khó khăn (I)", "hv": "KHỐN" },
+    { "g": "dt", "kana": "こまります", "kanji": "困ります", "vi": "khó khăn (I)", "tr": "vi", "hv": "KHỐN" },
     {
       "g": "dt",
       "kana": "つけます",
       "kanji": "付けます",
       "vi": "đánh [dấu tròn]: まるを つけます (II)",
+      "tr": "vt",
       "hv": "PHÓ"
     },
     {
@@ -28,10 +37,18 @@
       "kana": "なおります",
       "kanji": "治ります、直ります",
       "vi": "khỏi [bệnh]: びょうきが なおります; được sửa xong [hỏng hóc]: こしょうが なおります (I)",
+      "tr": "vi",
       "hv": "TRỊ, TRỰC"
     },
-    { "g": "dt", "kana": "クリックします", "kanji": "", "vi": "click chuột (III)" },
-    { "g": "dt", "kana": "にゅうりょくします", "kanji": "入力します", "vi": "nhập vào (III)", "hv": "NHẬP-LỰC" },
+    { "g": "dt", "kana": "クリックします", "kanji": "", "vi": "click chuột (III)", "tr": "vt" },
+    {
+      "g": "dt",
+      "kana": "にゅうりょくします",
+      "kanji": "入力します",
+      "vi": "nhập vào (III)",
+      "tr": "vt",
+      "hv": "NHẬP-LỰC"
+    },
     { "g": "kh", "kana": "ただしい", "kanji": "正しい", "vi": "đúng", "hv": "CHÍNH" },
     { "g": "kh", "kana": "むこう", "kanji": "向こう", "vi": "đằng ấy, phía đối diện", "hv": "HƯỚNG" },
     { "g": "kh", "kana": "しま", "kanji": "島", "vi": "đảo", "hv": "ĐẢO" },
@@ -151,7 +168,14 @@
     { "g": "hc", "kana": "くわしい", "kanji": "詳しい", "vi": "cụ thể, chi tiết", "hv": "TƯỜNG" },
     { "g": "hc", "kana": "スキーじょう", "kanji": "スキー場", "vi": "khu trượt tuyết", "hv": "TRƯỜNG" },
     { "g": "dh", "kana": "しゅ", "kanji": "朱", "vi": "màu đỏ tươi", "hv": "CHU" },
-    { "g": "dh", "kana": "まじわります", "kanji": "交わります", "vi": "chơi với, quen với (I)", "hv": "GIAO" },
+    {
+      "g": "dh",
+      "kana": "まじわります",
+      "kanji": "交わります",
+      "vi": "chơi với, quen với (I)",
+      "tr": "vi",
+      "hv": "GIAO"
+    },
     { "g": "dh", "kana": "ことわざ", "kanji": "", "vi": "thành ngữ, tục ngữ" },
     { "g": "dh", "kana": "かんけい", "kanji": "関係", "vi": "quan hệ", "hv": "QUAN-HỆ" },
     {
@@ -159,6 +183,7 @@
       "kana": "なかよく します",
       "kanji": "仲よく します",
       "vi": "chơi thân với (III)",
+      "tr": "vt,vi",
       "hv": "TRỌNG"
     },
     { "g": "dh", "kana": "ひつよう[な]", "kanji": "必要[な]", "vi": "cần thiết", "hv": "TẤT-YẾU" }

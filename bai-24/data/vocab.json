@@ -6,13 +6,14 @@
     "tk": { "name": "Tập quán tặng quà", "hue": 170 }
   },
   "words": [
-    { "g": "dt", "kana": "くれます", "kanji": "", "vi": "cho, tặng (tôi) (II)" },
-    { "g": "dt", "kana": "なおします", "kanji": "直します", "vi": "chữa, sửa (I)", "hv": "TRỰC" },
+    { "g": "dt", "kana": "くれます", "kanji": "", "vi": "cho, tặng (tôi) (II)", "tr": "vt,vi" },
+    { "g": "dt", "kana": "なおします", "kanji": "直します", "vi": "chữa, sửa (I)", "tr": "vt", "hv": "TRỰC" },
     {
       "g": "dt",
       "kana": "つれて いきます",
       "kanji": "連れて 行きます",
       "vi": "dẫn (một ai đó) đi (I)",
+      "tr": "vi",
       "hv": "LIÊN-HÀNH"
     },
     {
@@ -20,6 +21,7 @@
       "kana": "つれて きます",
       "kanji": "連れて 来ます",
       "vi": "dẫn (một ai đó) đến (III)",
+      "tr": "vi",
       "hv": "LIÊN-LAI"
     },
     {
@@ -27,6 +29,7 @@
       "kana": "おくります",
       "kanji": "送ります",
       "vi": "tiễn [một ai đó]: ひとを おくります (I)",
+      "tr": "vt",
       "hv": "TỐNG"
     },
     {
@@ -34,6 +37,7 @@
       "kana": "しょうかいします",
       "kanji": "紹介します",
       "vi": "giới thiệu (III)",
+      "tr": "vt",
       "hv": "THIỆU-GIỚI"
     },
     {
@@ -41,6 +45,7 @@
       "kana": "あんないします",
       "kanji": "案内します",
       "vi": "hướng dẫn, giới thiệu, dẫn đường (III)",
+      "tr": "vt",
       "hv": "ÁN-NỘI"
     },
     {
@@ -48,6 +53,7 @@
       "kana": "せつめいします",
       "kanji": "説明します",
       "vi": "giải thích, trình bày (III)",
+      "tr": "vt",
       "hv": "THUYẾT-MINH"
     },
     { "g": "kh", "kana": "おじいさん", "kanji": "", "vi": "ông nội, ông ngoại, ông (cụ/lão)" },

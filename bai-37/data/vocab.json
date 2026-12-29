@@ -7,22 +7,71 @@
     "dh": { "name": "Đọc hiểu", "hue": 25 }
   },
   "words": [
-    { "g": "dt", "kana": "ほめます", "kanji": "褒めます", "vi": "khen (II)", "hv": "BAO" },
-    { "g": "dt", "kana": "しかります", "kanji": "", "vi": "mắng (I)" },
-    { "g": "dt", "kana": "さそいます", "kanji": "誘います", "vi": "mời, rủ (I)", "hv": "DỤ" },
-    { "g": "dt", "kana": "しょうたいします", "kanji": "招待します", "vi": "mời (III)", "hv": "CHIÊU-ĐÃI" },
-    { "g": "dt", "kana": "たのみます", "kanji": "頼みます", "vi": "nhờ (I)", "hv": "LẠI" },
-    { "g": "dt", "kana": "ちゅういします", "kanji": "注意します", "vi": "nhắc nhở (III)", "hv": "CHÚ-Ý" },
-    { "g": "dt", "kana": "とります", "kanji": "", "vi": "lấy cắp (I)" },
-    { "g": "dt", "kana": "ふみます", "kanji": "踏みます", "vi": "dẫm (I)", "hv": "ĐẠP" },
-    { "g": "dt", "kana": "こわします", "kanji": "壊します", "vi": "làm hỏng (I)", "hv": "HOẠI" },
-    { "g": "dt", "kana": "よごします", "kanji": "汚します", "vi": "làm bẩn (I)", "hv": "Ô" },
-    { "g": "dt", "kana": "おこないます", "kanji": "行います", "vi": "tổ chức (I)", "hv": "HÀNH" },
-    { "g": "dt", "kana": "ゆしゅつします", "kanji": "輸出します", "vi": "xuất khẩu (III)", "hv": "THÂU-XUẤT" },
-    { "g": "dt", "kana": "ゆにゅうします", "kanji": "輸入します", "vi": "nhập khẩu (III)", "hv": "THÂU-NHẬP" },
-    { "g": "dt", "kana": "ほんやくします", "kanji": "翻訳します", "vi": "biên dịch (III)", "hv": "PHIÊN-DỊCH" },
-    { "g": "dt", "kana": "はつめいします", "kanji": "発明します", "vi": "phát minh (III)", "hv": "PHÁT-MINH" },
-    { "g": "dt", "kana": "はっけんします", "kanji": "発見します", "vi": "phát hiện (III)", "hv": "PHÁT-KIẾN" },
+    { "g": "dt", "kana": "ほめます", "kanji": "褒めます", "vi": "khen (II)", "tr": "vt", "hv": "BAO" },
+    { "g": "dt", "kana": "しかります", "kanji": "", "vi": "mắng (I)", "tr": "vt" },
+    { "g": "dt", "kana": "さそいます", "kanji": "誘います", "vi": "mời, rủ (I)", "tr": "vt", "hv": "DỤ" },
+    {
+      "g": "dt",
+      "kana": "しょうたいします",
+      "kanji": "招待します",
+      "vi": "mời (III)",
+      "tr": "vt",
+      "hv": "CHIÊU-ĐÃI"
+    },
+    { "g": "dt", "kana": "たのみます", "kanji": "頼みます", "vi": "nhờ (I)", "tr": "vt", "hv": "LẠI" },
+    {
+      "g": "dt",
+      "kana": "ちゅういします",
+      "kanji": "注意します",
+      "vi": "nhắc nhở (III)",
+      "tr": "vi",
+      "hv": "CHÚ-Ý"
+    },
+    { "g": "dt", "kana": "とります", "kanji": "", "vi": "lấy cắp (I)", "tr": "vt" },
+    { "g": "dt", "kana": "ふみます", "kanji": "踏みます", "vi": "dẫm (I)", "tr": "vt", "hv": "ĐẠP" },
+    { "g": "dt", "kana": "こわします", "kanji": "壊します", "vi": "làm hỏng (I)", "tr": "vt", "hv": "HOẠI" },
+    { "g": "dt", "kana": "よごします", "kanji": "汚します", "vi": "làm bẩn (I)", "tr": "vt", "hv": "Ô" },
+    { "g": "dt", "kana": "おこないます", "kanji": "行います", "vi": "tổ chức (I)", "tr": "vt", "hv": "HÀNH" },
+    {
+      "g": "dt",
+      "kana": "ゆしゅつします",
+      "kanji": "輸出します",
+      "vi": "xuất khẩu (III)",
+      "tr": "vt",
+      "hv": "THÂU-XUẤT"
+    },
+    {
+      "g": "dt",
+      "kana": "ゆにゅうします",
+      "kanji": "輸入します",
+      "vi": "nhập khẩu (III)",
+      "tr": "vt",
+      "hv": "THÂU-NHẬP"
+    },
+    {
+      "g": "dt",
+      "kana": "ほんやくします",
+      "kanji": "翻訳します",
+      "vi": "biên dịch (III)",
+      "tr": "vt",
+      "hv": "PHIÊN-DỊCH"
+    },
+    {
+      "g": "dt",
+      "kana": "はつめいします",
+      "kanji": "発明します",
+      "vi": "phát minh (III)",
+      "tr": "vt",
+      "hv": "PHÁT-MINH"
+    },
+    {
+      "g": "dt",
+      "kana": "はっけんします",
+      "kanji": "発見します",
+      "vi": "phát hiện (III)",
+      "tr": "vt",
+      "hv": "PHÁT-KIẾN"
+    },
     { "g": "kh", "kana": "こめ", "kanji": "米", "vi": "gạo", "hv": "MỄ" },
     { "g": "kh", "kana": "むぎ", "kanji": "麦", "vi": "lúa mạch", "hv": "MẠCH" },
     { "g": "kh", "kana": "せきゆ", "kanji": "石油", "vi": "dầu mỏ", "hv": "THẠCH-DU" },
@@ -79,7 +128,14 @@
       "vi": "quý vị (kính ngữ của みなさん)",
       "hv": "GIAI-DẠNG"
     },
-    { "g": "hc", "kana": "やけます", "kanji": "焼けます", "vi": "cháy [nhà]: うちが やけます (II)", "hv": "THIÊU" },
+    {
+      "g": "hc",
+      "kana": "やけます",
+      "kanji": "焼けます",
+      "vi": "cháy [nhà]: うちが やけます (II)",
+      "tr": "vi",
+      "hv": "THIÊU"
+    },
     { "g": "hc", "kana": "そのご", "kanji": "その後", "vi": "sau đó", "hv": "HẬU" },
     {
       "g": "hc",
@@ -103,8 +159,8 @@
     },
     { "g": "dh", "kana": "ちょうこく", "kanji": "彫刻", "vi": "điêu khắc", "hv": "ĐIÊU-KHẮC" },
     { "g": "dh", "kana": "いいつたえ", "kanji": "言い伝え", "vi": "truyền thuyết", "hv": "NGÔN-TRUYỀN" },
-    { "g": "dh", "kana": "ねむります", "kanji": "眠ります", "vi": "ngủ (I)", "hv": "MIÊN" },
-    { "g": "dh", "kana": "ほります", "kanji": "彫ります", "vi": "khắc (I)", "hv": "ĐIÊU" },
+    { "g": "dh", "kana": "ねむります", "kanji": "眠ります", "vi": "ngủ (I)", "tr": "vi", "hv": "MIÊN" },
+    { "g": "dh", "kana": "ほります", "kanji": "彫ります", "vi": "khắc (I)", "tr": "vt", "hv": "ĐIÊU" },
     { "g": "dh", "kana": "なかま", "kanji": "仲間", "vi": "đồng nghiệp", "hv": "TRỌNG-GIAN" },
     { "g": "dh", "kana": "しかし", "kanji": "", "vi": "nhưng" },
     { "g": "dh", "kana": "そのあと", "kanji": "", "vi": "sau đó" },

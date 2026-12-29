@@ -14,6 +14,7 @@
       "kana": "のります",
       "kanji": "乗ります",
       "vi": "đi, lên [tàu]: でんしゃに のります (I)",
+      "tr": "vi",
       "hv": "THỪA"
     },
     {
@@ -21,6 +22,7 @@
       "kana": "おります",
       "kanji": "降ります",
       "vi": "xuống [tàu]: でんしゃを おります (II)",
+      "tr": "vi",
       "hv": "GIÁNG"
     },
     {
@@ -28,6 +30,7 @@
       "kana": "のりかえます",
       "kanji": "乗り換えます",
       "vi": "chuyển, đổi (tàu) (II)",
+      "tr": "vt",
       "hv": "THỪA-HOÁN"
     },
     {
@@ -35,16 +38,39 @@
       "kana": "あびます",
       "kanji": "浴びます",
       "vi": "tắm [vòi hoa sen]: シャワーを あびます (II)",
+      "tr": "vt",
       "hv": "DỤC"
     },
-    { "g": "dt", "kana": "いれます", "kanji": "入れます", "vi": "cho vào, bỏ vào (II)", "hv": "NHẬP" },
-    { "g": "dt", "kana": "だします", "kanji": "出します", "vi": "lấy ra, đưa ra, gửi (I)", "hv": "XUẤT" },
-    { "g": "dt", "kana": "おろします", "kanji": "下ろします", "vi": "rút [tiền]: おかねを おろします (I)", "hv": "HẠ" },
+    {
+      "g": "dt",
+      "kana": "いれます",
+      "kanji": "入れます",
+      "vi": "cho vào, bỏ vào (II)",
+      "tr": "vt",
+      "hv": "NHẬP"
+    },
+    {
+      "g": "dt",
+      "kana": "だします",
+      "kanji": "出します",
+      "vi": "lấy ra, đưa ra, gửi (I)",
+      "tr": "vt",
+      "hv": "XUẤT"
+    },
+    {
+      "g": "dt",
+      "kana": "おろします",
+      "kanji": "下ろします",
+      "vi": "rút [tiền]: おかねを おろします (I)",
+      "tr": "vt",
+      "hv": "HẠ"
+    },
     {
       "g": "dt",
       "kana": "はいります",
       "kanji": "入ります",
       "vi": "vào [đại học]: だいがくに はいります (I)",
+      "tr": "vi",
       "hv": "NHẬP"
     },
     {
@@ -52,16 +78,25 @@
       "kana": "でます",
       "kanji": "出ます",
       "vi": "ra, tốt nghiệp [đại học]: だいがくを でます (II)",
+      "tr": "vi",
       "hv": "XUẤT"
     },
-    { "g": "dt", "kana": "おします", "kanji": "押します", "vi": "bấm, ấn (I)", "hv": "ÁP" },
-    { "g": "dt", "kana": "のみます", "kanji": "飲みます", "vi": "uống (bia, rượu) (I)", "hv": "ẨM" },
-    { "g": "dt", "kana": "はじめます", "kanji": "始めます", "vi": "bắt đầu (II)", "hv": "THỦY" },
+    { "g": "dt", "kana": "おします", "kanji": "押します", "vi": "bấm, ấn (I)", "tr": "vt", "hv": "ÁP" },
+    {
+      "g": "dt",
+      "kana": "のみます",
+      "kanji": "飲みます",
+      "vi": "uống (bia, rượu) (I)",
+      "tr": "vt",
+      "hv": "ẨM"
+    },
+    { "g": "dt", "kana": "はじめます", "kanji": "始めます", "vi": "bắt đầu (II)", "tr": "vt", "hv": "THỦY" },
     {
       "g": "dt",
       "kana": "けんがくします",
       "kanji": "見学します",
       "vi": "tham quan kiến tập (III)",
+      "tr": "vt,vi",
       "hv": "KIẾN-HỌC"
     },
     {
@@ -69,6 +104,7 @@
       "kana": "でんわします",
       "kanji": "電話します",
       "vi": "gọi điện thoại (III)",
+      "tr": "vt,vi",
       "hv": "ĐIỆN-THOẠI"
     },
     { "g": "ti", "kana": "わかい", "kanji": "若い", "vi": "trẻ", "hv": "NHƯỢC" },

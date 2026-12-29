@@ -7,40 +7,78 @@
     "tk": { "name": "Ga (駅)", "hue": 170 }
   },
   "words": [
-    { "g": "dt", "kana": "つけます", "kanji": "", "vi": "bật (II)" },
-    { "g": "dt", "kana": "けします", "kanji": "消します", "vi": "tắt (I)", "hv": "TIÊU" },
-    { "g": "dt", "kana": "あけます", "kanji": "開けます", "vi": "mở (II)", "hv": "KHAI" },
-    { "g": "dt", "kana": "しめます", "kanji": "閉めます", "vi": "đóng (cửa, cửa sổ) (II)", "hv": "BẾ" },
-    { "g": "dt", "kana": "いそぎます", "kanji": "急ぎます", "vi": "vội, gấp (I)", "hv": "CẤP" },
-    { "g": "dt", "kana": "まちます", "kanji": "待ちます", "vi": "đợi, chờ (I)", "hv": "ĐÃI" },
-    { "g": "dt", "kana": "もちます", "kanji": "持ちます", "vi": "mang, cầm (I)", "hv": "TRÌ" },
-    { "g": "dt", "kana": "とります", "kanji": "取ります", "vi": "lấy, chuyển (I)", "hv": "THỦ" },
+    { "g": "dt", "kana": "つけます", "kanji": "", "vi": "bật (II)", "tr": "vt" },
+    { "g": "dt", "kana": "けします", "kanji": "消します", "vi": "tắt (I)", "tr": "vt", "hv": "TIÊU" },
+    { "g": "dt", "kana": "あけます", "kanji": "開けます", "vi": "mở (II)", "tr": "vt,vi", "hv": "KHAI" },
+    {
+      "g": "dt",
+      "kana": "しめます",
+      "kanji": "閉めます",
+      "vi": "đóng (cửa, cửa sổ) (II)",
+      "tr": "vt",
+      "hv": "BẾ"
+    },
+    {
+      "g": "dt",
+      "kana": "いそぎます",
+      "kanji": "急ぎます",
+      "vi": "vội, gấp (I)",
+      "tr": "vt,vi",
+      "hv": "CẤP"
+    },
+    { "g": "dt", "kana": "まちます", "kanji": "待ちます", "vi": "đợi, chờ (I)", "tr": "vt,vi", "hv": "ĐÃI" },
+    { "g": "dt", "kana": "もちます", "kanji": "持ちます", "vi": "mang, cầm (I)", "tr": "vt", "hv": "TRÌ" },
+    { "g": "dt", "kana": "とります", "kanji": "取ります", "vi": "lấy, chuyển (I)", "tr": "vt", "hv": "THỦ" },
     {
       "g": "dt",
       "kana": "てつだいます",
       "kanji": "手伝います",
       "vi": "giúp (làm việc gì) (I)",
+      "tr": "vt",
       "hv": "THỦ-TRUYỀN"
     },
-    { "g": "dt", "kana": "よびます", "kanji": "呼びます", "vi": "gọi (I)", "hv": "HÔ" },
-    { "g": "dt", "kana": "はなします", "kanji": "話します", "vi": "nói, nói chuyện (I)", "hv": "THOẠI" },
-    { "g": "dt", "kana": "つかいます", "kanji": "使います", "vi": "dùng, sử dụng (I)", "hv": "SỬ" },
-    { "g": "dt", "kana": "とめます", "kanji": "止めます", "vi": "dừng, đỗ (II)", "hv": "CHỈ" },
-    { "g": "dt", "kana": "みせます", "kanji": "見せます", "vi": "cho xem, trình (II)", "hv": "KIẾN" },
+    { "g": "dt", "kana": "よびます", "kanji": "呼びます", "vi": "gọi (I)", "tr": "vt", "hv": "HÔ" },
+    {
+      "g": "dt",
+      "kana": "はなします",
+      "kanji": "話します",
+      "vi": "nói, nói chuyện (I)",
+      "tr": "vt",
+      "hv": "THOẠI"
+    },
+    {
+      "g": "dt",
+      "kana": "つかいます",
+      "kanji": "使います",
+      "vi": "dùng, sử dụng (I)",
+      "tr": "vt",
+      "hv": "SỬ"
+    },
+    { "g": "dt", "kana": "とめます", "kanji": "止めます", "vi": "dừng, đỗ (II)", "tr": "vt", "hv": "CHỈ" },
+    {
+      "g": "dt",
+      "kana": "みせます",
+      "kanji": "見せます",
+      "vi": "cho xem, trình (II)",
+      "tr": "vt",
+      "hv": "KIẾN"
+    },
     {
       "g": "dt",
       "kana": "おしえます",
       "kanji": "教えます",
       "vi": "nói, cho biết [địa chỉ]: じゅうしょを おしえます (II)",
+      "tr": "vt",
       "hv": "GIÁO"
     },
-    { "g": "dt", "kana": "すわります", "kanji": "座ります", "vi": "ngồi (I)", "hv": "TỌA" },
-    { "g": "dt", "kana": "たちます", "kanji": "立ちます", "vi": "đứng (I)", "hv": "LẬP" },
+    { "g": "dt", "kana": "すわります", "kanji": "座ります", "vi": "ngồi (I)", "tr": "vi", "hv": "TỌA" },
+    { "g": "dt", "kana": "たちます", "kanji": "立ちます", "vi": "đứng (I)", "tr": "vi", "hv": "LẬP" },
     {
       "g": "dt",
       "kana": "はいります",
       "kanji": "入ります",
       "vi": "vào [quán giải khát]: きっさてんに はいります (I)",
+      "tr": "vi",
       "hv": "NHẬP"
     },
     {
@@ -48,10 +86,18 @@
       "kana": "でます",
       "kanji": "出ます",
       "vi": "ra, ra khỏi [quán giải khát]: きっさてんを でます (II)",
+      "tr": "vi",
       "hv": "XUẤT"
     },
-    { "g": "dt", "kana": "ふります", "kanji": "降ります", "vi": "mưa: あめが ふります (I)", "hv": "GIÁNG" },
-    { "g": "dt", "kana": "コピーします", "kanji": "", "vi": "copy, phô-tô (III)" },
+    {
+      "g": "dt",
+      "kana": "ふります",
+      "kanji": "降ります",
+      "vi": "mưa: あめが ふります (I)",
+      "tr": "vi",
+      "hv": "GIÁNG"
+    },
+    { "g": "dt", "kana": "コピーします", "kanji": "", "vi": "copy, phô-tô (III)", "tr": "vt" },
     { "g": "kh", "kana": "でんき", "kanji": "電気", "vi": "điện, đèn điện", "hv": "ĐIỆN-KHÍ" },
     { "g": "kh", "kana": "エアコン", "kanji": "", "vi": "máy điều hòa (nhiệt độ)" },
     { "g": "kh", "kana": "パスポート", "kanji": "", "vi": "hộ chiếu" },
